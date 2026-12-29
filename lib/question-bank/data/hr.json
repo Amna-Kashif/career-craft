@@ -1,0 +1,2503 @@
+{
+  "category": "hr",
+  "questions": [
+    {
+      "key": "hrm-001",
+      "subcategory": "hr-recruitment",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is a main advantage of filling a vacancy through internal recruitment rather than external recruitment?",
+      "context": "",
+      "options": [
+        "The employer already knows the person's track record, and the person already understands the organisation",
+        "It guarantees a fresh set of ideas and outside industry knowledge for the team",
+        "It widens the applicant pool to the largest number of people possible",
+        "It removes the need to run any selection process for the vacancy"
+      ],
+      "correct": 0,
+      "explanation": "Internal candidates have a known performance record and need less orientation, and promotion opportunities can motivate staff. The downside is a smaller pool and fewer outside ideas, which is why the other options describe external recruitment or are untrue.",
+      "skills": [
+        "recruitment-sources",
+        "internal-recruitment"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-002",
+      "subcategory": "hr-recruitment",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What distinguishes a structured interview from an unstructured one?",
+      "context": "",
+      "options": [
+        "The interviewer follows the conversation wherever it leads in order to build rapport first",
+        "Every candidate is asked the same job-related questions and is scored against set criteria",
+        "Only the hiring manager attends and decides on the basis of overall impression",
+        "Questions focus on personal background and hobbies instead of job tasks"
+      ],
+      "correct": 1,
+      "explanation": "Structured interviews use consistent, job-related questions and a scoring guide. This improves reliability, comparability between candidates and fairness compared with free-flowing conversations driven by impressions.",
+      "skills": [
+        "structured-interviews",
+        "selection-methods"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-003",
+      "subcategory": "hr-recruitment",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Priya is checking references for a finalist who works for another company. The candidate has asked that their current employer not be contacted yet. What is the best approach?",
+      "context": "",
+      "options": [
+        "Contact the current employer anyway, because their view of the candidate is the most reliable source of information",
+        "Skip reference checks entirely for this candidate so that the hiring process is not delayed",
+        "Use the other referees the candidate nominated, and make the offer conditional on contacting the current employer later with consent",
+        "Withdraw the candidate from the process because they have limited what can be checked"
+      ],
+      "correct": 2,
+      "explanation": "It is normal for candidates to ask that a current employer is not approached before an offer. Respecting this, using other referees and making the offer conditional on a later check with consent protects the candidate and the employer. Contacting without consent can harm the candidate.",
+      "skills": [
+        "reference-checks",
+        "conditional-offer"
+      ],
+      "roles": [
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "hrm-004",
+      "subcategory": "hr-recruitment",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A company spent 6,000 on job adverts, 9,000 on agency fees and 3,000 in recruiter and interviewer time to fill six vacancies. What was the cost per hire?",
+      "context": "",
+      "options": [
+        "1,500",
+        "2,500",
+        "18,000",
+        "3,000"
+      ],
+      "correct": 3,
+      "explanation": "Total recruitment cost is 6,000 + 9,000 + 3,000 = 18,000. Dividing by six hires gives 3,000 per hire. 1,500 uses agency fees only; 2,500 leaves out internal staff time; 18,000 is the total, not a per-hire figure.",
+      "skills": [
+        "cost-per-hire",
+        "recruitment-metrics"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-005",
+      "subcategory": "hr-recruitment",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which selection method most directly measures a candidate's ability to carry out the actual tasks of the job?",
+      "context": "",
+      "options": [
+        "A relaxed chat about the candidate's career story",
+        "A work sample test using realistic job tasks",
+        "A review of how well the CV is formatted",
+        "An informal conversation with the team about whether the candidate seems friendly"
+      ],
+      "correct": 1,
+      "explanation": "Work sample tests ask candidates to perform tasks like those in the job, so they directly assess job-relevant skill. Unstructured chats, CV formatting and general likeability are weak predictors of actual job performance.",
+      "skills": [
+        "selection-methods",
+        "work-sample-tests"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-006",
+      "subcategory": "hr-recruitment",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Which change would most improve the fairness and quality of the next shortlisting?",
+      "context": "Three managers are shortlisting for an analyst role. Each read the CVs privately and picked favourites. In the meeting the most senior manager spoke first and the others agreed. Two applicants with strong relevant skills but non-traditional career paths were dropped without discussion. The person specification lists five essential criteria.",
+      "options": [
+        "Let the senior manager make the final shortlist alone to avoid disagreement within the panel",
+        "Reduce the number of essential criteria so that more applicants qualify for interview",
+        "Each panel member scores every CV against the essential criteria alone before any group discussion",
+        "Rank applicants by the reputation of their previous employers to make decisions faster"
+      ],
+      "correct": 2,
+      "explanation": "Independent scoring against the person specification before discussion reduces anchoring on the most senior voice and similarity bias, and keeps the decision tied to job-related criteria. The other options increase bias or ignore relevant criteria.",
+      "skills": [
+        "shortlisting",
+        "bias-reduction",
+        "person-specification"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-007",
+      "subcategory": "hr-recruitment",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interview question: 'A hiring manager tells you to avoid shortlisting candidates who are likely to start a family soon. How do you respond?' Which is the best answer?",
+      "context": "",
+      "options": [
+        "Agree quietly but leave the reason out of any written records so nothing can be traced",
+        "Agree to apply the idea only at the final stage, where it is less visible to others",
+        "Ask the candidates privately about their plans so the decision is based on facts, not guesses",
+        "Decline, explain that selection must rest on job-related criteria, and offer to help set them"
+      ],
+      "correct": 3,
+      "explanation": "Selecting or rejecting people on grounds unrelated to the job, such as family plans, is unfair and creates legal and reputational risk. A good HR professional refuses, explains why and redirects to job-related criteria. Concealing or softening the practice does not remove the problem.",
+      "skills": [
+        "fair-selection",
+        "stakeholder-management",
+        "non-discrimination"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-008",
+      "subcategory": "hr-recruitment",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "A manager has chosen a candidate and wants to confirm the job offer today. The role requires verification of qualifications and eligibility to work. What should HR do?",
+      "context": "",
+      "options": [
+        "Make the offer conditional on satisfactory completion of the required checks",
+        "Let the candidate start and run checks only if a problem appears later",
+        "Skip the checks for candidates the manager already trusts",
+        "Delay all checks until the end of the first year of employment"
+      ],
+      "correct": 0,
+      "explanation": "A conditional offer lets the employer move quickly while preserving the right to withdraw if required checks are not satisfactorily completed. Checks should be applied consistently, before or at the start of employment, not skipped for favoured candidates.",
+      "skills": [
+        "background-checks",
+        "conditional-offer",
+        "hiring-process"
+      ],
+      "roles": [
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "hrm-009",
+      "subcategory": "hr-recruitment",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interview question: 'Applicants for our roles come from a narrow range of backgrounds. How would you broaden the applicant pool?' Which is the best answer?",
+      "context": "",
+      "options": [
+        "Lower the standard for under-represented groups so that more of them are appointed to the roles",
+        "Advertise only through current employees' referrals because they already know the culture well",
+        "Review the advert and requirements for needless barriers, use wider channels, and keep one selection standard",
+        "Remove interviews and choose from the qualified applicants by lottery to avoid any bias"
+      ],
+      "correct": 2,
+      "explanation": "Broadening outreach and removing needless barriers widens the pool while maintaining a consistent, job-related standard. Lowering standards for some groups is unfair and unsound; referral-only hiring tends to reproduce the existing workforce; a lottery ignores merit.",
+      "skills": [
+        "diversity-recruitment",
+        "job-adverts",
+        "fair-selection"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-010",
+      "subcategory": "hr-recruitment",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "Over two years, new hires from Job Board X have a first-year turnover of 35%, while hires from employee referrals have 10%. Board X is cheaper per application. What is the soundest conclusion?",
+      "context": "",
+      "options": [
+        "Keep using Board X because the lowest cost per application is the only measure that matters",
+        "Stop all external advertising and rely only on referrals from now on",
+        "Conclude that the turnover difference means nothing because the sources are different",
+        "Judge sources on quality of hire and retention as well as cost, and find out why Board X attracts poor matches"
+      ],
+      "correct": 3,
+      "explanation": "Cost per application ignores the cost of early leavers. Effective source evaluation combines cost with retention and performance, and then looks for causes such as unclear adverts or mismatched expectations. Dropping all other channels would narrow the pool unnecessarily.",
+      "skills": [
+        "source-effectiveness",
+        "retention-metrics",
+        "recruitment-analytics"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-011",
+      "subcategory": "hr-recruitment",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What should a good job advertisement contain?",
+      "context": "",
+      "options": [
+        "Accurate duties, essential requirements, pay or pay range where appropriate, and how to apply",
+        "Only the company name and a request to send a CV",
+        "A promise of promotion within a year for every successful applicant",
+        "A preferred age range for the successful applicant"
+      ],
+      "correct": 0,
+      "explanation": "A clear advert sets honest expectations and attracts suitable applicants. Overpromising causes early turnover, and stating a preferred age range is discriminatory and unrelated to the ability to do the job.",
+      "skills": [
+        "job-adverts",
+        "recruitment-basics"
+      ],
+      "roles": [
+        "hr-officer",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-012",
+      "subcategory": "hr-recruitment",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "HR made 12 job offers in a quarter and 9 were accepted. What is the offer acceptance rate?",
+      "context": "",
+      "options": [
+        "25%",
+        "75%",
+        "133%",
+        "43%"
+      ],
+      "correct": 1,
+      "explanation": "Offer acceptance rate = accepted offers divided by offers made = 9 / 12 = 0.75, or 75%. 25% is the decline rate, 133% inverts the ratio, and 43% divides by the sum of offers and acceptances.",
+      "skills": [
+        "offer-acceptance-rate",
+        "recruitment-metrics"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-013",
+      "subcategory": "hr-job-analysis",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is job analysis in human resource management?",
+      "context": "",
+      "options": [
+        "The measurement of how well an employee is performing against their targets",
+        "The process of setting pay for a job by comparing it with competitors",
+        "The review of applicants' CVs against the requirements of a vacancy",
+        "The systematic gathering and recording of information about a job's tasks, duties and requirements"
+      ],
+      "correct": 3,
+      "explanation": "Job analysis collects facts about what a job involves and what it requires. It underpins job descriptions, person specifications, selection, training and job evaluation, but it is not itself appraisal, market pricing or CV screening.",
+      "skills": [
+        "job-analysis",
+        "hr-fundamentals"
+      ],
+      "roles": [
+        "hr-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-014",
+      "subcategory": "hr-job-analysis",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "How does a job description differ from a person specification?",
+      "context": "",
+      "options": [
+        "A job description sets out the duties of the job; a person specification sets out the skills and qualifications needed in the post holder",
+        "A job description describes the ideal candidate and their background; a person specification lists the duties and reporting line of the post",
+        "They are the same document in two formats and can be used interchangeably in every process",
+        "A job description covers pay grades only; a person specification covers working hours only"
+      ],
+      "correct": 0,
+      "explanation": "The job description focuses on the post (purpose, duties, reporting line). The person specification focuses on the person (knowledge, skills, experience and attributes). Keeping them separate helps with fair, job-related selection.",
+      "skills": [
+        "job-description",
+        "person-specification"
+      ],
+      "roles": [
+        "hr-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-015",
+      "subcategory": "hr-job-analysis",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "HR needs job information from 400 employees across many sites within two weeks. Which data-collection method is the most practical?",
+      "context": "",
+      "options": [
+        "Direct observation of each employee by a trained analyst at every site",
+        "A structured questionnaire, followed by a few interviews to check unclear answers",
+        "One-to-one interviews with every employee at every one of the sites",
+        "A work diary completed by each employee every day for a full year"
+      ],
+      "correct": 1,
+      "explanation": "Questionnaires collect standardised data from many people quickly and cheaply. Observation and individual interviews take too long at this scale, and a year-long diary does not fit the deadline. Follow-up interviews can clarify gaps.",
+      "skills": [
+        "job-analysis-methods",
+        "questionnaires"
+      ],
+      "roles": [
+        "hr-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-016",
+      "subcategory": "hr-job-analysis",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "An employee's job description was written four years ago. The employee now spends most of their time on tasks not listed, including managing a supplier portal. What is the most appropriate action?",
+      "context": "",
+      "options": [
+        "Leave the document unchanged because it was formally approved by management",
+        "Tell the employee to stop doing any tasks that are not listed in the document",
+        "Carry out a job analysis, then update the description and check whether the grade still fits",
+        "Add the words 'any other duties' to the description and make no further review"
+      ],
+      "correct": 2,
+      "explanation": "When the real job has drifted from the document, the description should be refreshed using current facts. A change in duties may also affect grading and training needs. Ignoring the drift leaves unfair expectations and inaccurate records.",
+      "skills": [
+        "job-description",
+        "job-analysis",
+        "job-review"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-017",
+      "subcategory": "hr-job-analysis",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "What type of job redesign is being proposed here?",
+      "context": "A team of data-entry clerks keys invoices all day. Engagement scores are low and errors are rising. Management proposes redesigning the job so that clerks check their own work, plan their own batches and resolve supplier queries directly.",
+      "options": [
+        "Job enrichment, which adds responsibility and control to the job",
+        "Job enlargement, which adds more tasks of similar level",
+        "Job rotation, which moves staff between roles periodically",
+        "Job simplification, which breaks the work into narrower steps"
+      ],
+      "correct": 0,
+      "explanation": "Giving clerks planning, checking and decision-making responsibility is vertical loading, known as job enrichment. Enlargement adds similar tasks, rotation moves people between jobs, and simplification narrows tasks further, which would worsen disengagement.",
+      "skills": [
+        "job-design",
+        "job-enrichment"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-018",
+      "subcategory": "hr-job-analysis",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which item belongs in a person specification for an accounts clerk role?",
+      "context": "",
+      "options": [
+        "The duty to process supplier payments each week",
+        "Relevant bookkeeping experience and accuracy with figures",
+        "The reporting line to the finance manager",
+        "The overall purpose of the finance department"
+      ],
+      "correct": 1,
+      "explanation": "A person specification states the knowledge, skills, experience and attributes needed by the post holder. Duties, reporting lines and the purpose of the department belong in the job description or organisational documents.",
+      "skills": [
+        "person-specification",
+        "job-description"
+      ],
+      "roles": [
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "hrm-019",
+      "subcategory": "hr-job-analysis",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interview question: 'While writing a job description, the current job holder describes the role as far more complex than it appears, hoping for a higher grade. What do you do?' Which is the best answer?",
+      "context": "",
+      "options": [
+        "Accept the job holder's account without checking, because they know the job best",
+        "Use only the supervisor's account, because job holders are always biased about their roles",
+        "Cross-check with the supervisor, observe the work and review work records before writing the description",
+        "Copy a description of a similar job from another company and adjust the title"
+      ],
+      "correct": 2,
+      "explanation": "Triangulating several sources (job holder, supervisor, observation, records) gives a balanced, evidence-based picture. Relying on any one source risks exaggeration or omission, and copying another firm's description ignores the actual job.",
+      "skills": [
+        "job-analysis",
+        "data-triangulation",
+        "job-description"
+      ],
+      "roles": [
+        "hr-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-020",
+      "subcategory": "hr-job-analysis",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "In a person specification, what is the difference between essential and desirable criteria?",
+      "context": "",
+      "options": [
+        "Essential criteria apply to managers only; desirable criteria apply to other staff",
+        "Essential criteria are checked after the offer; desirable criteria are checked at shortlisting",
+        "Essential criteria apply to internal candidates only; desirable criteria apply to external candidates",
+        "Essential criteria must be met to be considered; desirable criteria help distinguish between otherwise suitable candidates"
+      ],
+      "correct": 3,
+      "explanation": "Essential criteria are the minimum needed to do the job and are used to screen applicants. Desirable criteria are extras used to choose between candidates who meet the essentials. Applying them consistently supports fair selection.",
+      "skills": [
+        "person-specification",
+        "shortlisting"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-021",
+      "subcategory": "hr-job-analysis",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A job description says the role requires lifting 25 kg boxes. The strongest candidate has a mobility impairment. In practice, lifting happens a few times a year and colleagues usually help. What is the best course of action?",
+      "context": "",
+      "options": [
+        "Reject the candidate because the written description lists lifting as a requirement",
+        "Check whether lifting is genuinely an essential function and whether adjustments would resolve it, then decide",
+        "Delete the lifting requirement from the description without checking how the job is really done",
+        "Offer the candidate the role at a lower grade than the one advertised"
+      ],
+      "correct": 1,
+      "explanation": "A requirement should be tested against how the job is actually performed and whether it is essential. Considering reasonable adjustments or task reallocation is fair and often practical. Rejecting automatically or rewriting the description to suit one case both skip the analysis.",
+      "skills": [
+        "essential-functions",
+        "reasonable-adjustments",
+        "job-description"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-022",
+      "subcategory": "hr-job-analysis",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main purpose of job rotation?",
+      "context": "",
+      "options": [
+        "To give employees more authority and control within a single job",
+        "To reduce the number of tasks in each job",
+        "To broaden employees' skills and reduce monotony by moving them between different jobs",
+        "To lower pay across departments"
+      ],
+      "correct": 2,
+      "explanation": "Job rotation moves employees between jobs at a similar level, which builds multi-skilling and variety and helps cover absences. Giving more authority within one job is job enrichment.",
+      "skills": [
+        "job-rotation",
+        "job-design"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-023",
+      "subcategory": "hr-training",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main purpose of an induction programme for new employees?",
+      "context": "",
+      "options": [
+        "To test whether the new starter should be dismissed in the first week",
+        "To replace all later job-specific training",
+        "To collect final references on the new starter",
+        "To help new starters settle in, understand the organisation and their role, and become productive"
+      ],
+      "correct": 3,
+      "explanation": "Induction (onboarding) welcomes new employees, explains the organisation, policies, safety and their role, and speeds time to productivity. It supports early retention but does not replace ongoing training.",
+      "skills": [
+        "onboarding",
+        "induction"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-024",
+      "subcategory": "hr-training",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In Kirkpatrick's four-level model of training evaluation, what does the first level measure?",
+      "context": "",
+      "options": [
+        "Participants' reactions: how they felt about the training",
+        "How much knowledge or skill participants gained",
+        "Whether participants changed their behaviour at work",
+        "The effect of the training on business results"
+      ],
+      "correct": 0,
+      "explanation": "Level one is reaction (satisfaction and perceived relevance). Level two is learning, level three is behaviour on the job, and level four is results for the organisation.",
+      "skills": [
+        "kirkpatrick-model",
+        "training-evaluation"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-025",
+      "subcategory": "hr-training",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "In a training needs analysis, which level examines the gap between an individual employee's current performance and the standard required?",
+      "context": "",
+      "options": [
+        "Organisational analysis, which looks at strategy and resources",
+        "Task analysis, which looks at what the job requires",
+        "Person analysis, which looks at who lacks the skills and why",
+        "Market analysis, which looks at competitor pay"
+      ],
+      "correct": 2,
+      "explanation": "Training needs analysis usually has three levels: organisation (goals and resources), task (skills the job demands) and person (who lacks them). The gap between actual and required performance for an individual is found through person analysis.",
+      "skills": [
+        "training-needs-analysis",
+        "person-analysis"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-026",
+      "subcategory": "hr-training",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A sales manager sees quarterly sales fall and asks HR to book a team training course straight away. What should HR do first?",
+      "context": "",
+      "options": [
+        "Book the course, because the manager knows the team best and has asked for it",
+        "Raise the sales targets as a motivator before checking anything else at all",
+        "Wait a full year to see whether sales recover before taking any action",
+        "Investigate causes such as skills, targets, tools and market conditions before deciding on training"
+      ],
+      "correct": 3,
+      "explanation": "Not every performance problem is a training problem. A brief needs analysis separates skill gaps from causes such as unrealistic targets, poor tools or market changes. Training only fixes a skills or knowledge gap.",
+      "skills": [
+        "training-needs-analysis",
+        "performance-gap"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-027",
+      "subcategory": "hr-training",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the most likely reason the training has not delivered results?",
+      "context": "After a customer-service course, 95% of trainees rated it excellent and test scores rose from 55% to 90%. Three months later, call monitoring shows trainees still use the old approach and complaints are unchanged. Supervisors have not discussed the course with the trainees or asked them to apply the new methods.",
+      "options": [
+        "The learning was not transferred to the job because supervisors gave no follow-up or reinforcement",
+        "The course taught nothing at all, as the improvement in test scores proves",
+        "The trainees disliked the course, as the high reaction scores prove",
+        "Complaints are caused only by customers, so training could never affect them"
+      ],
+      "correct": 0,
+      "explanation": "High reaction and learning scores show levels one and two worked. The failure is at level three (behaviour): without supervisor support and opportunities to apply the skills, learning is not transferred, so results (level four) do not change.",
+      "skills": [
+        "kirkpatrick-model",
+        "transfer-of-training",
+        "training-evaluation"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-028",
+      "subcategory": "hr-training",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which of the following is an on-the-job training method?",
+      "context": "",
+      "options": [
+        "A residential classroom course at an external centre",
+        "Job shadowing with an experienced colleague",
+        "A university evening degree programme",
+        "A conference seminar held abroad"
+      ],
+      "correct": 1,
+      "explanation": "On-the-job methods take place in the real work setting, such as shadowing, coaching, job rotation and supervised practice. Classroom courses, degrees and conferences take place away from the job and are off-the-job methods.",
+      "skills": [
+        "on-the-job-training",
+        "training-methods"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-029",
+      "subcategory": "hr-training",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A course for 20 employees costs a trainer fee of 3,600, venue hire of 800 and materials at 30 per participant. What is the total cost per participant?",
+      "context": "",
+      "options": [
+        "220",
+        "210",
+        "180",
+        "250"
+      ],
+      "correct": 3,
+      "explanation": "Materials = 20 x 30 = 600. Total = 3,600 + 800 + 600 = 5,000. Per participant = 5,000 / 20 = 250. 220 leaves out the materials (4,400/20), 210 omits the venue (4,200/20), and 180 counts only the trainer fee.",
+      "skills": [
+        "training-cost",
+        "training-budget"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-030",
+      "subcategory": "hr-training",
+      "difficulty": 1,
+      "kind": "interview",
+      "question": "Interview question: 'How would you make a new starter's first week effective?' Which is the best answer?",
+      "context": "",
+      "options": [
+        "Plan the first week, arrange equipment and access beforehand, assign a buddy and hold check-ins",
+        "Leave them to explore alone so that they learn to be independent quickly",
+        "Give them the policy handbook to read and meet them again after a month",
+        "Put them straight into a full workload to see how they cope under pressure"
+      ],
+      "correct": 0,
+      "explanation": "Good onboarding is planned: preparation before day one, a clear schedule, a buddy and check-ins. This builds confidence and speeds productivity. Leaving people alone or overloading them increases early turnover.",
+      "skills": [
+        "onboarding",
+        "new-starter-experience"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-031",
+      "subcategory": "hr-training",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interview question: 'A line manager says there is no training budget and the team will simply learn on the job. How do you respond?' Which is the best answer?",
+      "context": "",
+      "options": [
+        "Accept the decision because budgets are the manager's responsibility to set and defend",
+        "Link the need to business goals, show the cost of errors or lost output, and propose low-cost options",
+        "Escalate directly to the chief executive without first speaking to the manager",
+        "Book the training anyway and charge it to another department's budget quietly"
+      ],
+      "correct": 1,
+      "explanation": "An effective HR partner builds a business case, quantifies the cost of not training and offers realistic alternatives such as coaching or e-learning. Simply accepting, going over the manager's head or misusing budgets all fail professionally.",
+      "skills": [
+        "business-case",
+        "training-budget",
+        "stakeholder-management"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-032",
+      "subcategory": "hr-training",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which statement best distinguishes development from training?",
+      "context": "",
+      "options": [
+        "Development targets skills for the current job, whereas training prepares people for future roles",
+        "Development is only for senior managers, and training is only for junior staff",
+        "Development is broader and longer term, preparing people for future roles, whereas training targets skills for the current job",
+        "Development is always delivered by external providers, and training only by managers"
+      ],
+      "correct": 2,
+      "explanation": "Training addresses specific skills needed now. Development is a wider, longer-term growth process, including career progression and capability for future roles. Both can be offered to all levels and in many formats.",
+      "skills": [
+        "training-vs-development",
+        "learning-and-development"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-033",
+      "subcategory": "hr-training",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A training programme cost 5,000. In the following year it saved 8,000 in rework costs. Using ROI = (benefit - cost) / cost, what is the return on investment?",
+      "context": "",
+      "options": [
+        "60%",
+        "160%",
+        "37.5%",
+        "3,000"
+      ],
+      "correct": 0,
+      "explanation": "Net benefit = 8,000 - 5,000 = 3,000. ROI = 3,000 / 5,000 = 0.60, or 60%. 160% divides the gross benefit by the cost, 37.5% divides the net benefit by the benefit, and 3,000 is the net benefit, not a percentage.",
+      "skills": [
+        "training-roi",
+        "training-evaluation"
+      ],
+      "roles": [
+        "hr-officer",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-034",
+      "subcategory": "hr-performance",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which of the following is a SMART objective for a customer-support agent?",
+      "context": "",
+      "options": [
+        "Improve customer service skills and become more helpful to clients",
+        "Resolve 85% of tickets at first contact by 30 June, measured through the ticket system",
+        "Do the best possible job on tickets throughout the year",
+        "Keep customers happy and try to receive good feedback"
+      ],
+      "correct": 1,
+      "explanation": "SMART objectives are Specific, Measurable, Achievable, Relevant and Time-bound. The correct option states a measure (85%), a deadline and a source of data. The others are vague and cannot be assessed objectively.",
+      "skills": [
+        "smart-goals",
+        "objective-setting"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-035",
+      "subcategory": "hr-performance",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A manager rates an employee highly on every criterion because the employee is outstanding at one very visible skill. Which rating error is this?",
+      "context": "",
+      "options": [
+        "Recency effect",
+        "Leniency bias",
+        "Halo effect",
+        "Central tendency"
+      ],
+      "correct": 2,
+      "explanation": "The halo effect occurs when one strong characteristic colours the rating of all others. Recency is over-weighting recent events, leniency is rating everyone too generously, and central tendency is rating everyone in the middle.",
+      "skills": [
+        "rating-errors",
+        "halo-effect",
+        "performance-appraisal"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-036",
+      "subcategory": "hr-performance",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Almost everyone in a manager's team receives 'meets expectations', even though their results differ widely. Which rating error does this show?",
+      "context": "",
+      "options": [
+        "Halo effect",
+        "Strictness bias",
+        "Similar-to-me bias",
+        "Central tendency"
+      ],
+      "correct": 3,
+      "explanation": "Central tendency is the habit of rating most people near the midpoint to avoid difficult conversations or judgement. Rater training and clear behavioural standards help reduce it.",
+      "skills": [
+        "rating-errors",
+        "central-tendency",
+        "performance-appraisal"
+      ],
+      "roles": [
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "hrm-037",
+      "subcategory": "hr-performance",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "At the annual review, a manager rates an employee mainly on the last six weeks and overlooks strong results from earlier in the year. Which practice would best prevent this?",
+      "context": "",
+      "options": [
+        "Move the review meeting to the start of the review year",
+        "Keep brief notes and examples through the year and hold regular check-ins",
+        "Ask the employee to produce the only rating for themselves",
+        "Replace ratings with a single overall comment from the manager"
+      ],
+      "correct": 1,
+      "explanation": "This is recency error. Recording evidence over the full review period and discussing performance regularly gives a balanced basis for the rating. Changing the meeting date or relying on one source does not fix the cause.",
+      "skills": [
+        "recency-effect",
+        "performance-records",
+        "check-ins"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-038",
+      "subcategory": "hr-performance",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main feature of 360-degree feedback?",
+      "context": "",
+      "options": [
+        "Employees are rated only by their direct manager, once a year, in a single meeting",
+        "Employees rate only themselves against their own targets, with no outside input",
+        "Feedback is gathered from several sources, such as managers, peers, direct reports and customers",
+        "Ratings are forced into a fixed distribution across the whole company each year"
+      ],
+      "correct": 2,
+      "explanation": "360-degree feedback collects views from multiple perspectives around the person. It gives a broader picture of behaviour and is mostly used for development rather than as the only basis for pay decisions.",
+      "skills": [
+        "360-feedback",
+        "performance-appraisal"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-039",
+      "subcategory": "hr-performance",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the most appropriate step for HR to take?",
+      "context": "Two managers lead similar support teams with similar volumes, quality scores and customer feedback. Ana rated 80% of her team 'exceeds expectations'. Ben rated 5% of his team the same. Bonuses depend on the rating, and staff in Ben's team say the process is unfair.",
+      "options": [
+        "Automatically reduce Ana's ratings so that her distribution matches Ben's",
+        "Remove ratings and bonuses altogether until a new scheme can be designed",
+        "Instruct Ben to raise his ratings without discussing any evidence first",
+        "Hold calibration sessions where managers compare evidence and standards before ratings are final"
+      ],
+      "correct": 3,
+      "explanation": "The gap suggests inconsistent standards (leniency in one team, strictness in the other). Calibration sessions align managers on what each rating means, using evidence. Mechanical adjustments or scrapping the system do not address the cause.",
+      "skills": [
+        "calibration",
+        "leniency-bias",
+        "fair-appraisal"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-040",
+      "subcategory": "hr-performance",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interview question: 'An employee says their appraisal rating is unfair because the manager ignored their main project. What do you do?' Which is the best answer?",
+      "context": "",
+      "options": [
+        "Listen, ask for evidence, review it with the manager and, if unresolved, explain the appeal route",
+        "Tell them ratings are final and cannot be questioned by anyone in the business",
+        "Change the rating immediately without checking the facts, to keep the peace",
+        "Advise them to raise the complaint publicly in the next team meeting"
+      ],
+      "correct": 0,
+      "explanation": "A fair process lets the employee state their case, weighs evidence with the manager, and provides a route for review. Changing ratings without evidence undermines the system, and dismissing the concern damages trust.",
+      "skills": [
+        "appraisal-disputes",
+        "fair-process",
+        "stakeholder-management"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-041",
+      "subcategory": "hr-performance",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which kind of feedback is most likely to help an employee improve?",
+      "context": "",
+      "options": [
+        "General praise or criticism given once a year",
+        "Comments about the employee's personality traits",
+        "Timely, specific feedback about observable behaviour and its impact",
+        "Feedback given in front of colleagues so that it is transparent"
+      ],
+      "correct": 2,
+      "explanation": "Effective feedback is prompt, specific, behaviour-focused and delivered privately. Vague or personality-based comments give nothing to act on and can provoke defensiveness.",
+      "skills": [
+        "feedback",
+        "coaching"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-042",
+      "subcategory": "hr-performance",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Dev's performance has declined for three months, and the manager wants to start a formal improvement plan. Which element is essential for the plan to be fair?",
+      "context": "",
+      "options": [
+        "A pre-decided outcome of dismissal if any target is missed",
+        "A plan written without Dev's input and sent only by email",
+        "No time frame, so it can continue until performance improves",
+        "Clear, measurable expectations, support offered, and agreed review dates"
+      ],
+      "correct": 3,
+      "explanation": "A fair improvement plan is specific, supported (training or coaching), time-bound and reviewed with the employee. Pre-deciding the outcome or excluding the employee undermines fairness and trust.",
+      "skills": [
+        "performance-improvement-plan",
+        "fair-process",
+        "coaching"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-043",
+      "subcategory": "hr-performance",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "Why might a behaviourally anchored rating scale (BARS) be preferred to a simple scale labelled 'poor' to 'good'?",
+      "context": "",
+      "options": [
+        "Each rating point is tied to examples of specific behaviour, which makes raters more consistent",
+        "It needs no rater training at all, because the scale explains itself to every manager",
+        "It removes the need for managers to observe employees' work during the review period",
+        "It ranks employees directly against each other in a league table of overall results"
+      ],
+      "correct": 0,
+      "explanation": "BARS describes what behaviour looks like at each level, reducing ambiguity and rater differences. It still requires observation and training, and it rates against standards rather than ranking people.",
+      "skills": [
+        "bars",
+        "appraisal-methods",
+        "rating-errors"
+      ],
+      "roles": [
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "hrm-044",
+      "subcategory": "hr-performance",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interview question: 'Tell us about a time you gave difficult feedback.' Which answer best shows good practice?",
+      "context": "",
+      "options": [
+        "I told them to improve and left them to work out for themselves how to do it",
+        "I described specific incidents and their effect, listened to their view, agreed actions and followed up",
+        "I waited until the formal review so that everything could be recorded in one place",
+        "I raised it in the team meeting so that everyone could learn from the example"
+      ],
+      "correct": 1,
+      "explanation": "The strong answer shows specific evidence, a two-way conversation, agreed actions and follow-up. Delaying, giving vague instructions or criticising in public are poor practice.",
+      "skills": [
+        "difficult-conversations",
+        "feedback",
+        "behavioural-interview"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-045",
+      "subcategory": "hr-performance",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A top salesperson beats every target but regularly belittles colleagues, and two colleagues have asked to transfer. How should this be handled in the annual appraisal?",
+      "context": "",
+      "options": [
+        "Rate only the sales figures, because numbers are objective and behaviour is subjective",
+        "Give the lowest overall rating without explaining to the person why it was given",
+        "Leave it out of the appraisal and mention it informally at some later point",
+        "Assess results and behaviours, give specific feedback on the conduct, and set behavioural expectations"
+      ],
+      "correct": 3,
+      "explanation": "Appraisal should cover what is achieved and how it is achieved. Behaviour that harms colleagues needs specific feedback and expectations. Ignoring it signals that results excuse conduct; a rating with no explanation is unfair.",
+      "skills": [
+        "performance-appraisal",
+        "behavioural-standards",
+        "feedback"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-046",
+      "subcategory": "hr-employee-relations",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is a grievance in an employment setting?",
+      "context": "",
+      "options": [
+        "A formal complaint raised by an employee about their treatment or conditions",
+        "A sanction issued by the employer in response to proven misconduct",
+        "A rule that sets the hours employees must work each week",
+        "A survey that measures how satisfied employees are with the company"
+      ],
+      "correct": 0,
+      "explanation": "A grievance is a concern or complaint an employee raises with the employer, usually through a defined procedure. A sanction is a disciplinary outcome, and surveys are a separate listening tool.",
+      "skills": [
+        "grievance",
+        "employee-relations"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-047",
+      "subcategory": "hr-employee-relations",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "How does employee engagement differ from job satisfaction?",
+      "context": "",
+      "options": [
+        "They mean exactly the same thing and can be used interchangeably in reports",
+        "Engagement is commitment and willingness to give extra effort; satisfaction is contentment with the job",
+        "Engagement is measured only by attendance, and satisfaction only by pay level",
+        "Engagement applies only to managers, and satisfaction only to other staff"
+      ],
+      "correct": 1,
+      "explanation": "A satisfied employee may be content but do the minimum. An engaged employee is emotionally committed and willing to go beyond the minimum. Both can be measured by surveys and other indicators.",
+      "skills": [
+        "employee-engagement",
+        "job-satisfaction"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-048",
+      "subcategory": "hr-employee-relations",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "An employee tells an HR officer informally that a colleague repeatedly makes inappropriate comments about them, but adds 'please don't do anything'. What is the most appropriate response?",
+      "context": "",
+      "options": [
+        "Do nothing, because the employee asked and the matter should simply be closed",
+        "Confront the colleague in the next team meeting so that everybody hears about it",
+        "Take it seriously, explain the options and the duty to act, record it and arrange an impartial process",
+        "Tell the employee to sort it out directly with the colleague on their own"
+      ],
+      "correct": 2,
+      "explanation": "Once an employer is aware of possible harassment, it has a duty to respond. HR should be supportive, explain the process, document the conversation and ensure impartial handling. Ignoring it or confronting publicly risks harm and unfairness.",
+      "skills": [
+        "harassment-complaints",
+        "investigation",
+        "employee-relations"
+      ],
+      "roles": [
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "hrm-049",
+      "subcategory": "hr-employee-relations",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Before a disciplinary hearing about alleged misconduct, which step best supports a fair process?",
+      "context": "",
+      "options": [
+        "Giving the employee written details of the allegation and evidence, with time to prepare",
+        "Deciding the sanction in advance so that the meeting itself can be kept short",
+        "Telling the employee about the allegation only when they arrive at the meeting",
+        "Refusing to show the employee the witness statements relied on by the manager"
+      ],
+      "correct": 0,
+      "explanation": "Fair process includes notice of the allegations and evidence, a reasonable chance to prepare and respond, and an unbiased decision-maker. Pre-judging or surprise undermines fairness.",
+      "skills": [
+        "disciplinary-process",
+        "natural-justice"
+      ],
+      "roles": [
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "hrm-050",
+      "subcategory": "hr-employee-relations",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the best way to improve the fairness of this process?",
+      "context": "Nadia files a grievance alleging that her manager, Karl, excluded her from projects after she reported an error. HR assigns Joel, who is Karl's close friend and the department head, to investigate the complaint and decide the outcome.",
+      "options": [
+        "Let Karl respond to the grievance first and then let Joel decide the outcome",
+        "Appoint an investigator and decision-maker who are impartial and not close to either person",
+        "Keep Joel in both roles but ask him to be extra careful and to record his reasons",
+        "Close the grievance as unproven without carrying out any investigation at all"
+      ],
+      "correct": 1,
+      "explanation": "Impartiality is central to a fair grievance process. A close personal link creates a real or apparent conflict of interest. Appointing neutral people protects everyone and the integrity of the outcome.",
+      "skills": [
+        "grievance-process",
+        "impartiality",
+        "conflict-of-interest"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-051",
+      "subcategory": "hr-employee-relations",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A company began the year with 190 employees and ended with 210. Eighteen employees left during the year. Using the average headcount, what was the annual turnover rate?",
+      "context": "",
+      "options": [
+        "9.5%",
+        "8.6%",
+        "9%",
+        "4.5%"
+      ],
+      "correct": 2,
+      "explanation": "Average headcount = (190 + 210) / 2 = 200. Turnover = 18 / 200 = 0.09, or 9%. 9.5% uses the opening headcount, 8.6% uses the closing headcount, and 4.5% divides by the sum of both headcounts.",
+      "skills": [
+        "turnover-rate",
+        "hr-metrics"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-052",
+      "subcategory": "hr-employee-relations",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main purpose of an exit interview?",
+      "context": "",
+      "options": [
+        "To persuade every leaver to withdraw their resignation",
+        "To decide the final pay settlement",
+        "To gather evidence for disciplining remaining staff",
+        "To learn why employees leave and identify issues that could improve retention"
+      ],
+      "correct": 3,
+      "explanation": "Exit interviews gather honest feedback about management, pay, development, workload and culture. Themes across leavers can guide retention actions. They are not for negotiating pay or punishing others.",
+      "skills": [
+        "exit-interviews",
+        "retention"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-053",
+      "subcategory": "hr-employee-relations",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A team of 6 employees was each scheduled to work 20 days in a month. In total they were absent for 9 days. What is the absence rate?",
+      "context": "",
+      "options": [
+        "92.5%",
+        "7.5%",
+        "45%",
+        "150%"
+      ],
+      "correct": 1,
+      "explanation": "Scheduled days = 6 x 20 = 120. Absence rate = 9 / 120 = 0.075, or 7.5%. 92.5% is the attendance rate, 45% divides by one person's days (9/20), and 150% divides by the number of people (9/6).",
+      "skills": [
+        "absence-rate",
+        "hr-metrics"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-054",
+      "subcategory": "hr-employee-relations",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interview question: 'Two team members are in conflict, and one asks you to promise to keep everything they say confidential. How do you respond?' Which is the best answer?",
+      "context": "",
+      "options": [
+        "Promise complete confidentiality, because that is the only way to build trust with them",
+        "Refuse to listen unless a formal complaint has been filed through the proper channel",
+        "Explain you will share only on a need-to-know basis, but cannot promise secrecy if safety or policy issues arise",
+        "Pass their account to the other person at once so that the conflict is resolved faster"
+      ],
+      "correct": 2,
+      "explanation": "HR should be honest about the limits of confidentiality. Over-promising can force a breach of trust later, refusing to listen blocks early resolution, and disclosing without care can escalate the conflict.",
+      "skills": [
+        "confidentiality",
+        "conflict-resolution",
+        "mediation"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-055",
+      "subcategory": "hr-employee-relations",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Exit interviews show that many people leaving within six months say the job was different from what was advertised. What is the most effective response?",
+      "context": "",
+      "options": [
+        "Make the advert more attractive by stressing only the best aspects",
+        "Extend the probation period without changing recruitment",
+        "Stop doing exit interviews because they produce negative data",
+        "Align the advert with the real role and provide a realistic job preview during selection"
+      ],
+      "correct": 3,
+      "explanation": "Early leavers citing a mismatch indicate unrealistic expectations. Accurate adverts and realistic previews let candidates self-select and reduce early turnover. Hiding the truth or ending feedback does not fix the cause.",
+      "skills": [
+        "realistic-job-preview",
+        "retention",
+        "exit-interviews"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-056",
+      "subcategory": "hr-employee-relations",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "An engagement survey shows the lowest scores on recognition and on communication from senior leaders. What is the best next step?",
+      "context": "",
+      "options": [
+        "Share the results openly, discuss them with staff and agree actions with owners and dates",
+        "Keep the results confidential within the senior leadership team only",
+        "Wait until next year's survey to see whether the scores change by themselves",
+        "Hold one social event and treat the issue as solved for the time being"
+      ],
+      "correct": 0,
+      "explanation": "Surveys only build engagement when the results lead to visible, agreed action. Sharing the results, involving employees and assigning accountability shows that feedback matters.",
+      "skills": [
+        "engagement-survey",
+        "action-planning",
+        "employee-engagement"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-057",
+      "subcategory": "hr-employee-relations",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interview question: 'Morale has dropped after a restructuring. What would you do first as an HR officer?' Which is the best answer?",
+      "context": "",
+      "options": [
+        "Wait for morale to recover naturally as people get used to the new structure",
+        "Send a motivational message and avoid discussing the restructuring itself",
+        "Listen through forums and one-to-ones, communicate openly about what is happening and why, then act",
+        "Offer a one-off bonus to every employee straight away to lift spirits"
+      ],
+      "correct": 2,
+      "explanation": "Understanding employees' concerns and communicating honestly are the foundation for rebuilding trust after change. Silence, motivational messages without substance, or quick financial fixes do not address the causes.",
+      "skills": [
+        "change-management",
+        "employee-communication",
+        "morale"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-058",
+      "subcategory": "hr-compensation",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the difference between gross pay and net pay?",
+      "context": "",
+      "options": [
+        "Gross pay is after deductions; net pay is before deductions",
+        "Gross pay includes only basic salary; net pay includes overtime",
+        "Gross pay is paid yearly; net pay is paid monthly",
+        "Gross pay is before deductions; net pay is what the employee receives after deductions"
+      ],
+      "correct": 3,
+      "explanation": "Gross pay is the total earned before deductions such as income tax and pension contributions. Net (take-home) pay is the amount paid after those deductions.",
+      "skills": [
+        "gross-pay",
+        "net-pay",
+        "payroll-basics"
+      ],
+      "roles": [
+        "hr-officer",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-059",
+      "subcategory": "hr-compensation",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main purpose of job evaluation?",
+      "context": "",
+      "options": [
+        "To rank the relative worth of jobs so that they can be placed in a pay structure",
+        "To measure how well each employee is performing against their individual targets",
+        "To decide which employees should be promoted into the next level of the structure",
+        "To forecast the future vacancies that will arise because of growth or turnover"
+      ],
+      "correct": 0,
+      "explanation": "Job evaluation compares jobs (not people) using factors such as skills, responsibility and effort, so that jobs can be graded and paid fairly relative to each other.",
+      "skills": [
+        "job-evaluation",
+        "pay-structure"
+      ],
+      "roles": [
+        "hr-officer",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-060",
+      "subcategory": "hr-compensation",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "How does 'equity' in pay differ from strict 'equality'?",
+      "context": "",
+      "options": [
+        "Equity means everyone receives exactly the same pay, whatever their job, performance or length of service",
+        "Equity allows differences justified by job value, performance or experience applied consistently; equality pays all the same",
+        "Equity means pay is set by the external market rate alone, ignoring the content or size of the job",
+        "Equity means pay is set by length of service alone, so that long-serving staff always earn the most"
+      ],
+      "correct": 1,
+      "explanation": "Equity concerns fairness: people in similar jobs are paid similarly, and differences must be explainable by objective factors. Equality in the strict sense would ignore differences in job size and contribution.",
+      "skills": [
+        "pay-equity",
+        "internal-equity",
+        "reward-principles"
+      ],
+      "roles": [
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "hrm-061",
+      "subcategory": "hr-compensation",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Marco's basic rate is 20 per hour. Last week he worked 6 hours of overtime paid at 1.5 times the basic rate. What is his overtime pay for those hours?",
+      "context": "",
+      "options": [
+        "120",
+        "150",
+        "240",
+        "180"
+      ],
+      "correct": 3,
+      "explanation": "Overtime rate = 20 x 1.5 = 30 per hour. For 6 hours: 30 x 6 = 180. 120 ignores the premium, 150 uses 1.25 times, and 240 uses double time.",
+      "skills": [
+        "overtime-pay",
+        "payroll-calculation"
+      ],
+      "roles": [
+        "hr-officer",
+        "finance-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-062",
+      "subcategory": "hr-compensation",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A new employee on a monthly salary of 3,600 works 15 of the month's 20 working days because they started partway through. What is the pro-rata salary for that month?",
+      "context": "",
+      "options": [
+        "2,700",
+        "900",
+        "4,800",
+        "2,880"
+      ],
+      "correct": 0,
+      "explanation": "Daily rate = 3,600 / 20 = 180. For 15 days: 180 x 15 = 2,700 (or 3,600 x 15/20). 900 is the pay for the 5 days not worked, 4,800 inverts the fraction, and 2,880 uses 16 days.",
+      "skills": [
+        "pro-rata-pay",
+        "payroll-calculation"
+      ],
+      "roles": [
+        "hr-officer",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-063",
+      "subcategory": "hr-compensation",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "An employee has gross monthly pay of 4,000. Deductions are a pension contribution of 5% of gross pay, income tax of 600 and a union fee of 50. What is the net pay?",
+      "context": "",
+      "options": [
+        "3,200",
+        "3,150",
+        "3,350",
+        "3,400"
+      ],
+      "correct": 1,
+      "explanation": "Pension = 5% x 4,000 = 200. Total deductions = 200 + 600 + 50 = 850. Net pay = 4,000 - 850 = 3,150. 3,200 omits the union fee, 3,350 omits the pension, and 3,400 deducts only the tax.",
+      "skills": [
+        "payroll-deductions",
+        "net-pay",
+        "payroll-calculation"
+      ],
+      "roles": [
+        "hr-officer",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-064",
+      "subcategory": "hr-compensation",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the best response to this pay situation?",
+      "context": "A firm's pay range for analysts is 40,000 to 55,000. To win recruits in a tight market it started new analysts at 52,000. Analysts with four years' service earn 48,000. Several long-serving analysts have resigned, citing unfairness.",
+      "options": [
+        "Immediately lower new hires' offers to below the level of existing salaries",
+        "Tell long-serving staff that experience is not rewarded in this organisation",
+        "Review market data and the pay structure, then adjust existing pay where justified",
+        "Keep salaries confidential and hope that the issue does not get noticed"
+      ],
+      "correct": 2,
+      "explanation": "New hires paid more than experienced staff is pay compression and damages internal equity and retention. The remedy is a structured review using market and internal data, adjusting pay where justified, not hiding or ignoring it.",
+      "skills": [
+        "pay-compression",
+        "internal-equity",
+        "retention"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-065",
+      "subcategory": "hr-compensation",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which of the following is an indirect (non-cash) element of an employee's total reward?",
+      "context": "",
+      "options": [
+        "Employer-paid health insurance cover",
+        "Basic salary",
+        "A cash performance bonus",
+        "Overtime payments"
+      ],
+      "correct": 0,
+      "explanation": "Benefits such as health cover, pensions and paid leave are indirect compensation. Basic salary, bonuses and overtime are paid directly as cash.",
+      "skills": [
+        "benefits",
+        "total-reward"
+      ],
+      "roles": [
+        "hr-officer",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-066",
+      "subcategory": "hr-compensation",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A pay audit finds that employees in one demographic group are paid noticeably less on average than others within the same grade. What is the best first step?",
+      "context": "",
+      "options": [
+        "Raise everyone in the grade by the same percentage so that nobody is disadvantaged",
+        "Compare like-for-like roles, investigate the causes, and correct differences that are not objectively justified",
+        "Assume the differences reflect personal choices and take no further action on them",
+        "Freeze the pay of the higher-paid employees until the average gap has closed"
+      ],
+      "correct": 1,
+      "explanation": "A pay gap within a grade needs analysis: compare comparable jobs, examine factors such as experience, performance and starting pay, and correct unjustified differences. Across-the-board rises or freezes do not remove the unexplained gaps.",
+      "skills": [
+        "pay-equity",
+        "pay-audit",
+        "fair-pay"
+      ],
+      "roles": [
+        "hr-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-067",
+      "subcategory": "hr-compensation",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is a pay grade or pay band?",
+      "context": "",
+      "options": [
+        "The set of benefits that is offered to all employees in the company",
+        "A single fixed salary that is paid for every job in the organisation",
+        "A pay range, with a minimum and maximum, for jobs of similar value",
+        "The formula used to calculate sales commission for field sales roles"
+      ],
+      "correct": 2,
+      "explanation": "A pay structure groups jobs of similar worth into grades, each with a pay range. This provides consistency while allowing differences for experience and performance within the range.",
+      "skills": [
+        "pay-grades",
+        "pay-structure"
+      ],
+      "roles": [
+        "hr-officer",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-068",
+      "subcategory": "hr-compensation",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interview question: 'A senior manager asks you to pay a high-performing employee above the maximum of their pay grade, saying only that they are brilliant. What do you do?' Which is the best answer?",
+      "context": "",
+      "options": [
+        "Approve it immediately, since the manager has described the employee's performance as high",
+        "Refuse any exception to the pay grade under all circumstances, whatever the justification",
+        "Pay the extra through an informal cash allowance so that the structure is bypassed",
+        "Ask for the business case and market evidence, check equity with peers, and use the approved exception process"
+      ],
+      "correct": 3,
+      "explanation": "HR should protect the pay structure while being flexible: request evidence, consider equity with peers, and use a documented exception route. Approving without evidence or hiding pay outside the system creates inequity and control risk.",
+      "skills": [
+        "pay-structure",
+        "stakeholder-management",
+        "internal-equity"
+      ],
+      "roles": [
+        "hr-officer",
+        "finance-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-069",
+      "subcategory": "hr-planning",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the aim of human resource planning?",
+      "context": "",
+      "options": [
+        "To set the annual pay increase that each employee will receive",
+        "To have the right number of people with the right skills at the right time",
+        "To record daily attendance and absence for every employee in the firm",
+        "To reduce the size of the workforce a little more every single year"
+      ],
+      "correct": 1,
+      "explanation": "HR planning (workforce planning) forecasts future labour needs and supply, and plans actions such as recruitment, training and redeployment to close gaps in numbers and skills.",
+      "skills": [
+        "hr-planning",
+        "workforce-planning"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-070",
+      "subcategory": "hr-planning",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which technique gathers and refines expert opinions through several anonymous rounds of questions to forecast labour demand?",
+      "context": "",
+      "options": [
+        "Ratio analysis",
+        "Trend analysis",
+        "Delphi technique",
+        "Skills inventory"
+      ],
+      "correct": 2,
+      "explanation": "The Delphi technique collects forecasts from experts, shares anonymous summaries and repeats until a consensus emerges. Ratio and trend analysis use historical data, and a skills inventory records existing employee skills (supply).",
+      "skills": [
+        "demand-forecasting",
+        "delphi-technique"
+      ],
+      "roles": [
+        "hr-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-071",
+      "subcategory": "hr-planning",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A department has 200 employees and will need 220 next year. Based on past data, 10% of current employees will leave and no transfers in are expected. How many new hires are needed?",
+      "context": "",
+      "options": [
+        "20",
+        "42",
+        "22",
+        "40"
+      ],
+      "correct": 3,
+      "explanation": "Expected leavers = 10% x 200 = 20, leaving 180. Required 220 - 180 = 40 hires. 20 is the growth only, 42 adds 10% of 220 as leavers, and 22 is 10% of 220 wrongly used alone.",
+      "skills": [
+        "supply-forecasting",
+        "hiring-plan",
+        "hr-planning"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-072",
+      "subcategory": "hr-planning",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Why should employee medical information normally be kept separate from the general personnel file with restricted access?",
+      "context": "",
+      "options": [
+        "It is sensitive, so only those with a legitimate need should see it",
+        "Medical information has no relevance to HR",
+        "Managers must keep it on their own desks",
+        "It is more efficient to store it in a different cabinet"
+      ],
+      "correct": 0,
+      "explanation": "Health data is sensitive personal data. Limiting access to people who genuinely need it, and storing it securely and separately, protects privacy and meets data protection expectations.",
+      "skills": [
+        "hr-records",
+        "confidentiality",
+        "data-protection"
+      ],
+      "roles": [
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "hrm-073",
+      "subcategory": "hr-planning",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Under basic data protection principles, what should an HR team do with the personal data it collects from applicants?",
+      "context": "",
+      "options": [
+        "Collect as much information as possible in case it turns out to be useful later",
+        "Share it with any manager who asks for it, as they are all part of the business",
+        "Collect only what is needed, keep it secure, and keep it no longer than necessary",
+        "Keep it indefinitely so that the company never has to rebuild a record"
+      ],
+      "correct": 2,
+      "explanation": "Core principles include purpose limitation, data minimisation, security and limited retention. Over-collection, unrestricted sharing and indefinite retention all breach these principles.",
+      "skills": [
+        "data-protection",
+        "hr-records",
+        "data-minimisation"
+      ],
+      "roles": [
+        "hr-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-074",
+      "subcategory": "hr-planning",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A manager asks HR for a colleague's salary and past warning history 'out of interest'. What should the HR officer do?",
+      "context": "",
+      "options": [
+        "Provide it, because the manager is senior and is entitled to know about the team",
+        "Provide the salary but not the warnings, as pay is less sensitive information",
+        "Provide it and ask the manager to promise not to share it with anyone else",
+        "Decline, explaining that the information is confidential and shared only where there is a need"
+      ],
+      "correct": 3,
+      "explanation": "Personnel information should be disclosed only to those with a genuine business need. Curiosity or seniority is not a legitimate reason. Partial disclosure still breaches confidentiality.",
+      "skills": [
+        "confidentiality",
+        "hr-records",
+        "need-to-know"
+      ],
+      "roles": [
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "hrm-075",
+      "subcategory": "hr-planning",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Which approach best reflects succession planning for this role?",
+      "context": "The only person who can run the company's payroll system, Rina, plans to retire in 14 months. Documentation is minimal and no one else has been trained. Two junior team members show potential but have limited experience.",
+      "options": [
+        "Identify and develop successors now, with documented procedures and a time-bound development plan",
+        "Wait until Rina retires and then recruit an external replacement for the vacancy",
+        "Ask Rina to stay on indefinitely so that the knowledge is never lost",
+        "Promote the longest-serving employee into the role regardless of their skills"
+      ],
+      "correct": 0,
+      "explanation": "Succession planning prepares people in advance for critical roles. With 14 months' notice there is time to document processes, develop successors and reduce single-person risk.",
+      "skills": [
+        "succession-planning",
+        "knowledge-transfer",
+        "workforce-planning"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-076",
+      "subcategory": "hr-planning",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "An HR officer accidentally emails a spreadsheet of all employees' salaries to the whole company. What should be done first?",
+      "context": "",
+      "options": [
+        "Say nothing and hope that nobody opens the attachment or notices it",
+        "Report it at once under the incident procedure, contain it and ask recipients to delete it",
+        "Wait to see whether anyone complains before deciding whether to act",
+        "Delete the message from the sender's own sent folder and consider it done"
+      ],
+      "correct": 1,
+      "explanation": "Prompt reporting and containment limit harm and allow the organisation to assess its obligations. Hiding a data incident or doing a partial clean-up makes things worse.",
+      "skills": [
+        "data-breach",
+        "confidentiality",
+        "payroll-data"
+      ],
+      "roles": [
+        "hr-officer",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-077",
+      "subcategory": "hr-planning",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interview question: 'How do you decide how long to keep an employee's records after they leave?' Which is the best answer?",
+      "context": "",
+      "options": [
+        "Keep everything forever, in case someone might need a record at some point",
+        "Delete the whole file on the employee's last day to avoid any storage risk",
+        "Let each line manager decide individually how long to keep what they hold",
+        "Follow the retention schedule, based on legal and business needs, then dispose of records securely"
+      ],
+      "correct": 3,
+      "explanation": "A retention schedule sets how long each type of record is held, balancing legal requirements and business needs, followed by secure disposal. Keeping everything or deleting immediately both create risk.",
+      "skills": [
+        "records-retention",
+        "hr-documentation",
+        "data-protection"
+      ],
+      "roles": [
+        "hr-officer",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-078",
+      "subcategory": "hr-planning",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "Automation will cut demand for manual order-entry staff by 40% over two years, while demand for data-analysis skills will grow. What is the best workforce-planning response?",
+      "context": "",
+      "options": [
+        "Analyse skills gaps, retrain or redeploy where feasible, and phase any reductions with consultation",
+        "Dismiss all order-entry staff straight away and hire data analysts to replace them",
+        "Freeze all hiring and training until the effect of the automation is much clearer",
+        "Wait until the technology actually arrives and then deal with any staffing problems"
+      ],
+      "correct": 0,
+      "explanation": "Planning ahead with demand and supply analysis lets the organisation retrain, redeploy and phase changes, reducing disruption and cost. Abrupt dismissals or inaction waste skills and create risk.",
+      "skills": [
+        "workforce-planning",
+        "skills-gap-analysis",
+        "redeployment"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-079",
+      "subcategory": "hr-org-behavior",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "An employer offers a pension plan and guarantees of job security. Which level of Maslow's hierarchy of needs do these mainly address?",
+      "context": "",
+      "options": [
+        "Physiological needs",
+        "Safety needs",
+        "Esteem needs",
+        "Self-actualisation needs"
+      ],
+      "correct": 1,
+      "explanation": "Security of income, employment and future retirement relates to the safety level. Physiological needs are basic requirements such as food and rest, esteem relates to recognition, and self-actualisation to fulfilling one's potential.",
+      "skills": [
+        "maslow",
+        "motivation-theory"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-080",
+      "subcategory": "hr-org-behavior",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In Tuckman's model of team development, which stage is typically marked by disagreement over roles and ways of working?",
+      "context": "",
+      "options": [
+        "Forming",
+        "Norming",
+        "Storming",
+        "Performing"
+      ],
+      "correct": 2,
+      "explanation": "The stages are forming, storming, norming, performing (and adjourning). Storming is when conflict about roles, goals and methods emerges, and it needs to be worked through for the team to progress.",
+      "skills": [
+        "tuckman",
+        "team-development"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-081",
+      "subcategory": "hr-org-behavior",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "According to Herzberg's two-factor theory, which of the following is a motivator rather than a hygiene factor?",
+      "context": "",
+      "options": [
+        "Recognition for achievement",
+        "Company policies",
+        "Base salary",
+        "Physical working conditions"
+      ],
+      "correct": 0,
+      "explanation": "Herzberg described hygiene factors (policy, pay, conditions) that prevent dissatisfaction, and motivators (achievement, recognition, responsibility, growth) that create motivation.",
+      "skills": [
+        "herzberg",
+        "motivation-theory"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-082",
+      "subcategory": "hr-org-behavior",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A new project team is arguing about who owns which tasks, and two members are openly contesting decisions. What is the best action for the team leader?",
+      "context": "",
+      "options": [
+        "Ignore the arguments for now and hope that the team settles down on its own",
+        "Clarify roles and goals, set ground rules for decisions, and facilitate discussion of differences",
+        "Remove the two members from the team immediately to stop the disagreement",
+        "Assign all tasks without discussion and forbid any further debate about them"
+      ],
+      "correct": 1,
+      "explanation": "This is the storming stage. A leader helps the team through it by clarifying roles and goals and creating a structure for resolving disagreements. Ignoring or suppressing conflict leaves problems unresolved.",
+      "skills": [
+        "team-development",
+        "conflict-management",
+        "team-leadership"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-083",
+      "subcategory": "hr-org-behavior",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "In which situation is an autocratic leadership style most appropriate?",
+      "context": "",
+      "options": [
+        "A creative brainstorm with experienced specialists",
+        "A long-term strategy workshop",
+        "An urgent safety emergency where quick, clear instructions are needed",
+        "A team of experts who work largely independently"
+      ],
+      "correct": 2,
+      "explanation": "Directive leadership is effective when time is short and the stakes are high. Participative or delegative approaches suit creative work and skilled teams, and an autocratic style would suppress their contribution.",
+      "skills": [
+        "leadership-styles",
+        "situational-leadership"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-084",
+      "subcategory": "hr-org-behavior",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A newly hired employee is enthusiastic but has no experience of the task. According to situational leadership, which style best fits?",
+      "context": "",
+      "options": [
+        "Delegating: leave decisions to them",
+        "Supporting: offer encouragement with minimal guidance",
+        "Laissez-faire: stay uninvolved",
+        "Directing: give clear instructions and close supervision"
+      ],
+      "correct": 3,
+      "explanation": "Someone with high willingness but low competence needs clear direction and supervision first. Delegating or minimal involvement suits experienced, capable people.",
+      "skills": [
+        "situational-leadership",
+        "leadership-styles"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-085",
+      "subcategory": "hr-org-behavior",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which description best captures organisational culture?",
+      "context": "",
+      "options": [
+        "The complete list of the company's written policies and procedures",
+        "The shared values, beliefs and unwritten norms that shape how people behave",
+        "The physical layout and design of the company's offices",
+        "The organisation chart showing who reports to whom"
+      ],
+      "correct": 1,
+      "explanation": "Culture is how things are really done: shared values, assumptions and norms, both stated and unstated. Policies, layout and charts are only some visible expressions of it.",
+      "skills": [
+        "organisational-culture",
+        "values"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-086",
+      "subcategory": "hr-org-behavior",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Which element of expectancy theory is weakest in this situation?",
+      "context": "A sales firm introduced a bonus for exceeding quarterly targets. Few staff are trying harder. Staff say the targets are so high that nobody has ever reached them, although they value the bonus and trust management to pay it when earned.",
+      "options": [
+        "Valence: how much the reward is valued",
+        "Instrumentality: the belief that performance will bring the reward",
+        "Expectancy: the belief that effort will lead to the required performance",
+        "Reinforcement: the repetition of rewarded behaviour"
+      ],
+      "correct": 2,
+      "explanation": "In expectancy theory, motivation depends on expectancy, instrumentality and valence. Staff value the bonus (valence) and trust management (instrumentality), but doubt effort can achieve the target, so expectancy is weak.",
+      "skills": [
+        "expectancy-theory",
+        "motivation-theory",
+        "reward-design"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-087",
+      "subcategory": "hr-org-behavior",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interview question: 'A team member dominates every meeting and silences others. How would you handle it?' Which is the best answer?",
+      "context": "",
+      "options": [
+        "Embarrass them in front of colleagues at the next team meeting to make the point clearly",
+        "Cancel the team meetings until the problem goes away by itself",
+        "Leave it to the quieter members to adapt to the way the meeting runs",
+        "Speak to them privately about the impact and add structure, such as round-robin input and time limits"
+      ],
+      "correct": 3,
+      "explanation": "A private conversation addresses the behaviour respectfully, and structural changes make participation more equal. Public criticism or avoidance fail to solve the problem.",
+      "skills": [
+        "team-dynamics",
+        "facilitation",
+        "feedback"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-088",
+      "subcategory": "hr-org-behavior",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "An employee learns that a colleague doing similar work receives a bigger bonus and then reduces their own effort. Which theory best explains this?",
+      "context": "",
+      "options": [
+        "Equity theory",
+        "Maslow's hierarchy of needs",
+        "Theory X",
+        "Tuckman's stages"
+      ],
+      "correct": 0,
+      "explanation": "Equity theory says people compare their input-to-reward ratio with others; perceived unfairness leads them to restore balance, for example by reducing effort.",
+      "skills": [
+        "equity-theory",
+        "motivation-theory"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "hrm-089",
+      "subcategory": "hr-org-behavior",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "After a merger, one firm's culture is fast and informal while the other's is process-driven and hierarchical. Conflict and attrition are rising. What is the best approach?",
+      "context": "",
+      "options": [
+        "Impose the larger firm's culture and expect everyone else to adapt to it",
+        "Focus on systems integration only and treat culture as a secondary matter",
+        "Assess both cultures, decide which values to keep, share a vision and involve staff from both sides",
+        "Offer retention bonuses and avoid discussing the differences between the firms"
+      ],
+      "correct": 2,
+      "explanation": "Culture clashes need deliberate management: understand both cultures, agree shared values and involve people in shaping new norms. Imposition or silence tends to deepen resistance and turnover.",
+      "skills": [
+        "culture-change",
+        "mergers",
+        "organisational-culture"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "hrm-090",
+      "subcategory": "hr-labor-law",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What general principle applies to the terms and conditions of employment at or near the start of a job?",
+      "context": "",
+      "options": [
+        "Verbal terms are always better because they are more flexible for both sides",
+        "Written terms are only needed for senior staff; others can rely on custom",
+        "Employers may change terms at any time without telling the employee",
+        "Employees should receive clear written terms covering role, pay, hours and notice"
+      ],
+      "correct": 3,
+      "explanation": "Providing written terms at the outset avoids misunderstanding and is a widely accepted principle. Changes to terms generally require agreement or a proper process.",
+      "skills": [
+        "written-terms",
+        "employment-contract"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-091",
+      "subcategory": "hr-labor-law",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which selection decision is consistent with the principle of non-discrimination?",
+      "context": "",
+      "options": [
+        "Choosing the candidate who best meets the job-related criteria",
+        "Rejecting an applicant because of their age",
+        "Preferring candidates of one gender for a desk job",
+        "Favouring candidates from the same ethnic background as the team"
+      ],
+      "correct": 0,
+      "explanation": "Selection should be based on the ability to do the job. Using protected characteristics such as age, gender or ethnicity to decide is discrimination.",
+      "skills": [
+        "non-discrimination",
+        "fair-selection"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-092",
+      "subcategory": "hr-labor-law",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A supervisor sends an employee home 'for good' on the spot after hearing a rumour of theft, with no investigation or chance for the employee to respond. What is the main problem?",
+      "context": "",
+      "options": [
+        "There is no problem, as employers may dismiss for suspected theft without any process",
+        "No fair process was followed: there was no investigation, no notice of the allegation and no chance to respond",
+        "Only the wording of the termination letter is wrong",
+        "The only issue is that a second supervisor was not present"
+      ],
+      "correct": 1,
+      "explanation": "Even where misconduct is serious, a fair process requires a reasonable investigation, informing the employee of the allegation and allowing a response. Acting on rumour alone is procedurally unfair.",
+      "skills": [
+        "fair-dismissal",
+        "disciplinary-process",
+        "due-process"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-093",
+      "subcategory": "hr-labor-law",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A permanent employee is being dismissed because their role is no longer needed, not for misconduct. Which general principle applies?",
+      "context": "",
+      "options": [
+        "No notice is needed at all, because the reason is not the employee's own fault in any way",
+        "Notice is needed only for employees with more than ten years of continuous service",
+        "A verbal remark made on the employee's final day counts as sufficient notice for dismissal",
+        "Give the notice required by the contract or applicable rules, or pay in lieu where allowed, with a fair process"
+      ],
+      "correct": 3,
+      "explanation": "Ending employment normally requires notice as stated in the contract or required by applicable rules, plus a fair and consistent process. A role being redundant does not remove those duties.",
+      "skills": [
+        "notice-period",
+        "termination",
+        "fair-dismissal"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-094",
+      "subcategory": "hr-labor-law",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which practice best reflects general working-time principles?",
+      "context": "",
+      "options": [
+        "Recording hours worked and ensuring employees receive rest breaks and rest between shifts",
+        "Expecting unlimited overtime with no record of hours",
+        "Letting staff skip rest periods to leave early without any record",
+        "Allowing managers to decide on rest verbally with no rules"
+      ],
+      "correct": 0,
+      "explanation": "Working-time principles include limits on excessive hours, rest breaks, rest between shifts and accurate records. These protect health and show compliance.",
+      "skills": [
+        "working-time",
+        "rest-periods",
+        "record-keeping"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-095",
+      "subcategory": "hr-labor-law",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "An employee returns from long-term sickness with a condition that makes standing all day difficult. Their job requires standing at a counter. What is the most appropriate action?",
+      "context": "",
+      "options": [
+        "Dismiss them straight away because the job cannot currently be done as it is structured",
+        "Discuss with them, seek medical input if appropriate, and consider reasonable adjustments such as a seat",
+        "Return them to the same duties without any discussion about their condition",
+        "Ask them to resign so that the matter can be closed without a formal process"
+      ],
+      "correct": 1,
+      "explanation": "Employers are generally expected to explore reasonable adjustments before concluding that someone cannot do a job. This means individual consultation and, where appropriate, medical advice.",
+      "skills": [
+        "reasonable-adjustments",
+        "disability-inclusion",
+        "fair-process"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-096",
+      "subcategory": "hr-labor-law",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the employer's general health and safety duty to employees?",
+      "context": "",
+      "options": [
+        "To guarantee that no accident can ever occur under any circumstances",
+        "To act only after an accident has taken place",
+        "To provide a safe workplace and equipment, appropriate training and procedures to manage risks",
+        "To make employees solely responsible for their own safety"
+      ],
+      "correct": 2,
+      "explanation": "Employers have a general duty of care: assess risks, provide safe systems, equipment, information, training and supervision. Responsibility is shared, but the employer cannot transfer its core duty.",
+      "skills": [
+        "health-and-safety",
+        "duty-of-care"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "hrm-097",
+      "subcategory": "hr-labor-law",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Why should employers keep accurate records such as contracts, working hours and payroll?",
+      "context": "",
+      "options": [
+        "They demonstrate compliance with obligations and help resolve disputes",
+        "They are used only for tax purposes",
+        "They are needed only by managers, not by HR",
+        "They remove the obligation to pay employees on time"
+      ],
+      "correct": 0,
+      "explanation": "Reliable records show what was agreed and done, support payroll accuracy and provide evidence in disputes or inspections. They do not replace any obligation.",
+      "skills": [
+        "record-keeping",
+        "compliance"
+      ],
+      "roles": [
+        "hr-officer",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "hrm-098",
+      "subcategory": "hr-labor-law",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What should HR do before the decision is confirmed?",
+      "context": "During probation, Mei raised a safety concern about a missing machine guard. Two weeks later her manager recommended ending her probation for 'poor attitude', with no earlier warnings or documented concerns. The manager says the timing is a coincidence.",
+      "options": [
+        "Confirm the dismissal at once, because probation can be ended without giving any reason at all",
+        "Pause the decision, test the stated reason against evidence and make sure the safety concern is investigated",
+        "Tell Mei to withdraw the safety concern so that the relationship can recover",
+        "Ask the manager to document the attitude concerns after the event and then proceed"
+      ],
+      "correct": 1,
+      "explanation": "Dismissal soon after a safety report with no prior record raises a risk that it is retaliation. HR should test the stated reason against evidence and ensure the safety concern is addressed. Creating records afterwards would be improper.",
+      "skills": [
+        "retaliation-risk",
+        "health-and-safety",
+        "probation"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-099",
+      "subcategory": "hr-labor-law",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interview question: 'A manager wants to dismiss an employee immediately for poor performance. What would you advise?' Which is the best answer?",
+      "context": "",
+      "options": [
+        "Dismiss them immediately to set an example for the rest of the team and avoid delay",
+        "Never dismiss anyone for performance reasons, however long or serious the problem is",
+        "Unless misconduct is serious, set out the shortfall, then give warnings, support and time to improve",
+        "Transfer them quietly to another team to avoid having to follow any formal process"
+      ],
+      "correct": 2,
+      "explanation": "Dismissal for capability should normally follow a fair process: clear standards, feedback, support, time to improve and documentation. Immediate dismissal is reserved for gross misconduct.",
+      "skills": [
+        "capability-dismissal",
+        "fair-process",
+        "employee-relations"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "hrm-100",
+      "subcategory": "hr-labor-law",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "An employer must reduce a team of ten roles to eight. Which approach to selecting people is most defensible?",
+      "context": "",
+      "options": [
+        "Select those with the most absences, including leave for illness or family reasons",
+        "Let the manager choose without set criteria",
+        "Select the employees who most recently raised complaints",
+        "Consult staff and apply documented, objective, job-related criteria consistently to everyone in the pool"
+      ],
+      "correct": 3,
+      "explanation": "A fair selection process uses objective criteria applied consistently, with consultation and records. Using absence for illness or family reasons, personal preference or complaints is unfair and risks claims of discrimination or victimisation.",
+      "skills": [
+        "redundancy-selection",
+        "consultation",
+        "fair-selection"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive"
+      ]
+    }
+  ]
+}

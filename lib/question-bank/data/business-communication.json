@@ -1,0 +1,3428 @@
+{
+  "category": "business-communication",
+  "questions": [
+    {
+      "key": "bcm-001",
+      "subcategory": "bc-professional",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In the communication process, what role does feedback play?",
+      "context": "",
+      "options": [
+        "It lets the sender check whether the receiver understood the message as intended",
+        "It is the medium, such as email or speech, that carries the message",
+        "It turns the sender's idea into words, symbols or images",
+        "It is any interference that distorts the message on its way to the receiver"
+      ],
+      "correct": 0,
+      "explanation": "Feedback is the receiver's response back to the sender. It closes the loop so the sender can confirm understanding and correct gaps. The medium is the channel, turning ideas into words is encoding, and interference is noise.",
+      "skills": [
+        "communication-process",
+        "feedback"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-002",
+      "subcategory": "bc-professional",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which of these is an example of a physical (environmental) barrier to communication?",
+      "context": "",
+      "options": [
+        "Using unexplained technical abbreviations with new staff",
+        "A listener who has already decided they dislike the speaker",
+        "A manager who filters bad news before it reaches senior leaders",
+        "A noisy open-plan area that drowns out a phone briefing"
+      ],
+      "correct": 3,
+      "explanation": "Physical barriers come from the environment, such as noise, poor connections or distance. Unexplained abbreviations are a semantic (language) barrier, prejudgement is psychological, and filtering news is an organisational barrier.",
+      "skills": [
+        "communication-barriers"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-003",
+      "subcategory": "bc-professional",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "A fault will stop the warehouse system in 15 minutes and the shift lead must act immediately. Which channel is the best first choice to reach them?",
+      "context": "",
+      "options": [
+        "An email marked high importance with a clear subject line",
+        "A post in the monthly operations newsletter",
+        "A phone call or direct call, followed by a short written confirmation",
+        "A note added to the agenda of the next team meeting"
+      ],
+      "correct": 2,
+      "explanation": "Urgent, time-critical information needs a synchronous channel that gets immediate attention. A written follow-up then records what was said. Email, newsletters and meeting agendas are too slow to guarantee the shift lead sees it in time.",
+      "skills": [
+        "channel-choice",
+        "urgency"
+      ],
+      "roles": [
+        "supply-chain-assistant",
+        "operations-executive",
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-004",
+      "subcategory": "bc-professional",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interviewer: 'How would you tell an employee that her role is being restructured and she may be redeployed?' Which approach is best?",
+      "context": "",
+      "options": [
+        "An all-staff announcement so everyone hears the same message together",
+        "A private one-to-one conversation, followed by written confirmation of the details",
+        "A detailed email sent late on Friday so she can read it over the weekend",
+        "A short instant message asking her to call when she is free"
+      ],
+      "correct": 1,
+      "explanation": "Sensitive, personal news should be given privately and in a way that allows questions and a human reaction, then confirmed in writing for clarity and record. Public announcements or text-only channels remove dignity and the chance to discuss.",
+      "skills": [
+        "channel-choice",
+        "sensitive-news"
+      ],
+      "roles": [
+        "hr-officer",
+        "business-analyst",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "bcm-005",
+      "subcategory": "bc-professional",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What tone is most suitable for a first email to a client you have not worked with before?",
+      "context": "",
+      "options": [
+        "Casual and friendly, with emojis and slang to build rapport quickly",
+        "Courteous, clear and professional, without slang or excessive formality",
+        "Highly formal, with old-fashioned phrases and long sentences",
+        "Brief and blunt, to show respect for their time"
+      ],
+      "correct": 1,
+      "explanation": "With a new contact, a polite, plain professional tone is the safe norm. Slang and emojis can seem unprofessional, over-formal language is hard to read, and bluntness can seem rude.",
+      "skills": [
+        "tone",
+        "client-communication"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer"
+      ]
+    },
+    {
+      "key": "bcm-006",
+      "subcategory": "bc-professional",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "You are preparing a project update that will be read by the executive committee. Which audience-analysis step should shape the update most?",
+      "context": "",
+      "options": [
+        "Identify the decision they must make and the level of detail they need to make it",
+        "Include every technical detail so nothing can be questioned later",
+        "Reuse the style of the last team update to stay consistent",
+        "Make the update long enough to show how much work was done"
+      ],
+      "correct": 0,
+      "explanation": "Executives usually need the key outcome, risks and decision required, not full technical detail. Audience analysis means working out what readers need and what they will do with the message, then shaping content and length to suit.",
+      "skills": [
+        "audience-analysis",
+        "executive-communication"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-007",
+      "subcategory": "bc-professional",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "An analyst must tell customer-service staff that a latency spike caused request time-outs in the API gateway. Which wording is best for this audience?",
+      "context": "",
+      "options": [
+        "The API gateway had elevated p99 latency, leading to 504 time-outs on some inbound requests.",
+        "There was an issue with the system, which has since been resolved.",
+        "Engineering is dealing with the technical difficulties, so please ignore any alerts.",
+        "For about 20 minutes the system answered too slowly, so some customer requests failed. It is working normally again."
+      ],
+      "correct": 3,
+      "explanation": "Plain language translates technical detail into effect, duration and current status for the audience. The jargon version is unusable for service staff, and the vague versions give no impact, scope or time they could pass to customers.",
+      "skills": [
+        "plain-language",
+        "technical-to-non-technical"
+      ],
+      "roles": [
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "bcm-008",
+      "subcategory": "bc-professional",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which behaviour best demonstrates active listening in a conversation with a colleague?",
+      "context": "",
+      "options": [
+        "Planning your reply while they are still talking",
+        "Nodding and saying 'uh-huh' without commenting",
+        "Paraphrasing their main points and asking a clarifying question",
+        "Finishing their sentences to show you understand quickly"
+      ],
+      "correct": 2,
+      "explanation": "Active listening means giving full attention and confirming understanding, for example by paraphrasing and asking questions. Planning a reply, passive nodding and interrupting all show attention is elsewhere.",
+      "skills": [
+        "active-listening"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-009",
+      "subcategory": "bc-professional",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interviewer: 'Tell me about a time you had to explain something complex to someone without your background.' Which response is strongest?",
+      "context": "",
+      "options": [
+        "I shared the full technical documentation and design files so they had every detail, and they said they would read it.",
+        "I explained it once at normal speed, then invited them to ask if anything was unclear; they nodded and we moved on.",
+        "I asked what they needed to decide, used an analogy from their field and checked understanding; they approved the plan.",
+        "I cut out the parts I thought they would not follow and gave a short summary; they accepted it without questions."
+      ],
+      "correct": 2,
+      "explanation": "A strong behavioural answer shows audience awareness, an adapted explanation, a check for understanding, and a result. Sending documents, explaining once, or guessing what to omit does not show audience-centred communication.",
+      "skills": [
+        "explaining-complexity",
+        "interview-communication"
+      ],
+      "roles": [
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "bcm-010",
+      "subcategory": "bc-professional",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "Some business partners rely heavily on context, tone and what is left unsaid rather than on explicit statements. What is the most effective approach when working with them?",
+      "context": "",
+      "options": [
+        "Take every statement literally and record it as a commitment",
+        "Notice context and indirect signals, and confirm understanding gently rather than assuming a polite 'yes' means agreement",
+        "Insist that they state any disagreement bluntly in every meeting, so that nothing is left ambiguous or open to interpretation",
+        "Avoid discussing difficult topics until the contract is signed"
+      ],
+      "correct": 1,
+      "explanation": "Cross-cultural effectiveness means adapting to how others communicate, checking understanding and avoiding assumptions based on your own norms. Literal interpretation or forcing one style risks misunderstanding, and avoiding issues creates larger problems later.",
+      "skills": [
+        "cross-cultural-communication",
+        "high-context"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-011",
+      "subcategory": "bc-professional",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interviewer: 'A key client emails you an angry complaint late at night. How do you respond?' Which answer is best?",
+      "context": "",
+      "options": [
+        "Reply after taking time to check the facts, acknowledge the concern, state the next step and offer a call",
+        "Reply immediately, rebutting each of the client's claims point by point",
+        "Say nothing until the client has calmed down, then reply in the morning as though the complaint had never been sent",
+        "Forward it to the client's manager so the right person is aware"
+      ],
+      "correct": 0,
+      "explanation": "A calm, factual reply that acknowledges the problem and proposes a concrete next step rebuilds trust. Point-by-point rebuttals escalate conflict, silence worsens it and going over the client's head damages the relationship.",
+      "skills": [
+        "tone",
+        "client-complaints",
+        "de-escalation"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "bcm-012",
+      "subcategory": "bc-professional",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "Read the chat thread. What is the main communication failure?",
+      "context": "Manager: Can you look at the pricing file when you get a chance?\nAnalyst: Sure.\n(Two days later)\nManager: Why isn't the pricing file done? I needed it for the client meeting this morning.\nAnalyst: You didn't say it was urgent.",
+      "options": [
+        "The manager should have used email because chat is not suitable for requests",
+        "The analyst should have refused the task because it was not in their job description",
+        "The analyst should have replied with a longer message that explained their workload",
+        "The request gave no deadline or purpose, and the analyst did not confirm what was expected"
+      ],
+      "correct": 3,
+      "explanation": "'When you get a chance' hid a hard deadline. A clear request states what, by when and why, and the receiver should confirm or ask. The channel and the analyst's workload were not the cause.",
+      "skills": [
+        "clear-requests",
+        "expectations"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "bcm-013",
+      "subcategory": "bc-writing-email",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which subject line works best for an email asking your director to approve a marketing budget by Friday?",
+      "context": "",
+      "options": [
+        "Quick question regarding the marketing budget for next quarter",
+        "Budget",
+        "URGENT!!! PLEASE READ NOW",
+        "Approval needed by Friday: Q2 marketing budget"
+      ],
+      "correct": 3,
+      "explanation": "A good subject line names the topic and the required action or deadline so the reader can prioritise. 'Budget' and the shouting version give no information, and the vague question hides the action needed.",
+      "skills": [
+        "subject-lines",
+        "email-structure"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "bcm-014",
+      "subcategory": "bc-writing-email",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "When is it appropriate to use 'Reply All' on a business email?",
+      "context": "",
+      "options": [
+        "Whenever the original email went to a group, so nobody is left out",
+        "When you want leaders on the thread to see that you responded quickly",
+        "When everyone on the thread needs to see and act on or be aware of your response",
+        "When you are unsure who the original sender wanted to hear back"
+      ],
+      "correct": 2,
+      "explanation": "Reply All fills inboxes and can expose information unnecessarily. Use it only when all recipients need your response; otherwise reply to the sender or the relevant people.",
+      "skills": [
+        "reply-all",
+        "email-etiquette"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-015",
+      "subcategory": "bc-writing-email",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "You email a client about a delivery delay. Your manager does not need to act but should be formally aware of the message. What should you do?",
+      "context": "",
+      "options": [
+        "Add your manager on the To line so they take responsibility",
+        "Add your manager on the cc line",
+        "Add your manager on the bcc line so the client does not see the escalation",
+        "Do not include them and mention it to them verbally at some point"
+      ],
+      "correct": 1,
+      "explanation": "The cc line shows that someone is informed but not expected to act, and is visible to the client. Bcc hides participants and can feel secretive. The To line signals action, and a vague verbal mention leaves no record.",
+      "skills": [
+        "cc-etiquette",
+        "email-etiquette"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-016",
+      "subcategory": "bc-writing-email",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "The email below went to the whole supply team. What is the best way to improve it?",
+      "context": "Subject: Update\nHi all,\nSo I was looking into the thing we discussed and there are a few issues with it. The supplier mentioned some stuff about the delivery and also the invoice doesn't match. Also can someone sort the other problem. Let me know.\nThanks, Dev",
+      "options": [
+        "Use a specific subject, state each issue with order references, and assign each action to a named person with a deadline",
+        "Add background covering the whole history of the supplier relationship so that readers have the full context first",
+        "Mark the email as high importance and resend it to a wider list",
+        "Shorten it to 'Issues with supplier, please fix' so people read it"
+      ],
+      "correct": 0,
+      "explanation": "The email hides its topic, problems and owners. Specific issues, references, owners and deadlines make it actionable. More history, higher importance flags or a shorter vague message would not solve the lack of clarity.",
+      "skills": [
+        "email-structure",
+        "call-to-action",
+        "clarity"
+      ],
+      "roles": [
+        "supply-chain-assistant",
+        "operations-executive",
+        "project-coordinator",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "bcm-017",
+      "subcategory": "bc-writing-email",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "What makes the call to action in a business email effective?",
+      "context": "",
+      "options": [
+        "It states who should do what by when",
+        "It appears last as a soft 'let me know your thoughts'",
+        "It is repeated in every paragraph to be sure it is noticed",
+        "It is written in bold red text so it stands out from the rest"
+      ],
+      "correct": 0,
+      "explanation": "A call to action works when the reader knows the action, the owner and the deadline. Repetition, formatting or vague closings do not supply those details.",
+      "skills": [
+        "call-to-action",
+        "email-structure"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-018",
+      "subcategory": "bc-writing-email",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "You are writing a long email to senior executives about a recommended change. Where should the main conclusion go?",
+      "context": "",
+      "options": [
+        "At the end, after the full chronological story",
+        "In a final one-line postscript",
+        "In an attachment, so the email body stays short",
+        "At the start, with supporting detail following"
+      ],
+      "correct": 3,
+      "explanation": "Busy readers need the bottom line first. Leading with the conclusion and recommendation, then evidence, lets them decide quickly and read further only if needed.",
+      "skills": [
+        "bottom-line-up-front",
+        "email-structure"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-019",
+      "subcategory": "bc-writing-email",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interviewer: 'A supplier has ignored two emails about a missed delivery and your production line stops tomorrow. What do you do?' Which answer is best?",
+      "context": "",
+      "options": [
+        "Send a third email in capitals and mark it urgent",
+        "Wait another day in case the supplier replies on their own before the line stops, rather than risk annoying them",
+        "Phone the supplier contact now, escalate to their account manager with a summary of earlier emails, and brief your own manager",
+        "Tell the customer the delay is entirely the supplier's fault"
+      ],
+      "correct": 2,
+      "explanation": "Repeated emails without response mean the channel is failing. Calling, escalating with a clear summary and informing your own manager gives the best chance of solving it in time. Waiting or blaming does nothing for continuity.",
+      "skills": [
+        "escalation",
+        "channel-choice"
+      ],
+      "roles": [
+        "supply-chain-assistant",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "bcm-020",
+      "subcategory": "bc-writing-email",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which statement correctly distinguishes a memo from a business letter?",
+      "context": "",
+      "options": [
+        "A memo is normally sent to customers, while a letter is for internal staff",
+        "A memo is normally used inside an organisation, while a letter is normally sent to external parties",
+        "A memo needs a salutation and closing, but a letter does not",
+        "A memo is reserved for confidential personal matters"
+      ],
+      "correct": 1,
+      "explanation": "Memos are internal documents, typically with a To/From/Date/Subject header and direct style. Letters usually go to external recipients and follow a formal layout with salutation and closing.",
+      "skills": [
+        "memos",
+        "business-letters"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "bcm-021",
+      "subcategory": "bc-writing-email",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "Which sentence is the clearest way to ask for a signed form?",
+      "context": "",
+      "options": [
+        "It is requested that the signed form be forwarded to HR at the earliest convenience prior to 5 May.",
+        "Please send the signed form to HR by 5 May.",
+        "The form, once signed, should be with HR at some point around early May.",
+        "HR needs the form."
+      ],
+      "correct": 1,
+      "explanation": "Active, specific wording with the actor, action and deadline is easiest to understand. The passive version adds length, the vague one gives no firm date, and the short one omits what is wanted and when.",
+      "skills": [
+        "clarity",
+        "brevity",
+        "active-voice"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-022",
+      "subcategory": "bc-writing-email",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "A finance officer sent the email below to a client. What is the main weakness?",
+      "context": "Dear Mr Alvarez,\nYou clearly did not read our terms. As stated in section 4, payment was due on the 1st. Pay immediately or we will stop your service.\nRegards,\nFinance Team",
+      "options": [
+        "The tone is accusatory and it lacks invoice details and a clear way to resolve the matter",
+        "It is too long and should be reduced to a single line",
+        "It should be copied to the client's senior managers to add pressure",
+        "It should avoid mentioning the terms so the client does not feel blamed"
+      ],
+      "correct": 0,
+      "explanation": "A payment reminder should state facts (invoice, amount, due date), the consequence, and the easiest way to pay or discuss. Blame damages the relationship. Escalating to others or omitting the terms makes the message less effective.",
+      "skills": [
+        "tone",
+        "collections",
+        "email-improvement"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "bcm-023",
+      "subcategory": "bc-writing-email",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interviewer: 'How do you decide whether to send an email or pick up the phone?' Which answer shows the best judgement?",
+      "context": "",
+      "options": [
+        "I always email, because a written trail protects me if there is a later dispute and nobody can claim they were not told",
+        "I always phone because it is quicker than writing",
+        "I use whichever I feel like at the time",
+        "I consider urgency, complexity and sensitivity: email for records and detail, a call for nuance or quick resolution, then a written summary after"
+      ],
+      "correct": 3,
+      "explanation": "Strong answers match the channel to urgency, complexity, sensitivity and need for a record, and combine channels when helpful. Always using one channel ignores situational needs.",
+      "skills": [
+        "channel-choice",
+        "interview-communication"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-024",
+      "subcategory": "bc-writing-email",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interviewer: 'You accidentally reply to all with a candid remark about a vendor, and vendor staff are on the thread. What do you do?' Which answer is best?",
+      "context": "",
+      "options": [
+        "Try to recall the message and say nothing if it succeeds",
+        "Do nothing and hope the vendor did not read it",
+        "Tell your manager promptly, and send a short, honest message to the right people correcting the situation, without long excuses",
+        "Reply all with a long explanation of your frustrations with the vendor and the full context behind your comment"
+      ],
+      "correct": 2,
+      "explanation": "Recalls are unreliable and silence leaves the problem. A prompt, brief and honest correction, with your manager informed, limits damage and preserves trust. A long justification makes it worse.",
+      "skills": [
+        "email-mistakes",
+        "professional-judgement"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "supply-chain-assistant",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-025",
+      "subcategory": "bc-writing-email",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What should the opening of a business email do?",
+      "context": "",
+      "options": [
+        "Apologise for taking up their time",
+        "Describe the history of the company",
+        "Greet the reader briefly and state the purpose of the email",
+        "Delay the request until the third paragraph so it seems polite"
+      ],
+      "correct": 2,
+      "explanation": "Readers should know in the first lines why they are being contacted. A short greeting followed by the purpose respects their time. Apologies, history and delay obscure the message.",
+      "skills": [
+        "email-structure",
+        "openings"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-026",
+      "subcategory": "bc-writing-email",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which set of headings is standard in the header of a business memo?",
+      "context": "",
+      "options": [
+        "Dear, Body, Yours faithfully, cc",
+        "To, From, Date, Subject",
+        "Sender address, recipient address, salutation, signature",
+        "Title, abstract, keywords, references"
+      ],
+      "correct": 1,
+      "explanation": "A memo header typically has To, From, Date and Subject. Salutations and sender addresses belong to letters, and abstracts and references belong to reports or academic papers.",
+      "skills": [
+        "memos",
+        "document-formats"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "bcm-027",
+      "subcategory": "bc-workplace",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which piece of feedback is the most effective and fair to give a colleague?",
+      "context": "",
+      "options": [
+        "In today's client call you interrupted twice, so the client lost their train of thought. Next time, let them finish before you respond.",
+        "You are bad at client calls.",
+        "Several people have said you come across as rude on calls, so you should work on being more pleasant with clients",
+        "Good effort overall, but try harder next time."
+      ],
+      "correct": 0,
+      "explanation": "Effective feedback is specific, about observable behaviour, explains the impact, and suggests an alternative. Labels, vague hearsay and generalities give the person nothing to act on.",
+      "skills": [
+        "giving-feedback",
+        "specific-feedback"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-028",
+      "subcategory": "bc-workplace",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Your manager tells you that your weekly summaries are hard to follow. What is the most constructive response?",
+      "context": "",
+      "options": [
+        "Explain why the summaries are actually fine as they are",
+        "Ask which colleagues complained so you can speak to them",
+        "Agree immediately and rewrite all past summaries without asking questions",
+        "Thank them, ask for specific examples and what a better version would look like, then act on it"
+      ],
+      "correct": 3,
+      "explanation": "Receiving feedback well means listening without defensiveness, clarifying with examples, and acting on it. Defending, hunting for sources or guessing at changes does not use the feedback effectively.",
+      "skills": [
+        "receiving-feedback",
+        "active-listening"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-029",
+      "subcategory": "bc-workplace",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Half of a team works in the office and half remotely. Which practice best prevents remote colleagues from being left out of decisions?",
+      "context": "",
+      "options": [
+        "Let office staff decide quickly and update remote colleagues at the end of the day",
+        "Keep updates to informal hallway conversations, where they happen naturally",
+        "Require remote staff to stay on a video call all day to hear everything",
+        "Record decisions in a shared written space and make sure remote members have an equal chance to contribute"
+      ],
+      "correct": 3,
+      "explanation": "Hybrid teams need inclusive, documented communication so that location does not decide who has information or influence. Informal office-only decisions create a two-tier team.",
+      "skills": [
+        "remote-collaboration",
+        "hybrid-work",
+        "documentation"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-030",
+      "subcategory": "bc-workplace",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "Which daily stand-up update is most useful to a development team?",
+      "context": "",
+      "options": [
+        "Yesterday I worked on the login feature; today I will continue with it; no blockers at the moment.",
+        "Yesterday I fixed several bugs; today I will fix more; the build is slow and other things are in my way.",
+        "Yesterday I finished the login API; today I will write its tests; I am blocked on test data access and need Priya's approval.",
+        "I spent most of yesterday reading about authentication and I may need help from someone on the team at some point."
+      ],
+      "correct": 2,
+      "explanation": "A useful stand-up update states what was done, what is planned, and any blockers with who can help. Vague or non-specific updates do not help the team coordinate or unblock work.",
+      "skills": [
+        "stand-ups",
+        "status-updates"
+      ],
+      "roles": [
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-031",
+      "subcategory": "bc-workplace",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "A tester filed the bug report below. What is the best way to improve it?",
+      "context": "Title: Page broken\nDescription: The checkout page doesn't work. Please fix ASAP.\nPriority: Critical",
+      "options": [
+        "Rename the priority to Blocker and add the word URGENT to the title so that developers react faster",
+        "Add steps to reproduce, expected versus actual result, the environment, and a screenshot or error message",
+        "Add the developer's name in capitals so they notice it",
+        "Rewrite the description in a more polite tone"
+      ],
+      "correct": 1,
+      "explanation": "Developers need reproducible, specific information: steps, expected and actual behaviour, environment and evidence. Priority labels, capitals or politeness do not make the problem diagnosable.",
+      "skills": [
+        "bug-reports",
+        "technical-writing"
+      ],
+      "roles": [
+        "qa-analyst",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "bcm-032",
+      "subcategory": "bc-workplace",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "You must explain to a marketing director why a new feature will take six weeks because the database needs redesigning first. Which explanation is best?",
+      "context": "",
+      "options": [
+        "The current setup cannot handle campaign traffic reliably. Fixing it first avoids outages and allows the feature; here are the options, timings and risks.",
+        "The tables need normalising and the indexes rebuilt before the feature can be added.",
+        "It is complicated and depends on many factors that only the engineering team understands, so please trust the estimate we have given you",
+        "We can deliver in two weeks if we skip some of the testing."
+      ],
+      "correct": 0,
+      "explanation": "Explain technical decisions in terms of business impact, give options and trade-offs, and avoid jargon. Cutting testing to hit a date creates risk, and appeals to trust do not inform the decision.",
+      "skills": [
+        "technical-to-non-technical",
+        "trade-offs",
+        "stakeholder-communication"
+      ],
+      "roles": [
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "bcm-033",
+      "subcategory": "bc-workplace",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "In a code review, you think a teammate's function name is unclear. Which comment follows good review etiquette?",
+      "context": "",
+      "options": [
+        "Could we rename proc() to calculateInvoiceTotal()? It would make the call sites easier to read.",
+        "This naming is terrible.",
+        "I would never write it this way.",
+        "Approve the change without comment and fix the name yourself later."
+      ],
+      "correct": 0,
+      "explanation": "Good review comments are specific, respectful, focus on the code and explain the benefit. Insults and personal preferences are unhelpful, and silently approving then changing it later undermines the process.",
+      "skills": [
+        "code-review",
+        "feedback"
+      ],
+      "roles": [
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-034",
+      "subcategory": "bc-workplace",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "You need urgent help from another department, which does not report to you. Which request is most likely to get a good response?",
+      "context": "",
+      "options": [
+        "Escalate to their manager first so they know it is a priority",
+        "Say it is top priority without giving further details",
+        "Send it late in the day with no deadline so they have time to plan",
+        "Explain the business reason, give a realistic deadline and ask what they need from you"
+      ],
+      "correct": 3,
+      "explanation": "Cross-team requests succeed when others understand the reason and impact, have a realistic deadline, and feel respected. Escalating first or claiming priority without reasons breeds resistance.",
+      "skills": [
+        "cross-team-communication",
+        "requests"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "supply-chain-assistant",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-035",
+      "subcategory": "bc-workplace",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interviewer: 'Tell me about a time you worked with a colleague whose communication style differed from yours.' Which response is strongest?",
+      "context": "",
+      "options": [
+        "I kept to my own style because it is the most efficient way to work, and after a few weeks they eventually adjusted to it",
+        "I avoided direct contact and used our manager as a go-between.",
+        "I asked how they preferred updates, we agreed a short weekly written summary plus calls for urgent items, and delivery improved.",
+        "I told my manager they were difficult to work with and asked for a change."
+      ],
+      "correct": 2,
+      "explanation": "A strong answer shows adapting to others, agreeing working arrangements and achieving a result. Avoidance, imposing your style or complaining do not show collaboration skills.",
+      "skills": [
+        "working-styles",
+        "collaboration",
+        "interview-communication"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-036",
+      "subcategory": "bc-workplace",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main purpose of a stakeholder communication plan?",
+      "context": "",
+      "options": [
+        "To record the minutes of each project meeting",
+        "To define who needs what information, how often, through which channel and from whom",
+        "To store signed contracts for later reference",
+        "To rank stakeholders by seniority so that approvals can be requested in the correct order"
+      ],
+      "correct": 1,
+      "explanation": "A stakeholder communication plan sets out audiences, content, frequency, channel and owner for project communication. Minutes, contracts and seniority ranking are separate documents.",
+      "skills": [
+        "stakeholder-communication",
+        "planning"
+      ],
+      "roles": [
+        "project-coordinator",
+        "business-analyst",
+        "operations-executive",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "bcm-037",
+      "subcategory": "bc-workplace",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A vendor says, 'We will try our best to deliver next week.' You must promise a delivery date to a customer today. What is the best way forward?",
+      "context": "",
+      "options": [
+        "Tell the customer that delivery next week is confirmed",
+        "Ask the vendor for a confirmed date and quantity in writing, and tell the customer only what is confirmed, plus the remaining risk",
+        "Tell the customer you cannot give any information until the vendor delivers",
+        "Wait for the vendor to volunteer a firmer date before contacting the customer or anyone else about the order"
+      ],
+      "correct": 1,
+      "explanation": "Vendor coordination needs firm, written commitments. Customers should receive accurate information including uncertainty. Over-promising damages trust and saying nothing leaves the customer unable to plan.",
+      "skills": [
+        "vendor-coordination",
+        "managing-expectations"
+      ],
+      "roles": [
+        "supply-chain-assistant",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "bcm-038",
+      "subcategory": "bc-workplace",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interviewer: 'Your manager proposed a plan in a meeting, and afterwards you spot a serious error in the sales data behind it. The plan has not yet gone ahead. What do you do?' Which answer is best?",
+      "context": "",
+      "options": [
+        "Contact the manager privately and promptly, show the evidence and suggest a correction, framed around the project's goal",
+        "Say nothing because the manager is senior and presumably checked",
+        "Email the whole team saying the plan is wrong and that the manager has made a serious mistake",
+        "Email the manager's own boss without telling the manager"
+      ],
+      "correct": 0,
+      "explanation": "Raising it privately and promptly, with evidence and a proposed fix, protects the outcome and the relationship. Silence lets the error spread, public blame creates conflict, and going above the manager skips the normal route.",
+      "skills": [
+        "upward-communication",
+        "evidence",
+        "assertiveness"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-039",
+      "subcategory": "bc-workplace",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "Your team spans several time zones and relies on a chat tool. Which message is best for an asynchronous request?",
+      "context": "",
+      "options": [
+        "Hi, are you around? I have a quick question about the sales file and would like to ask you about it now.",
+        "Can we talk?",
+        "Urgent, call me when you see this.",
+        "I need the Q3 sales file checked for duplicate rows by 10:00 UTC Thursday. The file is in the shared folder; reply here once done."
+      ],
+      "correct": 3,
+      "explanation": "An asynchronous message should be self-contained: what is needed, where, by when (with an unambiguous time zone) and how to respond. Messages that need a live reply waste others' time.",
+      "skills": [
+        "asynchronous-communication",
+        "remote-collaboration"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-040",
+      "subcategory": "bc-presentations",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What should be the first step when planning a business presentation?",
+      "context": "",
+      "options": [
+        "Open the slide software and choose a template",
+        "Write out the entire script word for word",
+        "Clarify the objective and who the audience is",
+        "Gather every available data point on the topic"
+      ],
+      "correct": 2,
+      "explanation": "Content, depth and style all follow from the purpose of the presentation and the needs of the audience. Choosing templates or collecting data first risks producing material that misses the objective.",
+      "skills": [
+        "presentation-planning",
+        "objectives"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-041",
+      "subcategory": "bc-presentations",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which structure is standard for a clear business presentation?",
+      "context": "",
+      "options": [
+        "Start with a long company history, then list all the data collected, and end abruptly by asking for questions",
+        "Begin with detailed appendices so nobody can question the numbers later",
+        "Opening that states the purpose, body built around a few key points, closing that summarises and gives next steps",
+        "Present the recommendation only after the audience has asked for it"
+      ],
+      "correct": 2,
+      "explanation": "A presentation should tell the audience where it is going, deliver a limited number of key messages, and finish by summarising and stating the action required. Other structures bury the message.",
+      "skills": [
+        "presentation-structure"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "bcm-042",
+      "subcategory": "bc-presentations",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which slide is most likely to communicate effectively?",
+      "context": "",
+      "options": [
+        "A paragraph of text that the presenter reads aloud",
+        "A headline stating the takeaway, one simple chart supporting it, and minimal text",
+        "Six bullet points and three charts on one slide",
+        "A decorative image chosen to make the slide visually interesting"
+      ],
+      "correct": 1,
+      "explanation": "Effective slides support the speaker with a clear message and one focused visual. Dense text duplicates the speaker, overcrowding hides the point, and decoration adds no meaning.",
+      "skills": [
+        "slide-design",
+        "visual-communication"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "bcm-043",
+      "subcategory": "bc-presentations",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A chart shows monthly sales fell 12 percent in March after a price rise. Which slide title is best for a data-storytelling presentation?",
+      "context": "",
+      "options": [
+        "March sales fell 12% after the price increase",
+        "Sales chart",
+        "Monthly sales figures, January to June",
+        "Observations on sales performance"
+      ],
+      "correct": 0,
+      "explanation": "A takeaway title states the insight the audience should draw, so the chart serves as evidence. Descriptive labels leave the audience to guess the message.",
+      "skills": [
+        "data-storytelling",
+        "slide-titles"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-intelligence-analyst",
+        "financial-analyst",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "bcm-044",
+      "subcategory": "bc-presentations",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "During Q&A you are asked a detailed cost question and you do not have the figure. What is the best response?",
+      "context": "",
+      "options": [
+        "Give your best guess confidently so you do not look unprepared",
+        "Change the subject to a topic you know well",
+        "Say the question is not relevant to the presentation",
+        "Say you do not have the exact figure with you and commit to send it by a specific date"
+      ],
+      "correct": 3,
+      "explanation": "Honesty plus a concrete follow-up maintains credibility. Guessing risks wrong numbers, and evasion or dismissal damages trust.",
+      "skills": [
+        "handling-questions",
+        "credibility"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "bcm-045",
+      "subcategory": "bc-presentations",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which approach is the most effective way to manage nerves before an important presentation?",
+      "context": "",
+      "options": [
+        "Memorise the whole script word for word so you cannot go wrong",
+        "Avoid looking at the audience so you are not distracted by them",
+        "Skip rehearsal so that you sound spontaneous",
+        "Rehearse aloud, know your opening well and use slow, controlled breathing beforehand"
+      ],
+      "correct": 3,
+      "explanation": "Preparation, rehearsal and calming techniques reduce anxiety. A fully memorised script collapses when you lose your place, and avoiding the audience weakens engagement.",
+      "skills": [
+        "presentation-nerves",
+        "rehearsal"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-046",
+      "subcategory": "bc-presentations",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "Just before you present, your 30-minute slot is cut to 15 minutes. You have 25 slides. What should you do?",
+      "context": "",
+      "options": [
+        "Speed through all 25 slides in the time available",
+        "Present the first 15 slides in full and skip the conclusion, because the audience can read the rest later",
+        "Focus on the key message and decision, show only essential slides and move detail to an appendix",
+        "Ask to reschedule the presentation to a later date"
+      ],
+      "correct": 2,
+      "explanation": "With reduced time, prioritise the objective and the decision needed. Rushing loses the audience, cutting the conclusion removes the call to action, and rescheduling may not be possible or necessary.",
+      "skills": [
+        "time-management",
+        "prioritisation",
+        "presentation-planning"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "bcm-047",
+      "subcategory": "bc-presentations",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "Read the description of a slide. What is the main problem and best fix?",
+      "context": "Slide 7. Title: Results. Body: eleven bullet points in 10-point text listing survey percentages for each of 14 questions. Footer: company logo and a three-line legal disclaimer.",
+      "options": [
+        "It needs more colours so that the data is more noticeable",
+        "There is too much text and no clear takeaway; state the key finding with one chart and move the detail to an appendix",
+        "The speaker's script should be added to the slide for completeness, so that the audience can read along as they listen",
+        "The company logo should be made larger for brand consistency"
+      ],
+      "correct": 1,
+      "explanation": "A slide should make one point visible quickly. Dense text and no takeaway overwhelm the audience; simplifying and moving details to an appendix keeps detail available without cluttering the slide.",
+      "skills": [
+        "slide-design",
+        "data-storytelling"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-intelligence-analyst",
+        "marketing-executive",
+        "business-analyst",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "bcm-048",
+      "subcategory": "bc-presentations",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interviewer: 'Tell me about a presentation that did not go as planned.' Which response is strongest?",
+      "context": "",
+      "options": [
+        "The projector failed minutes before I started, so I presented from a printed summary, kept to the key points and then improved my backup plan.",
+        "None. My presentations always go as planned.",
+        "The audience was not interested and kept looking at their phones, so the problems were mostly down to them rather than to me",
+        "The projector failed, so I waited until the technical team fixed it."
+      ],
+      "correct": 0,
+      "explanation": "Good answers describe a real problem, how you adapted and what you learned. Claiming perfection, blaming others, or passively waiting does not show resilience or learning.",
+      "skills": [
+        "resilience",
+        "presentation-skills",
+        "interview-communication"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-049",
+      "subcategory": "bc-presentations",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "You are giving a technical presentation to non-technical clients. What is the best approach?",
+      "context": "",
+      "options": [
+        "Begin with the benefit to them, explain any unavoidable terms and use examples they can relate to",
+        "Begin with the architecture and use the correct technical terms throughout",
+        "Skip the explanation and give them the documentation instead",
+        "Speak quickly to cover as much detail as possible"
+      ],
+      "correct": 0,
+      "explanation": "Audience-centred presentations start with relevance and use accessible language. Heavy technical detail or speed will lose non-technical clients.",
+      "skills": [
+        "audience-analysis",
+        "plain-language"
+      ],
+      "roles": [
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "bcm-050",
+      "subcategory": "bc-presentations",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "Your analysis shows that a revenue drop is concentrated in one region, but the executives believe it affects the whole company. How should you structure the presentation?",
+      "context": "",
+      "options": [
+        "Start with the methodology and build up slowly so that the executives reach the conclusion for themselves",
+        "Show every regional chart without comment and leave them to interpret",
+        "Soften the finding so it does not contradict what the executives believe",
+        "Lead with the finding, show the regional comparison as evidence, give your recommendation and acknowledge the limits of the data"
+      ],
+      "correct": 3,
+      "explanation": "For executives, lead with the insight and evidence, then the recommendation, and be honest about the limits. Diluting the message to avoid disagreement undermines the purpose of the analysis.",
+      "skills": [
+        "data-storytelling",
+        "executive-communication",
+        "evidence"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-intelligence-analyst",
+        "financial-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "bcm-051",
+      "subcategory": "bc-presentations",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "During Q&A, one participant keeps raising an issue unrelated to your topic and the discussion is drifting. What is the best response?",
+      "context": "",
+      "options": [
+        "Ignore them entirely and move to the next question",
+        "Tell them the topic is irrelevant to the session and ask them to stop raising it",
+        "Acknowledge the concern, note it in a 'parking lot' and offer to discuss it after the session",
+        "Allow the discussion to continue until it ends naturally"
+      ],
+      "correct": 2,
+      "explanation": "Recording the point respects the person while protecting the agenda for everyone. Ignoring or dismissing creates resentment and allowing a drift wastes the audience's time.",
+      "skills": [
+        "handling-questions",
+        "facilitation"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "bcm-052",
+      "subcategory": "bc-meetings",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main benefit of circulating an agenda before a meeting?",
+      "context": "",
+      "options": [
+        "It removes the need to keep minutes afterwards",
+        "Attendees can prepare, and the discussion stays focused on agreed topics",
+        "It lets the chair decide the outcomes in advance",
+        "It shortens the meeting by excluding anyone not named on it"
+      ],
+      "correct": 1,
+      "explanation": "An agenda sets purpose, topics and timings so participants arrive prepared and the discussion stays on track. It does not replace minutes or pre-determine decisions.",
+      "skills": [
+        "meeting-agenda",
+        "preparation"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-053",
+      "subcategory": "bc-meetings",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the most important content to record in meeting minutes?",
+      "context": "",
+      "options": [
+        "A word-for-word transcript of everything said",
+        "Decisions made and actions agreed, with owners and deadlines",
+        "Each participant's personal opinions of the others",
+        "Only the list of attendees and the start time"
+      ],
+      "correct": 1,
+      "explanation": "Minutes are a working record: what was decided and who must do what by when. Verbatim transcripts and personal comments are unnecessary and risky, and attendance alone is not enough.",
+      "skills": [
+        "minutes",
+        "action-items"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-054",
+      "subcategory": "bc-meetings",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A meeting ends with several tasks agreed but no one has been named to do them. What should the chair have done?",
+      "context": "",
+      "options": [
+        "Assigned each action an owner and a due date before closing, and recorded them in the minutes",
+        "Assumed that attendees would volunteer afterwards",
+        "Emailed everyone afterwards asking all of them to look at each of the tasks that had been discussed",
+        "Left the follow-up to the manager to sort out"
+      ],
+      "correct": 0,
+      "explanation": "Actions without owners and dates usually do not happen. Confirming owners and deadlines before closing creates accountability and a clear record.",
+      "skills": [
+        "action-items",
+        "facilitation"
+      ],
+      "roles": [
+        "project-coordinator",
+        "business-analyst",
+        "operations-executive",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-055",
+      "subcategory": "bc-meetings",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Agenda item 2 was allocated ten minutes but has taken twenty, with several issues unresolved and five items remaining. What should the chair do?",
+      "context": "",
+      "options": [
+        "Let the discussion continue until the issue is fully resolved, even if the other agenda items are lost",
+        "Tell participants to stop talking and move on abruptly",
+        "Skip the remaining agenda items and finish",
+        "Summarise progress, note the unresolved points for a follow-up or offline discussion, and move to the next item"
+      ],
+      "correct": 3,
+      "explanation": "Good time-keeping protects the whole agenda. Summarising, parking the open issues and arranging follow-up respects participants and keeps other items from being lost.",
+      "skills": [
+        "time-keeping",
+        "facilitation"
+      ],
+      "roles": [
+        "project-coordinator",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "bcm-056",
+      "subcategory": "bc-meetings",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which meeting role keeps the discussion on track and encourages balanced participation?",
+      "context": "",
+      "options": [
+        "The minute-taker",
+        "The timekeeper",
+        "The chair or facilitator",
+        "The observer"
+      ],
+      "correct": 2,
+      "explanation": "The chair or facilitator guides the discussion, manages participation and drives toward decisions. The minute-taker records, the timekeeper watches the clock, and an observer does not manage the discussion.",
+      "skills": [
+        "meeting-roles",
+        "facilitation"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-057",
+      "subcategory": "bc-meetings",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "In a meeting you chair, one senior participant dominates and quieter colleagues have not spoken. What is the best action?",
+      "context": "",
+      "options": [
+        "Ask the quieter colleagues to email their views after the meeting",
+        "Let it continue because the senior person is most experienced",
+        "Thank them for their input, then invite others by name or go round the table for views",
+        "End the meeting early and reschedule"
+      ],
+      "correct": 2,
+      "explanation": "A facilitator ensures all relevant voices are heard. Structured turns or direct invitations get input in the meeting itself, when it can still influence the outcome.",
+      "skills": [
+        "facilitation",
+        "inclusion",
+        "participation"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-058",
+      "subcategory": "bc-meetings",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A manager wants a one-hour meeting with 15 people so he can read a two-page update aloud. No decision is needed. What is the best alternative?",
+      "context": "",
+      "options": [
+        "Hold the one-hour meeting but ask people to bring their laptops",
+        "Circulate the update in writing and hold a short Q&A only if people need it",
+        "Call each of the 15 people to read them the update",
+        "Mention the main points verbally to a few people and ask them to pass it on"
+      ],
+      "correct": 1,
+      "explanation": "Meetings are best for discussion and decisions. Information that can be read is more efficiently shared in writing, saving time and giving everyone the same message.",
+      "skills": [
+        "meeting-necessity",
+        "channel-choice"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-059",
+      "subcategory": "bc-meetings",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "These are the minutes taken at a project meeting. What is the main problem?",
+      "context": "Meeting notes: Discussed website relaunch. Sam thinks we need more time. Lee disagreed. Will look at timelines. Next meeting TBD.",
+      "options": [
+        "They record no decisions, owners or deadlines, so nobody knows what happens next",
+        "They are too short, and should be a word-for-word transcript",
+        "They should avoid naming individuals, and instead should say 'people'",
+        "They should include the exact time each person spoke"
+      ],
+      "correct": 0,
+      "explanation": "Useful minutes show decisions, actions, owners and dates. These notes capture opinions but not outcomes. A transcript or speaking times add volume, not value.",
+      "skills": [
+        "minutes",
+        "action-items",
+        "clarity"
+      ],
+      "roles": [
+        "project-coordinator",
+        "business-analyst",
+        "operations-executive",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "bcm-060",
+      "subcategory": "bc-meetings",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Which practice most improves the effectiveness of a virtual meeting?",
+      "context": "",
+      "options": [
+        "Talk continuously to avoid awkward silence",
+        "Hold the meeting without an agenda, so that people can multitask and join in whenever they like",
+        "Record it and have no summary or actions",
+        "Share the agenda and materials in advance, and invite quieter participants to contribute using hand-raise or chat"
+      ],
+      "correct": 3,
+      "explanation": "Virtual meetings need extra structure: preparation, clear turn-taking and inclusive participation methods. Silence filling, no agenda and no follow-up reduce engagement and results.",
+      "skills": [
+        "virtual-meetings",
+        "remote-collaboration"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-061",
+      "subcategory": "bc-meetings",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interviewer: 'A meeting you chair is nearly out of time and the group has not reached a decision. What do you do?' Which answer is best?",
+      "context": "",
+      "options": [
+        "Call a quick vote to finish on time regardless of open questions",
+        "Extend the meeting for as long as it takes, until everyone in the room has finally agreed on the outcome",
+        "Tell the group you will decide alone and not explain why",
+        "Summarise the options and what is missing, agree who will decide and by when, and schedule a short follow-up instead of rushing"
+      ],
+      "correct": 3,
+      "explanation": "When more information or a different forum is needed, clarity on owner and date keeps progress without forcing a poor decision. Forced votes, endless meetings or unexplained decisions erode trust.",
+      "skills": [
+        "decision-making",
+        "facilitation",
+        "interview-communication"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "bcm-062",
+      "subcategory": "bc-meetings",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "When should meeting minutes normally be circulated?",
+      "context": "",
+      "options": [
+        "Just before the next meeting is held",
+        "Only if someone asks for them",
+        "Promptly, within a day or two, while the discussion is still fresh",
+        "After every attendee has approved each sentence individually"
+      ],
+      "correct": 2,
+      "explanation": "Prompt circulation helps people act on their actions and correct errors early. Late or on-request minutes reduce their value.",
+      "skills": [
+        "minutes",
+        "follow-up"
+      ],
+      "roles": [
+        "project-coordinator",
+        "business-analyst",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "bcm-063",
+      "subcategory": "bc-meetings",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "Company policy requires confidential personnel matters to be kept in restricted notes. While you take minutes at a management meeting, the group discusses a named colleague's disciplinary case, and the minutes will go to a wider team. What should you do?",
+      "context": "",
+      "options": [
+        "Include every detail of the disciplinary discussion, so that the minutes are complete and accurate",
+        "Record only that a confidential item was discussed and the outcome needed, and keep sensitive details in a restricted note",
+        "Leave out the item and any mention that it was discussed",
+        "Share your handwritten notes informally with a friend on the team for advice"
+      ],
+      "correct": 1,
+      "explanation": "Minutes must be accurate but must not expose confidential personal matters. A restricted record handles the detail, while the general minutes reflect the fact and outcome. Informal sharing breaches confidentiality.",
+      "skills": [
+        "confidentiality",
+        "minutes",
+        "ethics"
+      ],
+      "roles": [
+        "hr-officer",
+        "project-coordinator",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "bcm-064",
+      "subcategory": "bc-reports",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which order is typical for a formal business report?",
+      "context": "",
+      "options": [
+        "Title page, executive summary, introduction, findings, conclusions, recommendations, appendices",
+        "Appendices, findings, title page, recommendations, introduction",
+        "Recommendations, appendices, introduction, title page, conclusions",
+        "Introduction, appendices, findings, executive summary, title page"
+      ],
+      "correct": 0,
+      "explanation": "Formal reports lead with the identifying and summarising material, then develop the evidence, then conclude and recommend, with supporting detail at the end. The other orders scatter the logical flow.",
+      "skills": [
+        "report-structure"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "bcm-065",
+      "subcategory": "bc-reports",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What belongs in an executive summary?",
+      "context": "",
+      "options": [
+        "The key findings, conclusions and recommendations in brief, written for readers who may read nothing else",
+        "A detailed step-by-step description of the research method",
+        "All of the raw data collected for the report, including every survey response and spreadsheet",
+        "Acknowledgements and thanks to the people who helped"
+      ],
+      "correct": 0,
+      "explanation": "The executive summary is a standalone digest of the report's main points and recommendations. Methods, raw data and acknowledgements belong elsewhere in the report.",
+      "skills": [
+        "executive-summary",
+        "report-structure"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-066",
+      "subcategory": "bc-reports",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Which statement in a customer-service report is best supported by evidence?",
+      "context": "",
+      "options": [
+        "Complaints have risen alarmingly and customers are very unhappy.",
+        "Many staff feel that complaints seem to be going up.",
+        "Complaints are probably increasing because service has become poor.",
+        "Complaints rose 18% between Q1 and Q2 (from 220 to 260), mostly about late deliveries."
+      ],
+      "correct": 3,
+      "explanation": "Good report statements give measurable facts with the source of the comparison. The rise from 220 to 260 is 40 on a base of 220, about 18%. Adjectives, impressions and guessed causes are not evidence.",
+      "skills": [
+        "evidence",
+        "quantification",
+        "report-writing"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-067",
+      "subcategory": "bc-reports",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Which recommendation is best written for a report to management?",
+      "context": "",
+      "options": [
+        "Improve controls over invoice approval.",
+        "Management should consider looking at possible ways to reduce errors in the invoice processing area over time",
+        "Introduce a second approval for invoices above 5,000 from 1 July; estimated cost two staff-hours a week; owner: Finance Manager.",
+        "Staff must try harder when processing invoices."
+      ],
+      "correct": 2,
+      "explanation": "Recommendations should be specific, actionable, timed, assigned and costed where possible. General or moralising statements do not tell management what to do.",
+      "skills": [
+        "recommendations",
+        "report-writing"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "bcm-068",
+      "subcategory": "bc-reports",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Why should sources be referenced in a business report?",
+      "context": "",
+      "options": [
+        "To make the report appear longer and more important",
+        "So readers can verify claims and the original authors are credited",
+        "Because referencing is needed only in academic dissertations",
+        "So the writer does not need to provide evidence themselves"
+      ],
+      "correct": 1,
+      "explanation": "References support credibility and allow checking, and acknowledging sources avoids plagiarism. They do not replace the writer's own analysis, and they matter in business as well as academic work.",
+      "skills": [
+        "referencing",
+        "credibility"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "bcm-069",
+      "subcategory": "bc-reports",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Review this extract from an analyst's report. What is the most serious weakness?",
+      "context": "Findings: Sales dropped in March (see Figure 2). The decrease is obviously caused by the new competitor.\nRecommendation: Cut prices by 15% across all products.",
+      "options": [
+        "It is too short, and has no executive summary or introduction to explain the figures",
+        "It asserts a cause with no supporting evidence, and the recommendation does not follow from the data shown",
+        "It should use stronger adjectives to persuade the reader",
+        "It should refer to Figure 2 in the recommendation"
+      ],
+      "correct": 1,
+      "explanation": "Correlation or timing is not proof of cause, and a broad price cut needs evidence that price is the issue. Good reports link findings, analysis and recommendations logically and test alternatives.",
+      "skills": [
+        "evidence",
+        "assumptions",
+        "logical-reasoning"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-intelligence-analyst",
+        "financial-analyst",
+        "business-analyst",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "bcm-070",
+      "subcategory": "bc-reports",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "Which situation most clearly calls for a formal written report rather than a quick email?",
+      "context": "",
+      "options": [
+        "Recommending a major purchase that needs analysis of options, costs and risks for a committee decision",
+        "Confirming a meeting time",
+        "Telling a colleague where a particular file is stored on the shared drive for the team",
+        "Thanking a supplier for a prompt delivery"
+      ],
+      "correct": 0,
+      "explanation": "Formal reports suit complex topics needing structured evidence, analysis and recommendations for decision makers. Routine confirmations are fine as short emails.",
+      "skills": [
+        "report-writing",
+        "document-choice"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-071",
+      "subcategory": "bc-reports",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A report includes a chart. Which is the best practice?",
+      "context": "",
+      "options": [
+        "Insert it without comment so readers draw their own conclusions",
+        "Use a 3-D effect to make the figures look impressive",
+        "Place all charts at the end with no mention in the text",
+        "Number it, give it a descriptive title, label the axes and units, and refer to it in the text"
+      ],
+      "correct": 3,
+      "explanation": "A chart should be easy to find and interpret and tied to the argument. Titles, labelled axes and text references help readers; decoration and unexplained charts do not.",
+      "skills": [
+        "charts",
+        "report-writing",
+        "data-visualisation"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-intelligence-analyst",
+        "financial-analyst",
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "bcm-072",
+      "subcategory": "bc-reports",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "An audit associate tests a control and must write the working paper conclusion. Which note is best?",
+      "context": "",
+      "options": [
+        "Checked a sample of payments for approval and found a few exceptions, which I discussed with the finance manager.",
+        "Tested the approval control on this quarter's payments; it is ineffective, so a deficiency should be raised.",
+        "Tested 25 of 240 payments chosen at random; 2 (P12, P19) lacked approval; control not operating effectively; reviewer informed.",
+        "Most payments tested appear to be approved, though a few may have been missed, so the control seems broadly effective."
+      ],
+      "correct": 2,
+      "explanation": "Documentation should state the population, sample, method, exceptions with references and the conclusion so that a reviewer can reperform the work. Vague notes cannot be reviewed or relied on.",
+      "skills": [
+        "documentation",
+        "working-papers",
+        "evidence"
+      ],
+      "roles": [
+        "audit-associate",
+        "finance-officer",
+        "financial-analyst",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "bcm-073",
+      "subcategory": "bc-reports",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interviewer: 'How do you make sure a report is accurate before sending it?' Which answer is strongest?",
+      "context": "",
+      "options": [
+        "I rely on the spell checker and formatting tools.",
+        "I send it on time and correct any errors afterwards if anyone happens to notice them",
+        "I check figures against the source, cross-check totals, have a colleague review it, and proofread after a break.",
+        "I ask my manager to find any mistakes before it goes out."
+      ],
+      "correct": 2,
+      "explanation": "Accuracy comes from verifying data, checking calculations, independent review and careful proofreading. Tools alone or after-the-fact corrections do not give assurance.",
+      "skills": [
+        "quality-control",
+        "proofreading",
+        "interview-communication"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "bcm-074",
+      "subcategory": "bc-reports",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "Your analysis contradicts the recommendation your manager hoped for. How should you write the report?",
+      "context": "",
+      "options": [
+        "Shift the emphasis and wording so that the findings appear to support the manager's preferred recommendation",
+        "Present the evidence objectively, state the conclusion it supports, explain the limits, and brief your manager before circulation",
+        "Leave out the contradictory data and mention it only verbally",
+        "Include the contradictory data only in an appendix without comment"
+      ],
+      "correct": 1,
+      "explanation": "Reports must be honest and balanced. Briefing the manager first is courteous, but results should not be shaped to please anyone. Omitting or hiding data misleads decision makers.",
+      "skills": [
+        "integrity",
+        "objectivity",
+        "report-writing"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-intelligence-analyst",
+        "financial-analyst",
+        "audit-associate",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "bcm-075",
+      "subcategory": "bc-reports",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which writing style is most appropriate for a formal business report?",
+      "context": "",
+      "options": [
+        "Objective, concise and neutral, without slang or unsupported opinion",
+        "Conversational and humorous, to keep readers entertained",
+        "Emotive and forceful, to persuade readers",
+        "Long, complex sentences, to sound authoritative"
+      ],
+      "correct": 0,
+      "explanation": "Formal reports should be clear, objective and evidence-based so that readers trust them. Humour, emotive language and complexity reduce clarity and credibility.",
+      "skills": [
+        "report-style",
+        "objectivity"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "bcm-076",
+      "subcategory": "bc-conflict",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In the Thomas-Kilmann model of conflict styles, which style seeks a solution that fully satisfies the concerns of both parties?",
+      "context": "",
+      "options": [
+        "Avoiding",
+        "Accommodating",
+        "Competing",
+        "Collaborating"
+      ],
+      "correct": 3,
+      "explanation": "Collaborating is high in both assertiveness and cooperativeness and looks for a win-win outcome. Avoiding sidesteps the conflict, accommodating gives in, and competing pursues one's own goals at the other's expense.",
+      "skills": [
+        "conflict-styles",
+        "collaboration"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-077",
+      "subcategory": "bc-conflict",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Two teams both want the same meeting room on Monday at 10 am. Which statement expresses an interest rather than a position?",
+      "context": "",
+      "options": [
+        "We need Room 4 on Monday at 10.",
+        "We booked it first, so it is ours.",
+        "Your team should use a different room.",
+        "We need a quiet room with a screen for a client demo."
+      ],
+      "correct": 3,
+      "explanation": "A position is what someone demands. An interest is the underlying need. Surfacing interests (quiet, screen, client demo) opens up alternatives that satisfy both parties, such as another equipped room.",
+      "skills": [
+        "interests-vs-positions",
+        "negotiation"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-078",
+      "subcategory": "bc-conflict",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A customer is angry and shouting about an incorrect bill. What is the best first response?",
+      "context": "",
+      "options": [
+        "Explain the billing policy immediately so that they understand exactly how the charge arose",
+        "Tell them to calm down so you can help",
+        "Let them finish, acknowledge their frustration, then confirm the problem and the steps you will take",
+        "Transfer the call without explanation to someone senior"
+      ],
+      "correct": 2,
+      "explanation": "De-escalation starts with listening and acknowledging feelings, which lowers tension so the issue can be solved. Policy explanations, telling people to calm down, or passing them on tend to inflame the situation.",
+      "skills": [
+        "de-escalation",
+        "customer-complaints"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "bcm-079",
+      "subcategory": "bc-conflict",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which statement is an assertive response to being asked to take on extra work?",
+      "context": "",
+      "options": [
+        "Fine, I will do it.",
+        "I cannot take on the new report this week because I am finishing the audit, but I can start on Monday.",
+        "You always dump extra work on me.",
+        "Maybe. I do not know. I suppose I could try it if that is what suits you best, whatever."
+      ],
+      "correct": 1,
+      "explanation": "Assertiveness is expressing your needs and limits clearly and respectfully, with an alternative. Silent compliance is passive, blaming is aggressive, and vague answers avoid the issue.",
+      "skills": [
+        "assertiveness",
+        "workload"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-080",
+      "subcategory": "bc-conflict",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "You are negotiating with a supplier who refuses to lower their price. Which approach is most likely to produce a good agreement?",
+      "context": "",
+      "options": [
+        "Explore what they value and trade other terms, such as volume, payment timing or delivery schedule, instead of arguing only about price",
+        "Threaten to end the relationship immediately and move your business to a competitor if they do not move on price",
+        "Accept their price to preserve the relationship",
+        "Repeat your demand more forcefully each time"
+      ],
+      "correct": 0,
+      "explanation": "Negotiation works best by identifying interests and trading variables that matter differently to each side. Threats, concessions without return or repetition are weaker strategies.",
+      "skills": [
+        "negotiation",
+        "trade-offs"
+      ],
+      "roles": [
+        "supply-chain-assistant",
+        "operations-executive",
+        "financial-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "bcm-081",
+      "subcategory": "bc-conflict",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Two members of your project team have stopped sharing information, and the project is slipping. As project coordinator, what is the best first step?",
+      "context": "",
+      "options": [
+        "Speak to each privately to understand their view, then facilitate a joint conversation focused on the shared goal",
+        "Tell them to settle it between themselves",
+        "Report them to HR immediately as a disciplinary matter",
+        "Move one of them off the project without telling them why, so that the conflict stops affecting the work"
+      ],
+      "correct": 0,
+      "explanation": "Understanding both sides and then bringing them together around shared goals resolves most workplace conflicts. Ignoring it, escalating prematurely or reassigning without explanation leaves the cause untouched.",
+      "skills": [
+        "conflict-resolution",
+        "facilitation"
+      ],
+      "roles": [
+        "project-coordinator",
+        "business-analyst",
+        "operations-executive",
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "bcm-082",
+      "subcategory": "bc-conflict",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interviewer: 'Tell me about a time you disagreed with a colleague.' Which response shows the best conflict-handling skills?",
+      "context": "",
+      "options": [
+        "I showed more data than they had to support my view, and they eventually gave in and agreed with me",
+        "I let it go but remained resentful about the decision.",
+        "I took the matter to my manager straight away so they could decide.",
+        "I listened to their reasons, focused on the issue not the person, and we found a compromise that met both our concerns."
+      ],
+      "correct": 3,
+      "explanation": "A strong answer shows listening, respect, a focus on the problem and a mutually acceptable outcome. Winning, silent resentment or immediate escalation show weaker skills.",
+      "skills": [
+        "conflict-resolution",
+        "interview-communication"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-083",
+      "subcategory": "bc-conflict",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "This email exchange is between Finance and Sales. What is the main driver of the escalation?",
+      "context": "Sales: Your team has delayed our commission report AGAIN.\nFinance: If your reps submitted claims on time we would not be late.\nSales: Typical. You always find an excuse.",
+      "options": [
+        "Email is too formal a channel, and a quick phone call would have solved the problem",
+        "Too many people were copied on the exchange",
+        "Each side blames the other's behaviour instead of discussing the shared process problem and their needs",
+        "Finance used the wrong deadline in its reply"
+      ],
+      "correct": 2,
+      "explanation": "Blame and generalisations ('AGAIN', 'always') raise defensiveness. De-escalation means focusing on the shared process, the facts and each side's needs, ideally in a conversation. There is no evidence about copies or deadlines.",
+      "skills": [
+        "de-escalation",
+        "written-conflict",
+        "process-focus"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "bcm-084",
+      "subcategory": "bc-conflict",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "You made an error that caused a colleague extra work and upset them. What is the best way to respond?",
+      "context": "",
+      "options": [
+        "Apologise vaguely, using words such as 'I am sorry if anyone was upset' and move on",
+        "Acknowledge the error and its impact specifically, fix it, and explain how you will prevent a repeat",
+        "Explain why the error was mostly someone else's fault",
+        "Say nothing and hope it is forgotten"
+      ],
+      "correct": 1,
+      "explanation": "A genuine apology names the mistake and its effect, includes a remedy, and shows how it will not recur. Conditional apologies, deflection and silence damage trust.",
+      "skills": [
+        "apology",
+        "accountability",
+        "rebuilding-trust"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-085",
+      "subcategory": "bc-conflict",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "In negotiation, what does BATNA stand for and why is it important?",
+      "context": "",
+      "options": [
+        "Best Agreed Terms for Neutral Arbitration; it sets out the standard terms for any final settlement",
+        "Best Alternative To a Negotiated Agreement; it shows your best option if no deal is reached, setting your walk-away point",
+        "Basic Assessment of Total Negotiation Authority; it shows how much power you have",
+        "Balanced Approach To Negotiated Acceptance; it describes a fair split of concessions"
+      ],
+      "correct": 1,
+      "explanation": "BATNA is the best outcome available if talks fail. Knowing it tells you when an offer is worth accepting and gives confidence. The other expansions are invented.",
+      "skills": [
+        "negotiation",
+        "batna"
+      ],
+      "roles": [
+        "supply-chain-assistant",
+        "operations-executive",
+        "financial-analyst",
+        "banking-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "bcm-086",
+      "subcategory": "bc-conflict",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Two participants in a meeting you chair begin raising their voices at each other. What is the best response?",
+      "context": "",
+      "options": [
+        "Pause the discussion, acknowledge the strong views, restate the shared goal and suggest a break or an offline facilitated discussion",
+        "Wait quietly and let the argument continue until the two participants eventually stop on their own accord",
+        "Ask the louder participant to leave the room",
+        "Support the more senior participant to settle the matter quickly"
+      ],
+      "correct": 0,
+      "explanation": "A chair should calm the situation, validate the issue and refocus on the shared goal. Passivity lets it escalate, removal punishes without solving, and siding with seniority ignores merit.",
+      "skills": [
+        "de-escalation",
+        "facilitation"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "bcm-087",
+      "subcategory": "bc-conflict",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interviewer: 'A client demands extra features at no cost, although the contract bills scope changes through a change request. How do you handle it?' Which answer is best?",
+      "context": "",
+      "options": [
+        "Agree to the extra work at once to keep the client happy, and absorb the cost within the existing fixed project budget",
+        "Refuse flatly and quote the contract clause",
+        "Do the work quietly and hope to recover costs later",
+        "Acknowledge the need, explain the change process, offer options such as a priced change or trading out other scope, and involve the account owner"
+      ],
+      "correct": 3,
+      "explanation": "Good negotiation preserves the relationship while respecting the agreed process. Offering options and escalating the commercial decision to the right person is professional; silent concessions or rigid refusals are not.",
+      "skills": [
+        "scope-management",
+        "negotiation",
+        "stakeholder-communication"
+      ],
+      "roles": [
+        "project-coordinator",
+        "business-analyst",
+        "software-engineer",
+        "full-stack-developer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "bcm-088",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the purpose of repeatedly asking 'why' when investigating a problem (the 5 Whys technique)?",
+      "context": "",
+      "options": [
+        "To assign blame to the person who made the first error",
+        "To generate as many solutions as possible",
+        "To trace the problem back to its underlying cause instead of treating its symptoms",
+        "To confirm that the first explanation given is correct"
+      ],
+      "correct": 2,
+      "explanation": "The 5 Whys technique digs from symptom to root cause so the fix prevents recurrence. It focuses on process causes, not blame, and challenges rather than confirms the first explanation.",
+      "skills": [
+        "root-cause-analysis"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-089",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Supplier invoices are paid late every month. A colleague proposes hiring more accounts payable staff. What should you do before deciding?",
+      "context": "",
+      "options": [
+        "Hire more staff immediately, because the accounts payable team is clearly overloaded",
+        "Send reminder emails to suppliers about payment terms",
+        "Analyse why invoices are late, for example approval delays or missing purchase orders, using the data",
+        "Assume suppliers are submitting invoices incorrectly"
+      ],
+      "correct": 2,
+      "explanation": "A solution should follow from the cause. Without analysing why payments are late, extra staff may not help. Data on delays shows where the process fails.",
+      "skills": [
+        "root-cause-analysis",
+        "data-driven-decisions"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "operations-executive",
+        "business-analyst",
+        "financial-analyst",
+        "audit-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "bcm-090",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is an assumption in problem-solving?",
+      "context": "",
+      "options": [
+        "A fact confirmed by reliable data",
+        "A belief treated as true without having been checked",
+        "A conclusion reached after testing several options",
+        "A recommendation approved by management"
+      ],
+      "correct": 1,
+      "explanation": "Assumptions are unverified beliefs. Identifying and testing them prevents flawed conclusions. Verified data, tested conclusions and recommendations are different things.",
+      "skills": [
+        "assumptions",
+        "critical-thinking"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-091",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A manager claims the new onboarding process has cut errors. Which evidence would best support this claim?",
+      "context": "",
+      "options": [
+        "Error rates for all new starters before and after the change, compared with a similar group",
+        "The manager's own impression from a few conversations",
+        "One enthusiastic comment from a new employee",
+        "A vendor brochure describing the benefits of onboarding programmes"
+      ],
+      "correct": 0,
+      "explanation": "Strong evidence is relevant, measured, and compared to a baseline or control. Impressions, single comments and general marketing claims are weak evidence.",
+      "skills": [
+        "evidence-quality",
+        "data-driven-decisions"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-intelligence-analyst",
+        "hr-officer",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "bcm-092",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "You have four tasks today. Which should you deal with first?",
+      "context": "",
+      "options": [
+        "A routine report due next week",
+        "A colleague's request to adjust the formatting of a slide",
+        "Planning notes for a workshop next month",
+        "A payroll error affecting 40 employees' pay due today"
+      ],
+      "correct": 3,
+      "explanation": "Prioritisation weighs urgency and impact. The payroll error is both urgent and has serious effects on people. The others are less time-critical or less important.",
+      "skills": [
+        "prioritisation",
+        "urgency-importance"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "bcm-093",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A team must choose between three software vendors. What most improves the quality of the decision?",
+      "context": "",
+      "options": [
+        "Choose the cheapest because cost is the simplest measure",
+        "Go with the option favoured by the most senior person",
+        "Pick the first vendor that presented to the team",
+        "Agree the criteria and their weightings before scoring the vendors"
+      ],
+      "correct": 3,
+      "explanation": "Agreeing criteria in advance makes the comparison transparent and reduces bias. Single factors, hierarchy or order of presentation do not ensure the best fit.",
+      "skills": [
+        "decision-criteria",
+        "decision-making"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-094",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Interviewer: 'You find a payment just under the second-approval limit that was approved by the person who requested it. What do you do?' Which answer is best?",
+      "context": "",
+      "options": [
+        "Confront the colleague directly about the payment before telling your supervisor or anyone else",
+        "Ignore it, because the amount is below the limit",
+        "Document the facts and report them to your supervisor or the designated compliance channel, without accusing anyone",
+        "Quietly add a second approval to make the record compliant"
+      ],
+      "correct": 2,
+      "explanation": "Possible control breaches should be documented and escalated through the proper channel, with facts and no accusations. Altering records or handling it informally compromises integrity and may hide a control weakness.",
+      "skills": [
+        "escalation-judgement",
+        "internal-controls",
+        "ethics"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "bcm-095",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A friend at another firm casually asks you about a client restructuring you worked on. What is the best response?",
+      "context": "",
+      "options": [
+        "Share only the hints that are not very sensitive",
+        "Politely decline, explaining that you cannot discuss client matters",
+        "Say it is only a rumour so it is fine to talk about it",
+        "Tell them if they promise to keep it to themselves"
+      ],
+      "correct": 1,
+      "explanation": "Confidential client information must not be disclosed, however casually asked or however small the detail. Hints and promises still breach confidentiality.",
+      "skills": [
+        "confidentiality",
+        "ethics"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "tax-associate",
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "bcm-096",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A manager asks you to email a customer list containing personal data to an external contractor. No data-sharing agreement is in place. What is the best response?",
+      "context": "",
+      "options": [
+        "Raise the data-protection concern, check the policy, and propose sending the data through an approved secure route once an agreement exists",
+        "Send it as asked, because the manager has the authority to decide how company data is shared and takes responsibility",
+        "Send it with a note that you disagreed with the request",
+        "Refuse and say nothing more to anyone"
+      ],
+      "correct": 0,
+      "explanation": "Employees must not breach data-protection rules even when instructed. Raising the concern, checking the policy and offering a compliant alternative protects the customers and the organisation.",
+      "skills": [
+        "ethics",
+        "data-protection",
+        "escalation-judgement"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-097",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Read the help-desk report. What is the best next step?",
+      "context": "Help-desk tickets are up 30% since Tuesday's software release. Breakdown of new tickets: login errors 70%, all from Android app users; other categories unchanged. The release changed the Android authentication library.",
+      "options": [
+        "Investigate the Android authentication change by reproducing the login errors, then choose a targeted fix or rollback of that component",
+        "Hire temporary help-desk staff so that the team can cope with the higher volume of tickets until the situation settles",
+        "Wait a week to see whether the number of tickets declines",
+        "Tell all users to reinstall the app and take no further action"
+      ],
+      "correct": 0,
+      "explanation": "The data points to a specific cause. Testing that hypothesis and fixing or reverting the specific component addresses the root cause. Adding staff or waiting only manages the symptoms.",
+      "skills": [
+        "root-cause-analysis",
+        "evidence",
+        "problem-solving"
+      ],
+      "roles": [
+        "software-engineer",
+        "qa-analyst",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "bcm-098",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "Interviewer: 'How do you approach a problem you have never faced before?' Which answer shows the strongest problem-solving?",
+      "context": "",
+      "options": [
+        "I use the first workable solution I think of, so that I can move quickly and show results to my manager and the team",
+        "I wait for instructions from my manager on what to do.",
+        "I copy the solution used for the last problem that looked similar.",
+        "I define the problem and success criteria, gather facts, generate options, compare them against criteria, try a small test and ask for input."
+      ],
+      "correct": 3,
+      "explanation": "A structured process of clarifying the problem, collecting evidence, generating and evaluating options and testing reduces risk. Rushing, waiting or copying skips analysis.",
+      "skills": [
+        "problem-solving",
+        "structured-thinking",
+        "interview-communication"
+      ],
+      "roles": [
+        "business-analyst",
+        "project-coordinator",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "audit-associate",
+        "banking-officer",
+        "software-engineer",
+        "frontend-developer",
+        "backend-developer",
+        "full-stack-developer",
+        "qa-analyst",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "bcm-099",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A project has used 80% of its budget but is only 40% complete. New evidence suggests benefits will be half the original estimate. A sponsor says: 'We must continue because we have already spent so much.' What is the best reasoning?",
+      "context": "",
+      "options": [
+        "Continue because stopping now would waste the money already invested",
+        "Stop immediately without further analysis, whatever the remaining cost and benefits turn out to be",
+        "Decide using the remaining cost against the remaining expected benefit, treating money already spent as sunk",
+        "Add budget to finish faster without reviewing the case again"
+      ],
+      "correct": 2,
+      "explanation": "Sunk costs cannot be recovered and should not drive the decision. Compare what it will cost to finish with what benefits remain. This may support continuing or stopping.",
+      "skills": [
+        "sunk-cost",
+        "decision-making",
+        "cost-benefit"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst",
+        "project-coordinator",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "bcm-100",
+      "subcategory": "bc-critical-thinking",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A BI analyst finds that customers who use the app's chat feature churn less, and proposes forcing all users to use chat to cut churn. What is the main flaw in this reasoning?",
+      "context": "",
+      "options": [
+        "Churn cannot be measured accurately for app customers, so no conclusion at all can be drawn from this kind of data",
+        "The link may not be causal, because engaged customers may be more likely to use chat, so the idea should be tested before being rolled out",
+        "Chat features always cost more than they save",
+        "Customers who use chat are too few to form a pattern"
+      ],
+      "correct": 1,
+      "explanation": "Correlation does not prove causation: a third factor such as engagement may drive both. A controlled test would show whether chat itself reduces churn. The other claims are unsupported.",
+      "skills": [
+        "correlation-vs-causation",
+        "evidence",
+        "analysis"
+      ],
+      "roles": [
+        "business-intelligence-analyst",
+        "data-analyst",
+        "marketing-executive",
+        "business-analyst",
+        "financial-analyst"
+      ]
+    }
+  ]
+}

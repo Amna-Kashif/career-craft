@@ -1,0 +1,2542 @@
+{
+  "category": "accounting",
+  "questions": [
+    {
+      "key": "acc-001",
+      "subcategory": "acc-principles",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A consultancy completes a client project in March and the client pays in April. Under the accrual basis, in which month is the revenue recognised?",
+      "context": "",
+      "options": [
+        "April, when the cash is received",
+        "February, when the quote was accepted",
+        "Split equally between March and April",
+        "March, when the work is performed"
+      ],
+      "correct": 3,
+      "explanation": "Accrual accounting recognises revenue when it is earned, not when cash arrives. The work was completed in March, so March carries the revenue and a receivable is held until the client pays in April.",
+      "skills": [
+        "accrual-basis",
+        "revenue-recognition"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-002",
+      "subcategory": "acc-principles",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "The going concern assumption means that financial statements are normally prepared on the basis that the business:",
+      "context": "",
+      "options": [
+        "Will be sold or closed at the end of the year",
+        "Will continue operating for the foreseeable future",
+        "Has no debts falling due within twelve months",
+        "Will make a profit in each coming year"
+      ],
+      "correct": 1,
+      "explanation": "Going concern assumes the entity will keep trading, which is why equipment is depreciated over its useful life rather than shown at break-up value. It is not a promise of profit or of being debt free.",
+      "skills": [
+        "going-concern",
+        "accounting-concepts"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "audit-associate",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-003",
+      "subcategory": "acc-principles",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "A sole trader pays 1,200 for a family holiday from the business bank account. Under the business entity concept, how should the payment be recorded?",
+      "context": "",
+      "options": [
+        "As owner's drawings, reducing owner's equity",
+        "As a travel expense in the income statement",
+        "As a prepayment of future expenses",
+        "As an increase in business assets"
+      ],
+      "correct": 0,
+      "explanation": "The business is treated as separate from its owner, so personal spending is not a business cost. It is recorded as drawings (debit Drawings, credit Bank), which reduce equity and do not affect business profit.",
+      "skills": [
+        "business-entity",
+        "drawings"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "tax-associate",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-004",
+      "subcategory": "acc-principles",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Sales commission of 2,000 relates to December sales but is paid to staff in January. Which principle requires it to be recorded as a December expense?",
+      "context": "",
+      "options": [
+        "Prudence, because costs are only recorded once paid",
+        "Business entity, because staff are separate from the owner",
+        "Matching, because the cost helped earn December sales",
+        "Money measurement, because cash is the only measurable item"
+      ],
+      "correct": 2,
+      "explanation": "The matching principle records expenses in the same period as the revenue they helped generate. The commission is therefore a December expense with a liability (accrued commission) at year end, even though cash moves in January.",
+      "skills": [
+        "matching-principle",
+        "accrual-basis"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-005",
+      "subcategory": "acc-principles",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A large company buys a 25 desk stapler expected to last about five years and expenses it immediately instead of depreciating it. Which concept supports this treatment?",
+      "context": "",
+      "options": [
+        "Materiality, because the amount is too small to influence decisions",
+        "Prudence, because every asset must be written off when bought",
+        "Going concern, because only large assets can ever be depreciated",
+        "Business entity, because small items belong to the owner personally"
+      ],
+      "correct": 0,
+      "explanation": "Materiality allows trivial amounts to be treated in the simplest way, since presenting them differently would not change the decisions of users. Businesses usually set a capitalisation threshold for this purpose.",
+      "skills": [
+        "materiality",
+        "capitalisation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-006",
+      "subcategory": "acc-principles",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A company changes its depreciation method every year to whichever gives the higher profit. Which accounting concept does this most directly breach?",
+      "context": "",
+      "options": [
+        "Business entity",
+        "Consistency",
+        "Money measurement",
+        "Historical cost"
+      ],
+      "correct": 1,
+      "explanation": "Consistency requires like items to be treated the same way from period to period unless a change is justified, so results stay comparable. Switching methods to manage profit destroys comparability between years.",
+      "skills": [
+        "consistency",
+        "depreciation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "audit-associate",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-007",
+      "subcategory": "acc-principles",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A customer owing 5,000 has entered liquidation and is unlikely to pay. Applying prudence, how should the business treat the debt at its year end?",
+      "context": "",
+      "options": [
+        "Leave the receivable unchanged until the liquidation ends",
+        "Show only a note and keep the full receivable in assets",
+        "Recognise an expense for the amount unlikely to be recovered",
+        "Record the hoped-for recovery as extra income"
+      ],
+      "correct": 2,
+      "explanation": "Prudence means not overstating assets or income: losses that are probable should be recognised promptly. The doubtful amount is written off or provided for, rather than waiting for certainty or anticipating gains.",
+      "skills": [
+        "prudence",
+        "bad-debts"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "audit-associate",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-008",
+      "subcategory": "acc-principles",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Ignoring tax, what is the combined effect of the two treatments on the year's reported profit?",
+      "context": "Kestrel Ltd year-end review (year ends 31 Dec). 1) A 3,000 customer deposit received on 20 Dec for work to be done in February was credited to sales revenue. 2) Rent of 9,000 paid on 15 Dec covers January to March and was debited in full to rent expense for the year.",
+      "options": [
+        "Profit overstated by 6,000",
+        "Profit understated by 12,000",
+        "Profit overstated by 12,000",
+        "Profit understated by 6,000"
+      ],
+      "correct": 3,
+      "explanation": "The deposit is unearned revenue, so revenue is overstated by 3,000. The rent is a prepayment, so expense is overstated by 9,000. Net effect: 3,000 minus 9,000 means profit is understated by 6,000. Adding the two figures is the common slip.",
+      "skills": [
+        "accrual-basis",
+        "matching-principle",
+        "prepayments"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "audit-associate",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-009",
+      "subcategory": "acc-principles",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Your manager asks you to leave 40,000 of December supplier invoices unrecorded until January so that this year's profit looks higher. What is the best response?",
+      "context": "",
+      "options": [
+        "Delay posting as asked, since the manager is accountable for the results",
+        "Post them as a prepayment so the reported profit figure stays unchanged",
+        "Record half now and half in January to soften the impact on profit",
+        "Explain the costs belong to this period, record them, and escalate if pressed"
+      ],
+      "correct": 3,
+      "explanation": "Under accrual accounting expenses belong to the period in which they were incurred. Deliberately omitting them misstates profit and breaches professional integrity, so record them properly, document your reasoning and escalate if the pressure continues.",
+      "skills": [
+        "accrual-basis",
+        "ethics",
+        "cut-off"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-010",
+      "subcategory": "acc-equation-debit-credit",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A business has total assets of 90,000 and total liabilities of 35,000. What is the owner's equity?",
+      "context": "",
+      "options": [
+        "125,000",
+        "55,000",
+        "35,000",
+        "65,000"
+      ],
+      "correct": 1,
+      "explanation": "Assets = liabilities + equity, so equity = 90,000 - 35,000 = 55,000. Adding the two figures to get 125,000 is a common slip.",
+      "skills": [
+        "accounting-equation",
+        "equity"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-011",
+      "subcategory": "acc-equation-debit-credit",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which of these accounts normally has a credit balance?",
+      "context": "",
+      "options": [
+        "Rent expense",
+        "Inventory",
+        "Sales revenue",
+        "Owner's drawings"
+      ],
+      "correct": 2,
+      "explanation": "Revenue increases equity, and increases in equity are recorded as credits, so revenue normally carries a credit balance. Assets, expenses and drawings normally carry debit balances.",
+      "skills": [
+        "debit-credit",
+        "normal-balances"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-012",
+      "subcategory": "acc-equation-debit-credit",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A business buys a delivery van on credit from a dealer. What is the effect on the accounting equation?",
+      "context": "",
+      "options": [
+        "Assets and liabilities both increase",
+        "Assets increase and equity increases",
+        "One asset increases and another asset decreases",
+        "Liabilities increase and equity decreases"
+      ],
+      "correct": 0,
+      "explanation": "The van (an asset, debited) rises and the amount owed to the dealer (a liability, credited) rises by the same amount. Equity is unchanged because there is no profit or owner investment.",
+      "skills": [
+        "accounting-equation",
+        "debit-credit"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-013",
+      "subcategory": "acc-equation-debit-credit",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Owner's equity at the start of the year was 40,000. During the year the business earned a net profit of 18,000, the owner withdrew 6,000 and introduced a further 5,000 of capital. What is closing equity?",
+      "context": "",
+      "options": [
+        "52,000",
+        "57,000",
+        "69,000",
+        "63,000"
+      ],
+      "correct": 1,
+      "explanation": "Closing equity = 40,000 + 18,000 - 6,000 + 5,000 = 57,000. Omitting the new capital gives 52,000, adding the drawings gives 69,000 and ignoring the drawings gives 63,000.",
+      "skills": [
+        "equity",
+        "drawings",
+        "accounting-equation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-014",
+      "subcategory": "acc-equation-debit-credit",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which transaction leaves total assets unchanged?",
+      "context": "",
+      "options": [
+        "Collecting 2,000 from a customer who owed it",
+        "Paying 2,000 to a supplier from the bank",
+        "Buying 2,000 of inventory on credit",
+        "The owner withdrawing 2,000 in cash"
+      ],
+      "correct": 0,
+      "explanation": "Collecting a debt increases cash and decreases receivables by the same amount, so total assets stay the same. Paying a supplier or owner withdrawal reduces assets, and a credit purchase of inventory increases them.",
+      "skills": [
+        "accounting-equation",
+        "receivables"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-015",
+      "subcategory": "acc-equation-debit-credit",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A business pays 500 of this week's staff wages in cash. Which entry records the payment?",
+      "context": "",
+      "options": [
+        "Debit Cash 500; credit Wages expense 500",
+        "Debit Drawings 500; credit Cash 500",
+        "Debit Wages expense 500; credit Cash 500",
+        "Debit Wages expense 500; credit Wages payable 500"
+      ],
+      "correct": 2,
+      "explanation": "Wages are an expense, increased by a debit, and paying cash reduces an asset, which is a credit. The reverse entry would increase cash and reduce the expense.",
+      "skills": [
+        "debit-credit",
+        "journal-entries"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-016",
+      "subcategory": "acc-equation-debit-credit",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A design studio receives 6,000 from a client on 1 December for work it will deliver next year. How should the receipt be recorded?",
+      "context": "",
+      "options": [
+        "Debit Cash 6,000; credit Sales revenue 6,000",
+        "Debit Accounts receivable 6,000; credit Sales revenue 6,000",
+        "Debit Unearned revenue 6,000; credit Cash 6,000",
+        "Debit Cash 6,000; credit Unearned revenue 6,000"
+      ],
+      "correct": 3,
+      "explanation": "Cash received before the work is done creates an obligation to deliver, so the credit is to a liability (unearned revenue). It becomes revenue as the work is performed.",
+      "skills": [
+        "unearned-revenue",
+        "debit-credit"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-017",
+      "subcategory": "acc-equation-debit-credit",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A business has total assets of 120,000. It repays 20,000 of a bank loan from cash, then buys 8,000 of inventory on credit. What are total assets afterwards?",
+      "context": "",
+      "options": [
+        "128,000",
+        "100,000",
+        "108,000",
+        "112,000"
+      ],
+      "correct": 2,
+      "explanation": "The loan repayment reduces cash by 20,000 (120,000 - 20,000 = 100,000). The credit purchase adds 8,000 of inventory: 100,000 + 8,000 = 108,000. Stopping after the first step gives 100,000.",
+      "skills": [
+        "accounting-equation",
+        "loans",
+        "inventory"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-018",
+      "subcategory": "acc-equation-debit-credit",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A business began the year with assets of 80,000 and liabilities of 30,000. It earned a profit of 25,000 and the owner drew 10,000; no capital was introduced. Liabilities at year end are 42,000. What are closing total assets?",
+      "context": "",
+      "options": [
+        "117,000",
+        "107,000",
+        "95,000",
+        "82,000"
+      ],
+      "correct": 1,
+      "explanation": "Opening equity is 80,000 - 30,000 = 50,000. Closing equity = 50,000 + 25,000 - 10,000 = 65,000. Assets = liabilities + equity = 42,000 + 65,000 = 107,000. Ignoring drawings gives 117,000.",
+      "skills": [
+        "accounting-equation",
+        "equity",
+        "drawings"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-019",
+      "subcategory": "acc-equation-debit-credit",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which of these accounts is shown among assets but normally has a credit balance?",
+      "context": "",
+      "options": [
+        "Accumulated depreciation",
+        "Prepaid insurance",
+        "Accounts receivable",
+        "Inventory"
+      ],
+      "correct": 0,
+      "explanation": "Accumulated depreciation is a contra-asset account: it is deducted from the asset's cost, so it carries a credit balance. Prepayments, receivables and inventory carry debit balances.",
+      "skills": [
+        "contra-accounts",
+        "normal-balances"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-020",
+      "subcategory": "acc-journal-ledger",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A shop sells goods for 800 cash. Which journal entry records the sale?",
+      "context": "",
+      "options": [
+        "Debit Sales 800; credit Cash 800",
+        "Debit Accounts receivable 800; credit Sales 800",
+        "Debit Cash 800; credit Accounts receivable 800",
+        "Debit Cash 800; credit Sales 800"
+      ],
+      "correct": 3,
+      "explanation": "Cash (an asset) increases with a debit, and revenue increases with a credit. A receivable would only be used if the sale were on credit.",
+      "skills": [
+        "journal-entries",
+        "sales"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-021",
+      "subcategory": "acc-journal-ledger",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In bookkeeping, what does posting mean?",
+      "context": "",
+      "options": [
+        "Sending an invoice or statement to a customer",
+        "Preparing the trial balance from the ledgers",
+        "Transferring journal entries to the relevant ledger accounts",
+        "Closing the books at the end of the year"
+      ],
+      "correct": 2,
+      "explanation": "The journal records a transaction first. Posting copies each debit and credit to the matching ledger account so that balances can be calculated for the trial balance.",
+      "skills": [
+        "posting",
+        "ledger"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-022",
+      "subcategory": "acc-journal-ledger",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A trial balance has equal total debits and total credits. What does this show?",
+      "context": "",
+      "options": [
+        "All transactions have been recorded correctly",
+        "Ledger debits equal credits, though some errors may remain",
+        "No transaction has been left out of the books",
+        "Every amount is in the correct account"
+      ],
+      "correct": 1,
+      "explanation": "A balanced trial balance only proves the arithmetic of double entry. Errors of omission, wrong account, principle, and compensating errors do not unbalance it.",
+      "skills": [
+        "trial-balance",
+        "errors"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-023",
+      "subcategory": "acc-journal-ledger",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "The Cash ledger account starts with a debit balance of 4,200. Receipts of 1,800 and 2,500 and payments of 3,100 and 900 then follow. What is the closing balance?",
+      "context": "",
+      "options": [
+        "4,500 credit",
+        "300 debit",
+        "12,500 debit",
+        "4,500 debit"
+      ],
+      "correct": 3,
+      "explanation": "Debits: 4,200 + 1,800 + 2,500 = 8,500. Credits: 3,100 + 900 = 4,000. Balance = 8,500 - 4,000 = 4,500 debit. Leaving out the opening balance gives 300.",
+      "skills": [
+        "ledger-accounts",
+        "cash-book"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-024",
+      "subcategory": "acc-journal-ledger",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "The trial balance balances. What is the Rent expense balance?",
+      "context": "Trial balance at 30 June, Rent expense not shown. Debit balances: Cash 6,200; Receivables 9,800; Inventory 7,500; Equipment 25,000; Purchases 28,500; Drawings 3,000. Credit balances: Payables 8,400; Bank loan 15,000; Capital 20,000; Sales 41,400.",
+      "options": [
+        "4,800 debit",
+        "4,800 credit",
+        "84,800 debit",
+        "80,000 debit"
+      ],
+      "correct": 0,
+      "explanation": "Debits shown total 80,000 and credits total 84,800. For the trial balance to balance, a further 4,800 of debits is needed, and expenses carry debit balances. A credit balance would widen the gap.",
+      "skills": [
+        "trial-balance",
+        "debit-credit"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-025",
+      "subcategory": "acc-journal-ledger",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which error would a trial balance NOT reveal?",
+      "context": "",
+      "options": [
+        "A 650 sale debited to Cash as 650 but credited to Sales as 560",
+        "A 300 electricity bill debited to Rent instead of Electricity",
+        "A purchase debited to Purchases with no credit to Payables",
+        "A 200 payment credited to Cash twice with one debit"
+      ],
+      "correct": 1,
+      "explanation": "Posting to the wrong account of the same type keeps total debits equal to total credits, so it is an error of commission the trial balance cannot detect. The other three errors each leave debits and credits unequal.",
+      "skills": [
+        "trial-balance",
+        "errors"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-026",
+      "subcategory": "acc-journal-ledger",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A company repays 2,000 of loan principal and pays 150 of interest in one bank payment of 2,150. Which journal entry records it?",
+      "context": "",
+      "options": [
+        "Debit Loan payable 2,000; debit Interest expense 150; credit Cash 2,150",
+        "Debit Loan payable 2,150; credit Cash 2,150",
+        "Debit Interest expense 2,150; credit Cash 2,150",
+        "Debit Cash 2,150; credit Loan payable 2,000; credit Interest income 150"
+      ],
+      "correct": 0,
+      "explanation": "Principal repaid reduces the liability (debit) and interest is an expense (debit); total debits of 2,150 equal the cash credit. Treating all as principal or all as interest misstates both accounts.",
+      "skills": [
+        "journal-entries",
+        "loans",
+        "interest"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-027",
+      "subcategory": "acc-journal-ledger",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "While reviewing the ledgers you find that a 500 rent payment was debited to Insurance expense by mistake. What correcting entry should you post?",
+      "context": "",
+      "options": [
+        "Debit Insurance expense 500; credit Rent expense 500",
+        "Debit Rent expense 500; credit Cash 500",
+        "Debit Rent expense 500; credit Insurance expense 500",
+        "Debit Cash 500; credit Insurance expense 500"
+      ],
+      "correct": 2,
+      "explanation": "The cash side was recorded correctly. Only the expense account was wrong, so move 500 from Insurance (credit) to Rent (debit). Touching Cash again would misstate the bank.",
+      "skills": [
+        "error-correction",
+        "journal-entries"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-028",
+      "subcategory": "acc-journal-ledger",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A trial balance is out by 450, with credits exceeding debits, so 450 was debited to a Suspense account. Later you find a 450 payment to a supplier was credited to Cash but the debit to Accounts payable was omitted. Which entry clears the suspense?",
+      "context": "",
+      "options": [
+        "Debit Suspense 450; credit Accounts payable 450",
+        "Debit Accounts payable 450; credit Cash 450",
+        "Debit Cash 450; credit Suspense 450",
+        "Debit Accounts payable 450; credit Suspense 450"
+      ],
+      "correct": 3,
+      "explanation": "The missing debit belongs in Accounts payable, which reduces the supplier balance. The other side is a credit to Suspense, which removes the 450 debit parked there. Crediting Cash again would record the payment twice.",
+      "skills": [
+        "suspense-account",
+        "error-correction"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-029",
+      "subcategory": "acc-journal-ledger",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "What is the closing balance of the receivables account?",
+      "context": "Accounts receivable ledger for May. Opening balance 12,000 debit. Credit sales invoiced 30,000. Cash received from customers 26,500. Credit notes issued 1,500. Bad debt written off 800.",
+      "options": [
+        "14,000 debit",
+        "14,700 debit",
+        "15,500 debit",
+        "13,200 debit"
+      ],
+      "correct": 3,
+      "explanation": "Debits: 12,000 + 30,000 = 42,000. Credits: 26,500 + 1,500 + 800 = 28,800. Closing = 42,000 - 28,800 = 13,200 debit. Omitting the write-off gives 14,000, and omitting the credit note gives 14,700.",
+      "skills": [
+        "ledger-accounts",
+        "receivables",
+        "credit-notes"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-030",
+      "subcategory": "acc-journal-ledger",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "On a trial balance, on which side does an owner's drawings balance normally appear?",
+      "context": "",
+      "options": [
+        "Debit",
+        "Credit",
+        "Either side, depending on the amount",
+        "It is not included"
+      ],
+      "correct": 0,
+      "explanation": "Drawings reduce equity, and decreases in equity are debits, so the account has a debit balance and sits on the debit side of the trial balance.",
+      "skills": [
+        "drawings",
+        "trial-balance",
+        "normal-balances"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-031",
+      "subcategory": "acc-financial-statements",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which statement reports a business's assets, liabilities and equity at a particular date?",
+      "context": "",
+      "options": [
+        "Income statement (profit and loss account)",
+        "Statement of cash flows for the period",
+        "Statement of financial position (balance sheet)",
+        "Statement of changes in equity for the year"
+      ],
+      "correct": 2,
+      "explanation": "The statement of financial position is a snapshot of resources and claims at a date. The income statement and cash flow statement cover a period, and changes in equity shows only the movement in equity.",
+      "skills": [
+        "balance-sheet",
+        "financial-statements"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-032",
+      "subcategory": "acc-financial-statements",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which of these items appears in the income statement?",
+      "context": "",
+      "options": [
+        "Bank loan",
+        "Salaries expense",
+        "Accounts receivable",
+        "Share capital"
+      ],
+      "correct": 1,
+      "explanation": "The income statement lists revenues and expenses for a period. Loans, receivables and share capital are balance sheet items.",
+      "skills": [
+        "income-statement",
+        "classification"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-033",
+      "subcategory": "acc-financial-statements",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A business has revenue of 120,000, cost of sales of 70,000 and operating expenses of 32,000. What is its net profit?",
+      "context": "",
+      "options": [
+        "18,000",
+        "50,000",
+        "88,000",
+        "102,000"
+      ],
+      "correct": 0,
+      "explanation": "Net profit = revenue - cost of sales - operating expenses = 120,000 - 70,000 - 32,000 = 18,000. The 50,000 is gross profit, which is before operating expenses.",
+      "skills": [
+        "net-profit",
+        "income-statement"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-034",
+      "subcategory": "acc-financial-statements",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A 30,000 bank loan is repayable in three equal annual instalments of 10,000, the first due in 12 months. How should it appear in the balance sheet today?",
+      "context": "",
+      "options": [
+        "30,000 as a current liability",
+        "30,000 as a non-current liability",
+        "10,000 as a current liability and 20,000 as non-current",
+        "10,000 as a current asset and 20,000 as a liability"
+      ],
+      "correct": 2,
+      "explanation": "The part of a loan due within 12 months is a current liability and the remainder is non-current. Splitting it helps users assess short-term liquidity correctly.",
+      "skills": [
+        "classification",
+        "current-liabilities"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "acc-035",
+      "subcategory": "acc-financial-statements",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Revenue is 250,000, cost of sales 160,000 and operating expenses 40,000. What is the gross profit margin?",
+      "context": "",
+      "options": [
+        "20%",
+        "64%",
+        "56.3%",
+        "36%"
+      ],
+      "correct": 3,
+      "explanation": "Gross profit = 250,000 - 160,000 = 90,000, and 90,000 / 250,000 = 36%. The 20% is the net margin, 64% is cost of sales as a share of revenue, and 56.3% is markup on cost.",
+      "skills": [
+        "gross-margin",
+        "ratios"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-036",
+      "subcategory": "acc-financial-statements",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "What is the working capital (current assets less current liabilities)?",
+      "context": "Balances at year end: Cash 5,000; Accounts receivable 14,000; Inventory 11,000; Prepaid expenses 2,000; Equipment at cost 40,000; Accumulated depreciation 12,000; Accounts payable 9,000; Accrued expenses 3,000; Bank loan due in four years 20,000.",
+      "options": [
+        "23,000",
+        "20,000",
+        "32,000",
+        "12,000"
+      ],
+      "correct": 1,
+      "explanation": "Current assets: 5,000 + 14,000 + 11,000 + 2,000 = 32,000. Current liabilities: 9,000 + 3,000 = 12,000. Working capital = 20,000. Leaving out accruals gives 23,000, and the loan is non-current.",
+      "skills": [
+        "working-capital",
+        "balance-sheet",
+        "classification"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "acc-037",
+      "subcategory": "acc-financial-statements",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A manager notices that the business reported a profit this year but its bank balance fell sharply. Which explanation is most likely?",
+      "context": "",
+      "options": [
+        "Revenue is only recognised when cash is received",
+        "Depreciation was paid out in cash during the year",
+        "Credit sales rose, so receivables absorbed cash that profit does not show",
+        "Profit includes only expenses that were paid in cash"
+      ],
+      "correct": 2,
+      "explanation": "Under accrual accounting, profit counts sales when earned, but cash arrives only when customers pay. Growth in receivables or inventory, or loan repayments, can cause profit to rise while cash falls.",
+      "skills": [
+        "profit-vs-cash",
+        "working-capital"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "acc-038",
+      "subcategory": "acc-financial-statements",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which cost is revenue expenditure rather than capital expenditure?",
+      "context": "",
+      "options": [
+        "Routine servicing of a delivery van",
+        "Purchase of a new delivery van",
+        "Delivery and set-up of a new machine",
+        "Legal fees to buy a warehouse"
+      ],
+      "correct": 0,
+      "explanation": "Revenue expenditure maintains existing earning capacity and is expensed. Costs of acquiring or preparing an asset for use, such as delivery, set-up and legal fees, are capital and added to the asset.",
+      "skills": [
+        "capital-expenditure",
+        "revenue-expenditure"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-039",
+      "subcategory": "acc-financial-statements",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the net profit for the year?",
+      "context": "Year to 31 March: Sales 400,000; Sales returns 15,000; Inventory at start 30,000; Purchases 210,000; Inventory at end 40,000; Operating expenses 95,000.",
+      "options": [
+        "105,000",
+        "90,000",
+        "80,000",
+        "10,000"
+      ],
+      "correct": 1,
+      "explanation": "Net sales = 385,000. Cost of sales = 30,000 + 210,000 - 40,000 = 200,000. Gross profit 185,000, less expenses 95,000 gives 90,000. Ignoring returns gives 105,000 and ignoring inventory gives 80,000.",
+      "skills": [
+        "income-statement",
+        "cost-of-sales",
+        "net-profit"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-040",
+      "subcategory": "acc-financial-statements",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A company has current assets of 50,000 and current liabilities of 30,000. It pays 10,000 to a supplier from cash. What is the current ratio afterwards?",
+      "context": "",
+      "options": [
+        "1.67",
+        "1.33",
+        "2.5",
+        "2.0"
+      ],
+      "correct": 3,
+      "explanation": "Paying a payable reduces both cash and current liabilities by 10,000: 40,000 / 20,000 = 2.0. The ratio was 1.67 before the payment. Reducing only the assets gives 1.33.",
+      "skills": [
+        "current-ratio",
+        "liquidity"
+      ],
+      "roles": [
+        "finance-officer",
+        "financial-analyst",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "acc-041",
+      "subcategory": "acc-financial-statements",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "In the financial statements of a sole trader, where are owner's drawings shown?",
+      "context": "",
+      "options": [
+        "As an operating expense in the income statement",
+        "As a deduction from owner's equity",
+        "As a current liability",
+        "As a deduction from revenue"
+      ],
+      "correct": 1,
+      "explanation": "Drawings are a distribution to the owner, not a cost of earning revenue. They reduce equity and do not affect the business's profit.",
+      "skills": [
+        "drawings",
+        "equity",
+        "financial-statements"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "tax-associate"
+      ]
+    },
+    {
+      "key": "acc-042",
+      "subcategory": "acc-adjusting-entries",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "On 1 October a business pays 12,000 for a 12-month insurance policy. What is the prepaid insurance at 31 December?",
+      "context": "",
+      "options": [
+        "3,000",
+        "12,000",
+        "9,000",
+        "6,000"
+      ],
+      "correct": 2,
+      "explanation": "The monthly cost is 1,000. Three months (October to December) are used, leaving nine months unexpired: 9,000 prepaid. The 3,000 is the expense for the year.",
+      "skills": [
+        "prepayments",
+        "adjusting-entries"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-043",
+      "subcategory": "acc-adjusting-entries",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "At year end staff have earned 2,400 of wages that will be paid next month. Which adjusting entry is needed?",
+      "context": "",
+      "options": [
+        "Debit Wages expense 2,400; credit Accrued wages (liability) 2,400",
+        "Debit Prepaid wages 2,400; credit Wages expense 2,400, to defer the cost",
+        "Debit Wages expense 2,400; credit Cash 2,400, as if already paid",
+        "Debit Accrued wages 2,400; credit Wages expense 2,400, reversing the cost"
+      ],
+      "correct": 0,
+      "explanation": "The cost belongs to this year, so the expense is debited, and the amount owed is credited to a liability. No cash has moved yet. The reverse entry would cut the expense.",
+      "skills": [
+        "accruals",
+        "adjusting-entries"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-044",
+      "subcategory": "acc-adjusting-entries",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A business borrows 40,000 on 1 November at 9% a year, with interest payable when the loan matures. What interest should be accrued at 31 December?",
+      "context": "",
+      "options": [
+        "3,600",
+        "300",
+        "1,800",
+        "600"
+      ],
+      "correct": 3,
+      "explanation": "Annual interest is 40,000 x 9% = 3,600. Two months have passed: 3,600 x 2/12 = 600. One month would give 300, and six months 1,800.",
+      "skills": [
+        "accrued-interest",
+        "adjusting-entries"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-045",
+      "subcategory": "acc-adjusting-entries",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "On 1 November a company receives 6,000 for a six-month service subscription that starts immediately. What is the unearned revenue balance at 31 December?",
+      "context": "",
+      "options": [
+        "4,000",
+        "2,000",
+        "6,000",
+        "3,000"
+      ],
+      "correct": 0,
+      "explanation": "The monthly revenue is 1,000. Two months (2,000) are earned by 31 December, leaving four months (4,000) as unearned revenue, a liability.",
+      "skills": [
+        "unearned-revenue",
+        "adjusting-entries"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-046",
+      "subcategory": "acc-adjusting-entries",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "In December a firm completes 7,500 of consulting work but has not yet issued the invoice. What adjusting entry is appropriate at year end?",
+      "context": "",
+      "options": [
+        "Debit Cash 7,500; credit Consulting revenue 7,500",
+        "Debit Consulting revenue 7,500; credit Accrued revenue 7,500",
+        "Debit Accrued revenue (receivable) 7,500; credit Consulting revenue 7,500",
+        "No entry until the invoice is issued next year"
+      ],
+      "correct": 2,
+      "explanation": "The work is complete, so revenue is earned in December whether or not an invoice has been sent. An accrued income asset is recognised, and no cash has been received.",
+      "skills": [
+        "accrued-revenue",
+        "adjusting-entries"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-047",
+      "subcategory": "acc-adjusting-entries",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Supplies on hand were 800 at the start of the year. 2,700 of supplies were bought during the year and a count at year end shows 1,100 remain. What is the supplies expense?",
+      "context": "",
+      "options": [
+        "1,600",
+        "3,500",
+        "4,600",
+        "2,400"
+      ],
+      "correct": 3,
+      "explanation": "Supplies used = opening 800 + purchases 2,700 - closing 1,100 = 2,400. Subtracting only the closing count from purchases gives 1,600, and 3,500 forgets to deduct the closing count.",
+      "skills": [
+        "supplies",
+        "adjusting-entries"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-048",
+      "subcategory": "acc-adjusting-entries",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "Rent is 1,200 a month. At the start of the year 2,400 was prepaid (covering January and February). During the year 15,600 was paid, covering March of this year to March of next year. What is the rent expense for the calendar year?",
+      "context": "",
+      "options": [
+        "15,600",
+        "14,400",
+        "12,000",
+        "18,000"
+      ],
+      "correct": 1,
+      "explanation": "Expense = opening prepayment 2,400 + cash paid 15,600 - closing prepayment (January to March next year, 3,600) = 14,400, which equals 12 months at 1,200. 18,000 adds the opening prepayment but forgets the closing one.",
+      "skills": [
+        "prepayments",
+        "rent",
+        "adjusting-entries"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-049",
+      "subcategory": "acc-adjusting-entries",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "During the year a business paid 5,200 for electricity. The amounts owed for electricity were 900 at the start of the year and 1,300 at the end. What is the electricity expense for the year?",
+      "context": "",
+      "options": [
+        "5,600",
+        "5,200",
+        "4,800",
+        "7,400"
+      ],
+      "correct": 0,
+      "explanation": "Expense = cash paid 5,200 - opening accrual 900 + closing accrual 1,300 = 5,600. Reversing the accruals gives 4,800, and adding both gives 7,400.",
+      "skills": [
+        "accruals",
+        "expense-calculation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-050",
+      "subcategory": "acc-adjusting-entries",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Why are adjusting entries made at the end of an accounting period?",
+      "context": "",
+      "options": [
+        "To correct arithmetic errors in the trial balance",
+        "To transfer profit to the owner's capital account",
+        "To record revenues and expenses in the period they belong to",
+        "To reconcile the bank statement with the cash book"
+      ],
+      "correct": 2,
+      "explanation": "Cash movements do not always match when revenue is earned or expense is incurred. Adjusting entries for accruals, prepayments and depreciation bring the accounts into line with the accrual basis.",
+      "skills": [
+        "adjusting-entries",
+        "accrual-basis"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-051",
+      "subcategory": "acc-adjusting-entries",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "On 3 January you receive a supplier invoice dated 28 December for 6,000 of consulting delivered in December. The year ended on 31 December and the accounts are not finalised. What should you do?",
+      "context": "",
+      "options": [
+        "Record it in January when the invoice was received",
+        "Record the expense and a liability in the year just ended",
+        "Record it as a prepayment at year end",
+        "Wait until it is paid before recording it"
+      ],
+      "correct": 1,
+      "explanation": "The service was received in December, so the cost belongs to that year. Recording the expense and an accrued liability, rather than waiting for the paperwork, prevents profit being overstated.",
+      "skills": [
+        "cut-off",
+        "accruals"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-052",
+      "subcategory": "acc-adjusting-entries",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the net effect of correcting all three items on profit?",
+      "context": "Unadjusted figures at 31 December. Insurance expense 9,600: a 12-month policy paid on 1 October. Wages expense 52,000: staff are owed a further 3,000 for December. Interest income 1,500: of which 400 relates to next year.",
+      "options": [
+        "Profit increases by 4,600",
+        "Profit decreases by 1,000",
+        "Profit decreases by 3,800",
+        "Profit increases by 3,800"
+      ],
+      "correct": 3,
+      "explanation": "Insurance: nine months (7,200) are prepaid, so the expense falls and profit rises by 7,200. Wages accrual lowers profit by 3,000. Deferring interest income lowers profit by 400. Net: 7,200 - 3,000 - 400 = +3,800.",
+      "skills": [
+        "adjusting-entries",
+        "prepayments",
+        "accruals"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-053",
+      "subcategory": "acc-depreciation",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A machine costs 24,000, has an estimated residual value of 4,000 and a five-year life. What is the annual straight-line depreciation?",
+      "context": "",
+      "options": [
+        "4,800",
+        "5,000",
+        "20,000",
+        "4,000"
+      ],
+      "correct": 3,
+      "explanation": "Depreciable amount = 24,000 - 4,000 = 20,000, divided by 5 years = 4,000 a year. Ignoring the residual value gives 4,800.",
+      "skills": [
+        "straight-line-depreciation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-054",
+      "subcategory": "acc-depreciation",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main purpose of charging depreciation?",
+      "context": "",
+      "options": [
+        "To set aside cash for replacing the asset",
+        "To show the asset at its current market value",
+        "To spread an asset's cost over the periods that benefit from it",
+        "To reduce the tax a business pays"
+      ],
+      "correct": 2,
+      "explanation": "Depreciation allocates cost to the periods in which the asset helps earn revenue, in line with matching. It is not a cash fund and not a market revaluation.",
+      "skills": [
+        "depreciation",
+        "matching-principle"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-055",
+      "subcategory": "acc-depreciation",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "An asset costing 50,000 is depreciated at 20% a year on the reducing balance method. What is the depreciation charge for the second year?",
+      "context": "",
+      "options": [
+        "10,000",
+        "8,000",
+        "6,400",
+        "18,000"
+      ],
+      "correct": 1,
+      "explanation": "Year 1: 20% of 50,000 = 10,000, leaving 40,000. Year 2: 20% of 40,000 = 8,000. The 10,000 is the first year, 6,400 is the third, and 18,000 is the two-year total.",
+      "skills": [
+        "reducing-balance",
+        "depreciation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-056",
+      "subcategory": "acc-depreciation",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A machine costing 36,000 with no residual value and a six-year life is bought on 1 October. Depreciation is straight-line and time-apportioned monthly, with a 31 December year end. What is the first year's charge?",
+      "context": "",
+      "options": [
+        "1,500",
+        "6,000",
+        "4,500",
+        "3,000"
+      ],
+      "correct": 0,
+      "explanation": "Annual charge = 36,000 / 6 = 6,000, or 500 a month. Three months of use (October to December) = 1,500. A full year would be 6,000 and nine months 4,500.",
+      "skills": [
+        "straight-line-depreciation",
+        "part-year"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-057",
+      "subcategory": "acc-depreciation",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A machine cost 30,000 and has accumulated depreciation of 22,000. It is sold for 6,500. What is the result of the disposal?",
+      "context": "",
+      "options": [
+        "Gain of 1,500",
+        "Loss of 8,000",
+        "Loss of 1,500",
+        "Gain of 6,500"
+      ],
+      "correct": 2,
+      "explanation": "Carrying amount = 30,000 - 22,000 = 8,000. Proceeds of 6,500 are lower, so the loss is 1,500. Treating the whole proceeds as profit ignores the carrying amount.",
+      "skills": [
+        "asset-disposal",
+        "carrying-amount"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-058",
+      "subcategory": "acc-depreciation",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "A junior colleague says depreciation reduces the cash balance each month. How would you correct this?",
+      "context": "",
+      "options": [
+        "Partly right: cash is set aside each month in a fund to replace the asset eventually",
+        "It is a non-cash expense: it lowers profit and carrying amount, not cash",
+        "Right for assets bought with cash, since the monthly charge spreads that payment out",
+        "Wrong: depreciation raises the cash balance because the charge is added back to profit"
+      ],
+      "correct": 1,
+      "explanation": "Depreciation allocates cost already paid when the asset was bought. It reduces profit and the asset's carrying amount but involves no cash outflow, which is why it is added back in the indirect cash flow method.",
+      "skills": [
+        "depreciation",
+        "non-cash-expenses"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-059",
+      "subcategory": "acc-depreciation",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A machine cost 60,000 with no residual value and a ten-year life. After four years it is re-estimated to have nine more years of use, still with no residual value. Applying the change prospectively, what is the new annual depreciation?",
+      "context": "",
+      "options": [
+        "4,000",
+        "6,000",
+        "6,667",
+        "3,600"
+      ],
+      "correct": 0,
+      "explanation": "A change in estimate is applied from now on. Carrying amount = 60,000 - (4 x 6,000) = 36,000, spread over nine remaining years = 4,000. Prior years are not restated.",
+      "skills": [
+        "change-in-estimate",
+        "depreciation"
+      ],
+      "roles": [
+        "finance-officer",
+        "audit-associate",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-060",
+      "subcategory": "acc-depreciation",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the annual straight-line depreciation?",
+      "context": "Costs for a new press: purchase price 45,000; delivery 1,200; installation and testing 2,300; staff training 1,500. The press has an expected residual value of 3,500 and a five-year life.",
+      "options": [
+        "9,300",
+        "9,700",
+        "8,300",
+        "9,000"
+      ],
+      "correct": 3,
+      "explanation": "Cost includes delivery and installation needed to bring it into use: 45,000 + 1,200 + 2,300 = 48,500. Training is expensed. (48,500 - 3,500) / 5 = 9,000. Including training gives 9,300 and ignoring residual gives 9,700.",
+      "skills": [
+        "capitalisation",
+        "depreciation",
+        "fixed-assets"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-061",
+      "subcategory": "acc-depreciation",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Compared with straight-line depreciation, how does the reducing balance method typically affect the charge in the early years of an asset's life?",
+      "context": "",
+      "options": [
+        "It is lower, then rises each year",
+        "It is higher, then falls each year",
+        "It is the same every year",
+        "It is higher only in the final year"
+      ],
+      "correct": 1,
+      "explanation": "Reducing balance applies a fixed percentage to a declining carrying amount, so the charge is highest early and falls over time. Straight-line gives a constant charge.",
+      "skills": [
+        "reducing-balance",
+        "straight-line-depreciation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-062",
+      "subcategory": "acc-reconciliation",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main purpose of a bank reconciliation?",
+      "context": "",
+      "options": [
+        "To explain differences between the cash book and the bank statement",
+        "To calculate the interest the bank charges on an overdraft",
+        "To confirm that customers have paid all of their invoices",
+        "To prepare the trial balance and check it balances"
+      ],
+      "correct": 0,
+      "explanation": "The bank and the business record transactions at different times and sometimes in different amounts. Reconciliation identifies each difference so the correct cash balance can be reported and errors or fraud are caught.",
+      "skills": [
+        "bank-reconciliation",
+        "cash-book"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "acc-063",
+      "subcategory": "acc-reconciliation",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A business wrote a cheque on 29 December that the bank had not yet paid by 31 December. When reconciling from the bank statement balance, how is this outstanding cheque treated?",
+      "context": "",
+      "options": [
+        "Added to the bank statement balance",
+        "Added to the cash book balance",
+        "Deducted from the bank statement balance",
+        "Deducted from the cash book balance"
+      ],
+      "correct": 2,
+      "explanation": "The cash book already shows the payment, but the bank has not yet deducted it. To reach the true balance, deduct the cheque from the bank statement figure.",
+      "skills": [
+        "outstanding-cheques",
+        "bank-reconciliation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "acc-064",
+      "subcategory": "acc-reconciliation",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "The bank statement balance is 8,450. Cheques issued but not yet presented total 1,320, and a deposit of 2,100 made on the last day does not yet appear. What is the adjusted bank balance?",
+      "context": "",
+      "options": [
+        "7,670",
+        "11,870",
+        "5,030",
+        "9,230"
+      ],
+      "correct": 3,
+      "explanation": "Adjusted balance = 8,450 - 1,320 + 2,100 = 9,230. Reversing the treatment of the two items gives 7,670.",
+      "skills": [
+        "bank-reconciliation",
+        "deposits-in-transit"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "acc-065",
+      "subcategory": "acc-reconciliation",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "The cash book shows a balance of 5,000. The bank statement reveals bank charges of 45 and a direct debit of 230, neither recorded in the cash book, and a customer transfer of 600 not yet recorded. What is the adjusted cash book balance?",
+      "context": "",
+      "options": [
+        "4,675",
+        "5,875",
+        "4,125",
+        "5,325"
+      ],
+      "correct": 3,
+      "explanation": "Adjusted cash book = 5,000 - 45 - 230 + 600 = 5,325. Treating the receipt as a payment gives 4,125, and adding all items gives 5,875.",
+      "skills": [
+        "cash-book",
+        "bank-reconciliation",
+        "bank-charges"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "acc-066",
+      "subcategory": "acc-reconciliation",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "While reconciling, you find a 1,500 deposit on the bank statement that matches nothing in the cash book. What is the best next step?",
+      "context": "",
+      "options": [
+        "Record it as sales revenue straight away, as most deposits are sales",
+        "Identify the payer from remittance or bank details, then record it",
+        "Ignore it, since bank errors are for the bank to fix",
+        "Reduce the bank statement balance by 1,500 so that it agrees"
+      ],
+      "correct": 1,
+      "explanation": "An unidentified receipt must be traced to its source, for example the remittance advice or payer details, before it is posted to the correct account. Guessing at an account or ignoring it leaves the books wrong.",
+      "skills": [
+        "bank-reconciliation",
+        "unidentified-receipts"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "acc-067",
+      "subcategory": "acc-reconciliation",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What cash balance should be reported after reconciliation?",
+      "context": "Cash book balance 12,640 (debit). Bank statement balance 13,425. Cheque 4417 for 3,200 has not been presented. A deposit of 1,650 made on 30 December is not yet on the statement. Bank charges of 85, a customer cheque of 400 returned unpaid, and an insurance standing order of 280 appear on the statement but not in the cash book.",
+      "options": [
+        "11,875",
+        "12,640",
+        "13,425",
+        "12,275"
+      ],
+      "correct": 0,
+      "explanation": "From the bank side: 13,425 - 3,200 + 1,650 = 11,875. From the cash book: 12,640 - 85 - 400 - 280 = 11,875. Both agree. Forgetting the returned cheque gives 12,275.",
+      "skills": [
+        "bank-reconciliation",
+        "dishonoured-cheques"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "acc-068",
+      "subcategory": "acc-reconciliation",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "The cash book balance is 7,300 and the bank statement shows 6,900. Unpresented cheques total 900 and bank charges of 50 are not yet in the cash book. What deposit in transit would make the two reconcile?",
+      "context": "",
+      "options": [
+        "1,300",
+        "1,350",
+        "1,250",
+        "350"
+      ],
+      "correct": 2,
+      "explanation": "Adjusted cash book = 7,300 - 50 = 7,250. Adjusted bank = 6,900 - 900 + deposit. Setting these equal gives deposit = 1,250. Ignoring the bank charge gives 1,300.",
+      "skills": [
+        "bank-reconciliation",
+        "deposits-in-transit"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "acc-069",
+      "subcategory": "acc-reconciliation",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "While reconciling a bank account you list: (1) an unpresented cheque, (2) bank charges, (3) a deposit in transit, (4) an unrecorded direct debit. Which items need a journal entry in the company's books?",
+      "context": "",
+      "options": [
+        "All four items",
+        "The unpresented cheque and the deposit in transit",
+        "None, because reconciling items are only noted",
+        "Bank charges and the unrecorded direct debit"
+      ],
+      "correct": 3,
+      "explanation": "Bank charges and direct debits are transactions the company has not yet recorded, so the cash book needs adjusting. Unpresented cheques and deposits in transit are timing differences the bank will clear itself.",
+      "skills": [
+        "bank-reconciliation",
+        "journal-entries"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "acc-070",
+      "subcategory": "acc-reconciliation",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "At month end your bank reconciliation has an unexplained 2,000 difference. Your supervisor suggests booking it to miscellaneous expense so the reconciliation balances. How do you respond?",
+      "context": "",
+      "options": [
+        "Suggest investigating first and clearing it only with evidence",
+        "Book it to miscellaneous expense so that the month can close",
+        "Increase the unpresented cheques list by 2,000 to absorb the gap",
+        "Adjust the cash book to match the statement, without a note"
+      ],
+      "correct": 0,
+      "explanation": "Plugging a difference hides possible errors or fraud. A strong answer is to investigate (timing, duplicates, transposition), keep any item in suspense while it is traced, and document and escalate what cannot be explained.",
+      "skills": [
+        "bank-reconciliation",
+        "controls",
+        "ethics"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "acc-071",
+      "subcategory": "acc-receivables-payables",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A customer returns faulty goods and the seller issues a credit note. What happens to the customer's account in the sales ledger?",
+      "context": "",
+      "options": [
+        "It is debited, increasing the amount owed",
+        "It is unchanged until the customer pays",
+        "It is credited, reducing the amount owed",
+        "It is closed immediately"
+      ],
+      "correct": 2,
+      "explanation": "A credit note reverses part of a sale. The customer's receivable falls, which is a credit, and sales returns are recorded as a debit.",
+      "skills": [
+        "credit-notes",
+        "receivables"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-072",
+      "subcategory": "acc-receivables-payables",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A supplier quotes a list price of 2,000 with a 10% trade discount. What is the invoice amount?",
+      "context": "",
+      "options": [
+        "2,200",
+        "1,800",
+        "200",
+        "1,980"
+      ],
+      "correct": 1,
+      "explanation": "A trade discount is deducted on the invoice: 2,000 x 90% = 1,800. The discount itself is 200, and it is never recorded as a separate account.",
+      "skills": [
+        "trade-discount",
+        "invoices"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "acc-073",
+      "subcategory": "acc-receivables-payables",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "An invoice for 5,000 offers a 2% settlement discount if paid within 10 days. The customer pays on day 8. How much cash is received?",
+      "context": "",
+      "options": [
+        "5,000",
+        "4,500",
+        "4,900",
+        "5,100"
+      ],
+      "correct": 2,
+      "explanation": "The discount is 2% x 5,000 = 100, so the customer pays 4,900. The seller records 100 as discount allowed.",
+      "skills": [
+        "settlement-discount",
+        "receivables"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-074",
+      "subcategory": "acc-receivables-payables",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Receivables total 80,000 and the allowance for doubtful debts should be 5% of this. The allowance currently has a credit balance of 2,500. What expense is recorded for the year?",
+      "context": "",
+      "options": [
+        "1,500",
+        "4,000",
+        "2,500",
+        "6,500"
+      ],
+      "correct": 0,
+      "explanation": "Required allowance = 5% x 80,000 = 4,000. The existing balance is 2,500, so the charge is the increase of 1,500. Charging the full 4,000 double counts.",
+      "skills": [
+        "allowance-doubtful-debts",
+        "receivables"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-075",
+      "subcategory": "acc-receivables-payables",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "What should the closing allowance for doubtful debts be?",
+      "context": "Receivables ageing at year end. 0-30 days: 40,000, estimated loss 1%. 31-60 days: 20,000, estimated loss 5%. Over 60 days: 10,000, estimated loss 20%.",
+      "options": [
+        "3,500",
+        "2,000",
+        "1,400",
+        "3,400"
+      ],
+      "correct": 3,
+      "explanation": "Allowance = 400 + 1,000 + 2,000 = 3,400. Applying one 5% rate to all 70,000 gives 3,500. Leaving out the oldest balances gives 1,400.",
+      "skills": [
+        "ageing",
+        "allowance-doubtful-debts"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-076",
+      "subcategory": "acc-receivables-payables",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "A specific customer debt of 900 is written off against an existing allowance for doubtful debts. What is the immediate effect on profit?",
+      "context": "",
+      "options": [
+        "Profit falls by 900, as an expense is recognised on write-off",
+        "None; receivables and the allowance both fall by 900",
+        "Profit rises by 900, as the receivable is removed from assets",
+        "Profit falls by 450, as half the debt is expected to be lost"
+      ],
+      "correct": 1,
+      "explanation": "The expense was recognised when the allowance was created. The write-off debits the allowance and credits receivables, so net receivables and profit are unchanged at that point.",
+      "skills": [
+        "bad-debts",
+        "allowance-doubtful-debts"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-077",
+      "subcategory": "acc-receivables-payables",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "A hiring manager asks how you would handle finding that a 4,200 supplier invoice was paid twice. What is the strongest answer?",
+      "context": "",
+      "options": [
+        "Write the overpayment off to expenses and report it to the auditors at year-end",
+        "Reverse the second payment in the ledger so the books agree, leaving the bank side as it is",
+        "Ask the supplier for a refund or credit, record it as owed and review the control",
+        "Wait for the supplier's next statement to show the credit before taking any action"
+      ],
+      "correct": 2,
+      "explanation": "An overpayment is an amount due from the supplier. Request a refund or credit note, record the receivable, and review the control (such as duplicate invoice checks) so it does not recur.",
+      "skills": [
+        "accounts-payable",
+        "controls",
+        "duplicate-payments"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-078",
+      "subcategory": "acc-receivables-payables",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "Under three-way matching, what amount should be approved for payment now?",
+      "context": "Purchase order: 100 units at 12 each. Goods received note: 90 units received. Supplier invoice: 100 units at 12 each.",
+      "options": [
+        "1,080",
+        "1,200",
+        "120",
+        "1,000"
+      ],
+      "correct": 0,
+      "explanation": "Three-way matching pays only for what was ordered and received: 90 x 12 = 1,080. The 10 units not delivered (120) should be queried with the supplier.",
+      "skills": [
+        "three-way-match",
+        "accounts-payable"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-079",
+      "subcategory": "acc-receivables-payables",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Credit sales for the year were 365,000 and average receivables were 45,000. Using a 365-day year, what is the average collection period?",
+      "context": "",
+      "options": [
+        "8 days",
+        "45 days",
+        "30 days",
+        "90 days"
+      ],
+      "correct": 1,
+      "explanation": "Collection period = average receivables / credit sales x 365 = 45,000 / 365,000 x 365 = 45 days. The turnover ratio is about 8 times a year, not 8 days.",
+      "skills": [
+        "receivables-days",
+        "collection-period"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-080",
+      "subcategory": "acc-receivables-payables",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A supplier statement shows 11,650 owed. Our payables ledger shows 9,400. We sent a 750 payment that the supplier has not yet received, and the only other difference is one invoice the supplier has billed that we have not recorded. What is that invoice's amount?",
+      "context": "",
+      "options": [
+        "2,250",
+        "3,000",
+        "750",
+        "1,500"
+      ],
+      "correct": 3,
+      "explanation": "Supplier balance after our payment arrives = 11,650 - 750 = 10,900. Our ledger is 9,400, so the missing invoice is 10,900 - 9,400 = 1,500. The raw gap of 2,250 ignores the payment in transit.",
+      "skills": [
+        "supplier-reconciliation",
+        "accounts-payable"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-081",
+      "subcategory": "acc-inventory",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Under FIFO, which costs are assigned to closing inventory?",
+      "context": "",
+      "options": [
+        "The oldest purchase costs",
+        "The average of all purchase costs",
+        "The most recent purchase costs",
+        "The highest purchase cost"
+      ],
+      "correct": 2,
+      "explanation": "FIFO assumes the earliest units bought are sold first, so the units left are valued at the latest purchase prices.",
+      "skills": [
+        "fifo",
+        "inventory-valuation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "supply-chain-assistant",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "acc-082",
+      "subcategory": "acc-inventory",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "An inventory item cost 5,000 and can be sold for an estimated 6,000, with 1,500 of selling costs to be incurred. At what amount should it be carried?",
+      "context": "",
+      "options": [
+        "5,000",
+        "6,000",
+        "7,500",
+        "4,500"
+      ],
+      "correct": 3,
+      "explanation": "Inventory is carried at the lower of cost and net realisable value. NRV = 6,000 - 1,500 = 4,500, which is below cost of 5,000, so the item is written down by 500.",
+      "skills": [
+        "net-realisable-value",
+        "inventory-valuation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "acc-083",
+      "subcategory": "acc-inventory",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Opening inventory is 100 units at 10. Then 200 units are bought at 12 and 150 units are sold. Using FIFO, what is the cost of goods sold?",
+      "context": "",
+      "options": [
+        "1,600",
+        "1,700",
+        "1,800",
+        "1,500"
+      ],
+      "correct": 0,
+      "explanation": "FIFO uses the oldest units first: 100 x 10 + 50 x 12 = 1,600. The 1,700 is weighted average, 1,800 prices all units at 12, and 1,500 at 10.",
+      "skills": [
+        "fifo",
+        "cost-of-goods-sold"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "acc-084",
+      "subcategory": "acc-inventory",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A shop starts the month with 50 units costing 8 each, buys 150 more at 12 each, and sells 120 units. Using periodic weighted average cost, what is the cost of goods sold?",
+      "context": "",
+      "options": [
+        "1,240",
+        "1,320",
+        "1,200",
+        "1,440"
+      ],
+      "correct": 1,
+      "explanation": "Average cost = (50 x 8 + 150 x 12) / 200 = 2,200 / 200 = 11. COGS = 120 x 11 = 1,320. FIFO would give 1,240, a simple average of 10 gives 1,200, and the latest price gives 1,440.",
+      "skills": [
+        "weighted-average",
+        "inventory-valuation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "acc-085",
+      "subcategory": "acc-inventory",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In a perpetual inventory system, when are the inventory records updated?",
+      "context": "",
+      "options": [
+        "Only at the end of the year after a count",
+        "After every purchase and sale",
+        "Only when supplier invoices are paid",
+        "Only at month end"
+      ],
+      "correct": 1,
+      "explanation": "A perpetual system keeps a running balance of units and cost, updated for each transaction. A periodic system updates the record only after a physical count.",
+      "skills": [
+        "perpetual-inventory",
+        "periodic-inventory"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "supply-chain-assistant",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "acc-086",
+      "subcategory": "acc-inventory",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Opening inventory 18,000; purchases 64,000; purchase returns 2,500; carriage inwards 1,500; closing inventory 21,000. What is the cost of goods sold?",
+      "context": "",
+      "options": [
+        "62,500",
+        "58,500",
+        "60,000",
+        "65,000"
+      ],
+      "correct": 2,
+      "explanation": "COGS = 18,000 + 64,000 - 2,500 + 1,500 - 21,000 = 60,000. Ignoring returns gives 62,500, ignoring carriage gives 58,500, and adding the returns gives 65,000.",
+      "skills": [
+        "cost-of-goods-sold",
+        "periodic-inventory"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "acc-087",
+      "subcategory": "acc-inventory",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "During a year-end stock count the team includes 3,000 of goods held for another company on consignment. How should they be treated in the inventory valuation?",
+      "context": "",
+      "options": [
+        "Included at cost, because they are on the premises",
+        "Included at selling price",
+        "Included, with a matching reduction in payables",
+        "Excluded, because the business does not own them"
+      ],
+      "correct": 3,
+      "explanation": "Inventory includes only goods the business owns and controls. Consignment goods remain the property of the consignor until sold, so they are excluded.",
+      "skills": [
+        "stock-count",
+        "inventory-ownership"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate",
+        "supply-chain-assistant",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "acc-088",
+      "subcategory": "acc-inventory",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the total cost of goods sold for January?",
+      "context": "Perpetual system, FIFO. 1 Jan: opening 40 units at 5.00. 5 Jan: bought 60 units at 6.00. 9 Jan: sold 70 units. 15 Jan: bought 50 units at 7.00. 20 Jan: sold 30 units.",
+      "options": [
+        "560",
+        "590",
+        "600",
+        "500"
+      ],
+      "correct": 0,
+      "explanation": "Sale on 9 Jan: 40 x 5 + 30 x 6 = 380. 30 units at 6.00 remain, and these are sold first on 20 Jan: 30 x 6 = 180. Total COGS = 380 + 180 = 560. Using the 7.00 layer for the second sale gives 590.",
+      "skills": [
+        "fifo",
+        "perpetual-inventory"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "acc-089",
+      "subcategory": "acc-inventory",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "Three inventory lines: A cost 4,000, NRV 4,600; B cost 3,500, NRV 2,900; C cost 2,000, NRV 2,400. Applying lower of cost and NRV to each line separately, what is the total inventory value?",
+      "context": "",
+      "options": [
+        "9,500",
+        "9,900",
+        "8,900",
+        "600"
+      ],
+      "correct": 2,
+      "explanation": "Take the lower figure per line: A 4,000, B 2,900, C 2,000, total 8,900. Total cost is 9,500, total NRV 9,900, and 600 is only the write-down on line B.",
+      "skills": [
+        "lower-of-cost-and-nrv",
+        "inventory-valuation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "audit-associate",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "acc-090",
+      "subcategory": "acc-inventory",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "An auditor finds that closing inventory at the end of Year 1 was overstated by 5,000 and nothing else was wrong. What is the effect on reported profit?",
+      "context": "",
+      "options": [
+        "Year 1 profit understated by 5,000; Year 2 overstated by 5,000",
+        "Year 1 profit overstated by 5,000; Year 2 unaffected",
+        "Both years' profits overstated by 5,000",
+        "Year 1 profit overstated by 5,000; Year 2 understated by 5,000"
+      ],
+      "correct": 3,
+      "explanation": "Overstated closing inventory lowers Year 1 cost of sales, so profit is too high. The same figure is Year 2's opening inventory, which raises Year 2 cost of sales so profit is too low. The error reverses itself over two years.",
+      "skills": [
+        "inventory-errors",
+        "cost-of-sales"
+      ],
+      "roles": [
+        "audit-associate",
+        "finance-officer",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "acc-091",
+      "subcategory": "acc-cash-flow-calcs",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which item is classified as an operating cash flow?",
+      "context": "",
+      "options": [
+        "Cash received from customers for sales",
+        "Cash paid to buy new machinery",
+        "Cash received from issuing shares",
+        "Repayment of a bank loan"
+      ],
+      "correct": 0,
+      "explanation": "Operating cash flows come from the main revenue-producing activities. Machinery purchases are investing and share issues and loan repayments are financing.",
+      "skills": [
+        "cash-flow-statement",
+        "operating-activities"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-092",
+      "subcategory": "acc-cash-flow-calcs",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "When using the indirect method, what is the starting point for calculating cash from operating activities?",
+      "context": "",
+      "options": [
+        "Each cash receipt and payment listed one by one from the cash book",
+        "Profit for the period, adjusted for non-cash items and working capital changes",
+        "The closing cash balance less the opening cash balance",
+        "Gross profit before any expenses"
+      ],
+      "correct": 1,
+      "explanation": "The indirect method starts with profit, adds back non-cash items such as depreciation, removes gains and losses on disposals and adjusts for changes in receivables, inventory and payables.",
+      "skills": [
+        "indirect-method",
+        "cash-flow-statement"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-093",
+      "subcategory": "acc-cash-flow-calcs",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Profit is 40,000; depreciation 6,000; receivables increased by 5,000; payables increased by 2,000; inventory decreased by 1,000. Using the indirect method, what is cash from operations?",
+      "context": "",
+      "options": [
+        "44,000",
+        "48,000",
+        "46,000",
+        "32,000"
+      ],
+      "correct": 0,
+      "explanation": "40,000 + 6,000 - 5,000 + 2,000 + 1,000 = 44,000. A rise in receivables absorbs cash, while a rise in payables or a fall in inventory releases it. Reversing the signs gives 32,000.",
+      "skills": [
+        "indirect-method",
+        "working-capital"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-094",
+      "subcategory": "acc-cash-flow-calcs",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Revenue was 200,000, all on credit. Receivables were 30,000 at the start of the year and 42,000 at the end. How much cash was collected from customers?",
+      "context": "",
+      "options": [
+        "212,000",
+        "200,000",
+        "188,000",
+        "230,000"
+      ],
+      "correct": 2,
+      "explanation": "Cash collected = revenue - increase in receivables = 200,000 - 12,000 = 188,000. Adding the increase gives 212,000.",
+      "skills": [
+        "cash-collected",
+        "receivables"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-095",
+      "subcategory": "acc-cash-flow-calcs",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Purchases for the year were 90,000, all on credit. Payables were 12,000 at the start and 15,000 at the end. How much cash was paid to suppliers?",
+      "context": "",
+      "options": [
+        "93,000",
+        "90,000",
+        "105,000",
+        "87,000"
+      ],
+      "correct": 3,
+      "explanation": "Cash paid = purchases - increase in payables = 90,000 - 3,000 = 87,000. Part of the year's purchases is still unpaid. Adding the increase gives 93,000.",
+      "skills": [
+        "cash-paid",
+        "payables"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-096",
+      "subcategory": "acc-cash-flow-calcs",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "Profit for the year is 55,000 after a gain of 4,000 on selling equipment and depreciation of 9,000. Ignoring working capital changes, what is cash from operations?",
+      "context": "",
+      "options": [
+        "68,000",
+        "60,000",
+        "64,000",
+        "42,000"
+      ],
+      "correct": 1,
+      "explanation": "Remove the non-cash gain and add back depreciation: 55,000 - 4,000 + 9,000 = 60,000. The disposal proceeds belong in investing activities. Adding the gain gives 68,000.",
+      "skills": [
+        "indirect-method",
+        "disposals"
+      ],
+      "roles": [
+        "finance-officer",
+        "financial-analyst",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "acc-097",
+      "subcategory": "acc-cash-flow-calcs",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the closing cash balance?",
+      "context": "Opening cash 10,000. Profit for the year 30,000, after depreciation of 8,000. Equipment bought for cash 25,000. New bank loan received 15,000. Owner's drawings 5,000. No changes in receivables, payables or inventory.",
+      "options": [
+        "23,000",
+        "33,000",
+        "43,000",
+        "25,000"
+      ],
+      "correct": 1,
+      "explanation": "Operating: 30,000 + 8,000 = 38,000. Investing: -25,000. Financing: +15,000 - 5,000 = +10,000. Net change = 23,000, so closing cash = 10,000 + 23,000 = 33,000. Forgetting depreciation gives 25,000.",
+      "skills": [
+        "cash-flow-statement",
+        "indirect-method"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-098",
+      "subcategory": "acc-cash-flow-calcs",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A business sells an old delivery van for cash. In which section of the cash flow statement are the proceeds shown?",
+      "context": "",
+      "options": [
+        "Investing activities",
+        "Operating activities",
+        "Financing activities",
+        "They are not shown"
+      ],
+      "correct": 0,
+      "explanation": "Proceeds from selling long-term assets are investing cash flows. Only the gain or loss is adjusted in operating cash flow under the indirect method.",
+      "skills": [
+        "cash-flow-statement",
+        "investing-activities"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-099",
+      "subcategory": "acc-cash-flow-calcs",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A business reports operating cash inflow of 62,000, investing outflow of 38,000 and financing inflow of 9,000. Opening cash is 14,000. What is closing cash?",
+      "context": "",
+      "options": [
+        "33,000",
+        "29,000",
+        "85,000",
+        "47,000"
+      ],
+      "correct": 3,
+      "explanation": "Net change = 62,000 - 38,000 + 9,000 = 33,000. Closing cash = 14,000 + 33,000 = 47,000. Treating the financing inflow as an outflow gives 29,000.",
+      "skills": [
+        "cash-flow-statement",
+        "net-cash-change"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "acc-100",
+      "subcategory": "acc-cash-flow-calcs",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A trader buys goods for 60 and adds a 25% markup on cost. What is the selling price?",
+      "context": "",
+      "options": [
+        "80",
+        "85",
+        "75",
+        "15"
+      ],
+      "correct": 2,
+      "explanation": "Markup on cost: 60 x 1.25 = 75. The 80 would be a 25% margin on selling price. The 15 is the markup amount only.",
+      "skills": [
+        "markup",
+        "basic-calculations"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "operations-executive"
+      ]
+    }
+  ]
+}

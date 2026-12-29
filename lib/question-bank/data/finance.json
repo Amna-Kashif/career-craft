@@ -1,0 +1,2576 @@
+{
+  "category": "finance",
+  "questions": [
+    {
+      "key": "fin-001",
+      "subcategory": "fin-management",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "For a corporation, which objective is generally regarded as the primary goal of financial management?",
+      "context": "",
+      "options": [
+        "Maximising the value of the owners' shares over the long term",
+        "Maximising reported profit in the current year",
+        "Maximising total sales revenue",
+        "Minimising the amount of tax paid in every period"
+      ],
+      "correct": 0,
+      "explanation": "Financial management aims to maximise owners' wealth, which is reflected in the value of their shares. Current-year profit, sales or tax minimisation can each conflict with long-term value.",
+      "skills": [
+        "shareholder-wealth",
+        "financial-goals"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-002",
+      "subcategory": "fin-management",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In corporate finance, an agency problem arises when:",
+      "context": "",
+      "options": [
+        "The company borrows from several different lenders at once",
+        "Managers act in ways that do not serve the owners' interests",
+        "Shareholders hold shares in more than one company at a time",
+        "The firm sells goods on credit to its customers"
+      ],
+      "correct": 1,
+      "explanation": "Owners (principals) hire managers (agents). Agency problems occur when managers' own interests, such as bonuses or job security, diverge from those of the owners. Using several lenders, diversified shareholders or credit sales do not define it.",
+      "skills": [
+        "agency-problem",
+        "governance"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "audit-associate",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-003",
+      "subcategory": "fin-management",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which set correctly lists the three core decisions of corporate financial management?",
+      "context": "",
+      "options": [
+        "Marketing, production and distribution decisions",
+        "Hiring, training and payroll decisions",
+        "Investment, financing and dividend (payout) decisions",
+        "Auditing, reporting and filing decisions"
+      ],
+      "correct": 2,
+      "explanation": "Financial managers decide which assets to invest in, how to fund them (debt or equity) and how much profit to return to owners versus retain. The other lists describe other business functions.",
+      "skills": [
+        "financial-decisions",
+        "corporate-finance"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-004",
+      "subcategory": "fin-management",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A division manager's bonus depends only on this year's reported profit. Near year-end she cuts maintenance and training spending, which will hurt results for several years. Which change would best align her incentives with the owners' interests?",
+      "context": "",
+      "options": [
+        "Raise the bonus percentage paid on current-year profit",
+        "Base the bonus only on this year's sales volume",
+        "Remove all performance measures from the bonus",
+        "Pay part of the bonus in shares that vest after several years"
+      ],
+      "correct": 3,
+      "explanation": "Deferred, share-based pay ties the manager's reward to long-term value and discourages short-term cost cutting. A higher percentage on current profit or a sales-only target strengthens short-term behaviour.",
+      "skills": [
+        "agency-problem",
+        "incentives"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-005",
+      "subcategory": "fin-management",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Why do finance theorists prefer wealth maximisation to simple profit maximisation as the goal of the firm?",
+      "context": "",
+      "options": [
+        "It focuses only on cash flows in the current year",
+        "It guarantees that profit rises every year",
+        "It removes the need to consider risk",
+        "It takes account of the timing and the risk of future cash flows"
+      ],
+      "correct": 3,
+      "explanation": "Wealth maximisation values the stream of future cash flows, discounted for time and risk. Profit maximisation ignores when profits arrive and how risky they are.",
+      "skills": [
+        "wealth-maximisation",
+        "risk-and-timing"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-006",
+      "subcategory": "fin-management",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A company sells newly issued shares directly to investors to raise funds. This takes place in the:",
+      "context": "",
+      "options": [
+        "Primary market",
+        "Secondary market",
+        "Foreign exchange market",
+        "Commodity futures market"
+      ],
+      "correct": 0,
+      "explanation": "New securities are sold by the issuer in the primary market. The secondary market is where existing securities are traded between investors, and the issuer receives no funds from those trades.",
+      "skills": [
+        "capital-markets",
+        "share-issue"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-007",
+      "subcategory": "fin-management",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A customer tells a bank officer that she will not need her spare funds for twelve months and wants the best interest rate, even if she cannot withdraw early without a penalty. Which product normally suits her best?",
+      "context": "",
+      "options": [
+        "A current account",
+        "A fixed-term deposit",
+        "A personal loan",
+        "A credit card"
+      ],
+      "correct": 1,
+      "explanation": "Fixed-term deposits normally pay higher interest than easy-access accounts because the customer gives up liquidity. A current account earns little, and loans and credit cards are borrowing products, not savings products.",
+      "skills": [
+        "banking-products",
+        "liquidity-vs-return"
+      ],
+      "roles": [
+        "banking-officer",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "fin-008",
+      "subcategory": "fin-management",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "A hiring manager asks: 'A proposed project would raise next year's profit but drain cash for two years. How would you advise management?' Which answer is strongest?",
+      "context": "",
+      "options": [
+        "Approve it, since higher profit next year means the owners' wealth will increase",
+        "Reject it, since two years of cash outflow would put pressure on the business",
+        "Assess discounted cash flows over its life and plan funding for the gap",
+        "Approve it only if its accounting rate of return exceeds the current bank interest rate"
+      ],
+      "correct": 2,
+      "explanation": "Value depends on all future cash flows, their timing and risk, so a discounted analysis is needed, plus a funding plan for the short-term cash shortfall. Accounting profit alone is not cash and a temporary cash drain may be worthwhile.",
+      "skills": [
+        "cash-flow",
+        "investment-appraisal",
+        "advising"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-009",
+      "subcategory": "fin-management",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "After a company has borrowed heavily, shareholders can prefer riskier projects than lenders would. Why?",
+      "context": "",
+      "options": [
+        "Risky projects always have a higher NPV than safe ones for any firm",
+        "Lenders legally control which projects the company is allowed to undertake",
+        "Shareholders keep the upside if risky projects succeed, while lenders' returns are capped",
+        "Riskier projects immediately lower the interest rate on all existing debt"
+      ],
+      "correct": 2,
+      "explanation": "With limited liability, shareholders gain the extra profit from a successful gamble but lenders only receive their fixed claim and suffer if it fails. This conflict between owners and creditors is why loan agreements contain covenants.",
+      "skills": [
+        "agency-problem",
+        "debt-covenants"
+      ],
+      "roles": [
+        "financial-analyst",
+        "banking-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "fin-010",
+      "subcategory": "fin-time-value",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "You deposit 1,000 for 2 years at 10% per year, with interest compounded annually. What is the balance at the end of year 2?",
+      "context": "",
+      "options": [
+        "1,200",
+        "1,100",
+        "1,331",
+        "1,210"
+      ],
+      "correct": 3,
+      "explanation": "FV = 1,000 x 1.10 x 1.10 = 1,210. The 1,200 answer uses simple interest and misses interest earned on interest; 1,331 compounds for three years.",
+      "skills": [
+        "future-value",
+        "compounding"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "fin-011",
+      "subcategory": "fin-time-value",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "What is the present value of 1,100 to be received in exactly one year if the discount rate is 10% per year?",
+      "context": "",
+      "options": [
+        "1,000",
+        "1,210",
+        "990",
+        "1,100"
+      ],
+      "correct": 0,
+      "explanation": "PV = 1,100 / 1.10 = 1,000. Multiplying by 1.10 compounds instead of discounting, and taking 10% off (990) is not the same as dividing by 1.10.",
+      "skills": [
+        "present-value",
+        "discounting"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "fin-012",
+      "subcategory": "fin-time-value",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A preferred share is expected to pay a fixed 500 a year forever, with the first payment one year from now. If the required return is 8%, what is its present value?",
+      "context": "",
+      "options": [
+        "4,000",
+        "6,250",
+        "625",
+        "540"
+      ],
+      "correct": 1,
+      "explanation": "The value of a perpetuity is payment / rate = 500 / 0.08 = 6,250. Multiplying 500 x 8 gives 4,000, and 500 x 1.08 gives 540, neither of which discounts anything.",
+      "skills": [
+        "perpetuity",
+        "present-value"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-013",
+      "subcategory": "fin-time-value",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A bank quotes a nominal rate of 12% per year, compounded semi-annually (6% every half-year). What is the effective annual rate, to two decimal places?",
+      "context": "",
+      "options": [
+        "12.00%",
+        "12.36%",
+        "12.68%",
+        "6.00%"
+      ],
+      "correct": 1,
+      "explanation": "EAR = (1.06)^2 - 1 = 0.1236, or 12.36%. The 12.00% is the nominal rate and 12.68% is what monthly compounding would give.",
+      "skills": [
+        "effective-annual-rate",
+        "compounding"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-014",
+      "subcategory": "fin-time-value",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "You invest 1,000 at the end of each year for 3 years at 10% per year, compounded annually. What is the value at the end of year 3 (to the nearest whole number)?",
+      "context": "",
+      "options": [
+        "3,641",
+        "3,000",
+        "3,310",
+        "3,300"
+      ],
+      "correct": 2,
+      "explanation": "FV of an ordinary annuity = 1,000 x (1.21 + 1.10 + 1.00) = 3,310. The 3,641 figure would apply if deposits were made at the start of each year (annuity due).",
+      "skills": [
+        "annuity",
+        "future-value"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "fin-015",
+      "subcategory": "fin-time-value",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A contract pays 2,000 at the end of each of the next 3 years.",
+      "context": "Discount rate: 10% per year. Annuity factor for 3 years at 10% = 2.4869.",
+      "options": [
+        "6,000.00",
+        "5,471.18",
+        "4,545.45",
+        "4,973.80"
+      ],
+      "correct": 3,
+      "explanation": "PV = 2,000 x 2.4869 = 4,973.80 (to two decimals). Summing the payments gives 6,000 with no discounting; 5,471.18 is the annuity-due value (4,973.80 x 1.10); 4,545.45 is only the first payment discounted.",
+      "skills": [
+        "annuity",
+        "present-value"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-016",
+      "subcategory": "fin-time-value",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A company borrows 21,000 and repays it with two equal payments at the end of years 1 and 2. The interest rate is 10% per year. What is each payment?",
+      "context": "",
+      "options": [
+        "12,100",
+        "10,500",
+        "11,550",
+        "12,705"
+      ],
+      "correct": 0,
+      "explanation": "Test 12,100: 12,100/1.10 = 11,000 and 12,100/1.21 = 10,000, which sum to 21,000. 10,500 ignores interest, 11,550 adds only one year of interest to the average, and 12,705 compounds the whole loan for two years and splits it.",
+      "skills": [
+        "loan-repayment",
+        "annuity"
+      ],
+      "roles": [
+        "finance-officer",
+        "banking-officer",
+        "financial-analyst",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "fin-017",
+      "subcategory": "fin-time-value",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Other things equal, what happens to the present value of a fixed future cash receipt when the discount rate increases?",
+      "context": "",
+      "options": [
+        "It increases",
+        "It decreases",
+        "It stays the same because the receipt is fixed",
+        "It rises only if the receipt is more than a year away"
+      ],
+      "correct": 1,
+      "explanation": "Discounting divides future cash by (1 + r)^n, so a higher r shrinks the present value for every maturity, and the effect is larger for longer waits.",
+      "skills": [
+        "discounting",
+        "present-value"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "fin-018",
+      "subcategory": "fin-time-value",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "An investment of 8,000 grows to 9,261 after 3 years with annual compounding and no other deposits. What is the annual growth rate?",
+      "context": "",
+      "options": [
+        "5.25%",
+        "15.76%",
+        "5.00%",
+        "4.00%"
+      ],
+      "correct": 2,
+      "explanation": "Check 5%: 8,000 x 1.05^3 = 8,000 x 1.157625 = 9,261. The 5.25% answer divides the 15.76% total growth by 3, which ignores compounding.",
+      "skills": [
+        "growth-rate",
+        "compounding"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-019",
+      "subcategory": "fin-time-value",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A scholarship fund pays 1,000 immediately and then 1,000 at the end of every year forever. The discount rate is 5% per year. What is the present value of all the payments?",
+      "context": "",
+      "options": [
+        "20,000",
+        "19,048",
+        "21,050",
+        "21,000"
+      ],
+      "correct": 3,
+      "explanation": "The payments from year 1 onward are a perpetuity worth 1,000 / 0.05 = 20,000. Adding the 1,000 paid today gives 21,000. The 20,000 figure omits the immediate payment.",
+      "skills": [
+        "perpetuity",
+        "present-value"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-020",
+      "subcategory": "fin-time-value",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A supplier offers either a 10,000 refund today or 11,000 in one year. Your discount rate is 8% per year. Which is better in present-value terms?",
+      "context": "",
+      "options": [
+        "Take 11,000 in one year; its present value is about 10,185, which exceeds 10,000",
+        "Take 10,000 today; money today is always better than any larger later sum",
+        "Take 11,000 in one year; discounting is unnecessary because 11,000 is larger",
+        "Take 10,000 today; the present value of 11,000 is about 9,900"
+      ],
+      "correct": 0,
+      "explanation": "11,000 / 1.08 = 10,185.19, which is greater than 10,000, so waiting is worth more. Comparing raw amounts ignores the time value, but so does assuming today's money always wins.",
+      "skills": [
+        "present-value",
+        "decision-making"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-021",
+      "subcategory": "fin-ratios",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A company has current assets of 60,000 and current liabilities of 40,000. What is its current ratio?",
+      "context": "",
+      "options": [
+        "1.50",
+        "0.67",
+        "0.50",
+        "2.50"
+      ],
+      "correct": 0,
+      "explanation": "Current ratio = current assets / current liabilities = 60,000 / 40,000 = 1.50. The 0.67 result inverts the ratio.",
+      "skills": [
+        "current-ratio",
+        "liquidity"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-022",
+      "subcategory": "fin-ratios",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A firm has current assets of 90,000, of which inventory is 30,000, and current liabilities of 30,000. What is its quick (acid-test) ratio?",
+      "context": "",
+      "options": [
+        "3.00",
+        "2.00",
+        "1.00",
+        "0.33"
+      ],
+      "correct": 1,
+      "explanation": "Quick ratio = (current assets - inventory) / current liabilities = (90,000 - 30,000) / 30,000 = 2.00. The 3.00 figure is the current ratio, which still includes inventory.",
+      "skills": [
+        "quick-ratio",
+        "liquidity"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-023",
+      "subcategory": "fin-ratios",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A business has sales of 200,000 and cost of goods sold of 140,000. What is its gross profit margin?",
+      "context": "",
+      "options": [
+        "70.0%",
+        "42.9%",
+        "30.0%",
+        "20.0%"
+      ],
+      "correct": 2,
+      "explanation": "Gross profit = 200,000 - 140,000 = 60,000; margin = 60,000 / 200,000 = 30.0%. The 70% figure is cost of sales as a share of sales, and 42.9% is gross profit as a share of cost (a mark-up).",
+      "skills": [
+        "gross-margin",
+        "profitability"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-024",
+      "subcategory": "fin-ratios",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A company reports sales of 800,000, cost of goods sold of 520,000, operating expenses of 200,000, interest of 20,000 and tax of 20,000. What is its operating profit margin?",
+      "context": "",
+      "options": [
+        "35.0%",
+        "5.0%",
+        "7.5%",
+        "10.0%"
+      ],
+      "correct": 3,
+      "explanation": "Operating profit = 800,000 - 520,000 - 200,000 = 80,000, so the margin is 10.0%. The 35% figure is the gross margin, 7.5% is the pre-tax margin after interest and 5.0% is the net margin.",
+      "skills": [
+        "operating-margin",
+        "profitability"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "audit-associate",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-025",
+      "subcategory": "fin-ratios",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A shop had sales of 250,000 and net profit of 20,000 for the year. What is its net profit margin?",
+      "context": "",
+      "options": [
+        "12.5%",
+        "80.0%",
+        "5.0%",
+        "8.0%"
+      ],
+      "correct": 3,
+      "explanation": "Net margin = 20,000 / 250,000 = 8.0%. The 12.5% figure divides sales by profit instead (250,000 / 20,000 = 12.5 times).",
+      "skills": [
+        "net-margin",
+        "profitability"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-026",
+      "subcategory": "fin-ratios",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A firm's current ratio rose from 1.2 to 1.8, but its quick ratio stayed at 0.6. What is the most likely explanation?",
+      "context": "",
+      "options": [
+        "Inventory rose, which is outside the quick ratio",
+        "Cash balances rose sharply during the period",
+        "Current liabilities fell sharply during the period",
+        "Receivables were collected faster than before"
+      ],
+      "correct": 0,
+      "explanation": "Only inventory (and similar items such as prepayments) sits in the current ratio but outside the quick ratio. Extra cash, faster collection or lower liabilities would all lift the quick ratio too.",
+      "skills": [
+        "current-ratio",
+        "quick-ratio",
+        "liquidity"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "audit-associate",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-027",
+      "subcategory": "fin-ratios",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A company holds 12,000 in cash and short-term deposits and has current liabilities of 48,000. What is its cash ratio?",
+      "context": "",
+      "options": [
+        "4.00",
+        "0.25",
+        "0.75",
+        "0.50"
+      ],
+      "correct": 1,
+      "explanation": "Cash ratio = cash and equivalents / current liabilities = 12,000 / 48,000 = 0.25. The 4.00 answer inverts the ratio.",
+      "skills": [
+        "cash-ratio",
+        "liquidity"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "fin-028",
+      "subcategory": "fin-ratios",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A product sells for 50 and costs 35 per unit, so its gross margin is 30%. If the unit cost rises to 40 and the price stays at 50, by how many percentage points does the gross margin fall?",
+      "context": "",
+      "options": [
+        "5.0 percentage points",
+        "14.3 percentage points",
+        "10.0 percentage points",
+        "33.3 percentage points"
+      ],
+      "correct": 2,
+      "explanation": "The new margin is (50 - 40) / 50 = 20%, so the margin falls from 30% to 20%, a 10-point fall. The 14.3 is the percentage rise in cost (5/35) and 33.3 is the relative fall in margin (10/30).",
+      "skills": [
+        "gross-margin",
+        "percentage-points"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-intelligence-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-029",
+      "subcategory": "fin-ratios",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Using the ratios in the context, which conclusion about short-term liquidity is best supported?",
+      "context": "Two firms of similar size in the same industry. Company A: current ratio 2.5, quick ratio 0.8, inventory days 140. Company B: current ratio 1.6, quick ratio 1.3, inventory days 35.",
+      "options": [
+        "A is more liquid because its current ratio is higher than B's",
+        "A is more liquid because its high inventory days show strong sales",
+        "B is more liquid, since A relies on slow-moving inventory",
+        "Both are equally liquid because both current ratios exceed 1"
+      ],
+      "correct": 2,
+      "explanation": "A's high current ratio is built on inventory that takes 140 days to turn into cash, and its quick ratio is below 1. B's quick ratio of 1.3 shows it can meet short-term debts without selling inventory.",
+      "skills": [
+        "liquidity",
+        "ratio-comparison",
+        "inventory-days"
+      ],
+      "roles": [
+        "financial-analyst",
+        "banking-officer",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "fin-030",
+      "subcategory": "fin-ratios",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which ratio shows how much profit a business earns from each unit of sales revenue?",
+      "context": "",
+      "options": [
+        "Current ratio",
+        "Debt-to-equity ratio",
+        "Interest cover",
+        "Net profit margin"
+      ],
+      "correct": 3,
+      "explanation": "Profit margins (profit divided by sales) measure profit per unit of sales. The others measure liquidity, financing mix and the ability to pay interest.",
+      "skills": [
+        "profit-margin",
+        "ratio-types"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-031",
+      "subcategory": "fin-ratios",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A product costs 60 per unit to make. Management wants a gross margin of 25% of the selling price. What price should it charge?",
+      "context": "",
+      "options": [
+        "80.00",
+        "75.00",
+        "100.00",
+        "90.00"
+      ],
+      "correct": 0,
+      "explanation": "With a 25% margin, cost is 75% of price, so price = 60 / 0.75 = 80. Adding 25% to cost (75) gives a margin of only 20% of price.",
+      "skills": [
+        "gross-margin",
+        "pricing"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-032",
+      "subcategory": "fin-ratios",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "A bank credit analyst sees that a customer's current ratio is 0.8. What does this indicate?",
+      "context": "",
+      "options": [
+        "The company is making a loss for the year",
+        "Current liabilities exceed current assets, so short-term bills could be hard to pay",
+        "The company has more long-term debt than equity",
+        "The company is collecting receivables too quickly"
+      ],
+      "correct": 1,
+      "explanation": "A current ratio below 1 means current liabilities exceed current assets, a possible liquidity strain. It says nothing directly about profit, long-term debt or collection speed.",
+      "skills": [
+        "current-ratio",
+        "credit-analysis"
+      ],
+      "roles": [
+        "banking-officer",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "fin-033",
+      "subcategory": "fin-leverage-returns",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A company has total debt of 300,000 and shareholders' equity of 200,000. What is its debt-to-equity ratio?",
+      "context": "",
+      "options": [
+        "0.67",
+        "0.60",
+        "1.50",
+        "2.50"
+      ],
+      "correct": 2,
+      "explanation": "Debt-to-equity = 300,000 / 200,000 = 1.50. The 0.67 inverts the ratio and 0.60 is debt as a share of total capital (300 / 500).",
+      "skills": [
+        "debt-to-equity",
+        "leverage"
+      ],
+      "roles": [
+        "financial-analyst",
+        "banking-officer",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "fin-034",
+      "subcategory": "fin-leverage-returns",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A company has earnings before interest and tax (EBIT) of 90,000 and interest expense of 15,000. What is its interest cover?",
+      "context": "",
+      "options": [
+        "5.0 times",
+        "0.17 times",
+        "7.5 times",
+        "6.0 times"
+      ],
+      "correct": 3,
+      "explanation": "Interest cover = EBIT / interest = 90,000 / 15,000 = 6.0 times. The 5.0 figure subtracts interest from EBIT before dividing.",
+      "skills": [
+        "interest-cover",
+        "coverage"
+      ],
+      "roles": [
+        "financial-analyst",
+        "banking-officer",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "fin-035",
+      "subcategory": "fin-leverage-returns",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A company earned net income of 45,000 and has total assets of 600,000. What is its return on assets (ROA)?",
+      "context": "",
+      "options": [
+        "7.5%",
+        "13.3%",
+        "75.0%",
+        "8.0%"
+      ],
+      "correct": 0,
+      "explanation": "ROA = net income / total assets = 45,000 / 600,000 = 7.5%. The 13.3% inverts the fraction.",
+      "skills": [
+        "roa",
+        "profitability"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-036",
+      "subcategory": "fin-leverage-returns",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A company has an ROA of 6%, total assets of 500,000 and shareholders' equity of 200,000. What is its return on equity (ROE)?",
+      "context": "",
+      "options": [
+        "6.0%",
+        "15.0%",
+        "2.4%",
+        "8.5%"
+      ],
+      "correct": 1,
+      "explanation": "Net income = 6% x 500,000 = 30,000, so ROE = 30,000 / 200,000 = 15.0%. Equivalently ROE = ROA x equity multiplier = 6% x 2.5.",
+      "skills": [
+        "roe",
+        "roa",
+        "equity-multiplier"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-037",
+      "subcategory": "fin-leverage-returns",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A company has total assets of 800,000 and shareholders' equity of 500,000. What is its debt ratio (total liabilities / total assets)?",
+      "context": "",
+      "options": [
+        "60.0%",
+        "37.5%",
+        "62.5%",
+        "27.3%"
+      ],
+      "correct": 1,
+      "explanation": "Liabilities = 800,000 - 500,000 = 300,000, so debt ratio = 300,000 / 800,000 = 37.5%. The 62.5% is the equity share of assets and 60% is liabilities relative to equity.",
+      "skills": [
+        "debt-ratio",
+        "balance-sheet"
+      ],
+      "roles": [
+        "financial-analyst",
+        "banking-officer",
+        "finance-officer",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "fin-038",
+      "subcategory": "fin-leverage-returns",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A loan officer sees that a borrower's interest cover fell from 5.0 to 1.4 over two years. What is the most reasonable conclusion?",
+      "context": "",
+      "options": [
+        "Leverage has fallen, so credit risk has reduced",
+        "The borrower is more profitable because its interest costs are higher",
+        "Earnings have weakened relative to interest costs, so the risk of missed payments has risen",
+        "Nothing can be concluded because interest cover matters only to shareholders"
+      ],
+      "correct": 2,
+      "explanation": "Interest cover shows how many times operating earnings cover interest. A fall to 1.4 leaves a thin cushion, which raises the likelihood that earnings fall short of interest due.",
+      "skills": [
+        "interest-cover",
+        "credit-risk"
+      ],
+      "roles": [
+        "banking-officer",
+        "finance-officer",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "fin-039",
+      "subcategory": "fin-leverage-returns",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "Assets of 1,000 are financed with 600 of equity and 400 of debt at 8% interest. EBIT is 120. Ignoring tax, what is the ROE, to two decimal places?",
+      "context": "",
+      "options": [
+        "20.00%",
+        "12.00%",
+        "8.80%",
+        "14.67%"
+      ],
+      "correct": 3,
+      "explanation": "Interest = 400 x 8% = 32, so net income = 120 - 32 = 88. ROE = 88 / 600 = 14.67%. The 20% divides EBIT by equity, ignoring interest, and 8.8% is net income over total assets.",
+      "skills": [
+        "roe",
+        "financial-leverage"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-040",
+      "subcategory": "fin-leverage-returns",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A firm has a net profit margin of 6% and generates 1.5 of sales for every 1 of total assets. What is its ROA?",
+      "context": "",
+      "options": [
+        "9.0%",
+        "4.0%",
+        "7.5%",
+        "90.0%"
+      ],
+      "correct": 0,
+      "explanation": "ROA = net margin x asset turnover = 6% x 1.5 = 9.0%. Dividing instead of multiplying gives 4.0%.",
+      "skills": [
+        "roa",
+        "dupont"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-intelligence-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-041",
+      "subcategory": "fin-leverage-returns",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A firm replaces some equity with debt and its ROE rises in a strong year. Why is this not simply a free improvement?",
+      "context": "",
+      "options": [
+        "Leverage magnifies losses and volatility in weak years and adds fixed interest",
+        "Debt always lowers ROE in the following year after borrowing",
+        "ROE cannot be affected by the financing mix of a company",
+        "Interest on debt is paid before the firm earns any revenue"
+      ],
+      "correct": 0,
+      "explanation": "When the return on assets exceeds the cost of debt, leverage lifts ROE; when it falls short, leverage depresses ROE. Fixed interest also raises the chance of financial distress.",
+      "skills": [
+        "financial-leverage",
+        "risk"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-042",
+      "subcategory": "fin-leverage-returns",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Based on the context, what is the forecast interest cover and what does it imply?",
+      "context": "A lender's loan agreement requires interest cover of at least 3.0 times. This year: EBIT 100,000, interest 30,000. Next year, after a planned extra loan, interest will be 40,000 and EBIT is forecast to stay at 100,000.",
+      "options": [
+        "3.33 times, comfortably above the covenant",
+        "2.5 times, below the 3.0 covenant, so the extra borrowing would breach it",
+        "2.5 times, which still satisfies the covenant",
+        "0.4 times, which means the firm cannot pay any interest"
+      ],
+      "correct": 1,
+      "explanation": "Forecast cover = 100,000 / 40,000 = 2.5 times, below the required 3.0. This year's 3.33 times passes, but the new debt would cause a breach unless EBIT rises or less is borrowed.",
+      "skills": [
+        "interest-cover",
+        "covenants"
+      ],
+      "roles": [
+        "banking-officer",
+        "finance-officer",
+        "financial-analyst",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "fin-043",
+      "subcategory": "fin-capital-budgeting",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Under the NPV decision rule, an independent project with conventional cash flows should be accepted when its NPV is:",
+      "context": "",
+      "options": [
+        "Less than zero at the required rate of return",
+        "Equal to the total undiscounted cash inflows",
+        "Greater than zero at the required rate of return",
+        "Greater than its payback period in years"
+      ],
+      "correct": 2,
+      "explanation": "A positive NPV means the project earns more than the required return and adds value to owners. NPV is compared with zero, not with undiscounted inflows or payback time.",
+      "skills": [
+        "npv",
+        "decision-rules"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-044",
+      "subcategory": "fin-capital-budgeting",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A project costs 120,000 and returns 40,000 in cash every year. What is its payback period?",
+      "context": "",
+      "options": [
+        "4.0 years",
+        "2.0 years",
+        "0.3 years",
+        "3.0 years"
+      ],
+      "correct": 3,
+      "explanation": "Payback = initial outlay / annual inflow = 120,000 / 40,000 = 3.0 years. Dividing the other way gives 0.33.",
+      "skills": [
+        "payback",
+        "investment-appraisal"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-045",
+      "subcategory": "fin-capital-budgeting",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A project costs 10,000 now and returns 6,000 at the end of each of the next two years. What is its NPV?",
+      "context": "Discount factors at 10%: year 1 = 0.9091; year 2 = 0.8264. Give the answer to two decimal places.",
+      "options": [
+        "2,000.00",
+        "10,413.00",
+        "-4,545.40",
+        "413.00"
+      ],
+      "correct": 3,
+      "explanation": "PV of inflows = 6,000 x 0.9091 + 6,000 x 0.8264 = 5,454.60 + 4,958.40 = 10,413.00. NPV = 10,413.00 - 10,000 = 413.00. The 2,000 figure ignores discounting, and 10,413 forgets to subtract the outlay.",
+      "skills": [
+        "npv",
+        "discount-factors"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-046",
+      "subcategory": "fin-capital-budgeting",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A project costs 55,000 and returns 25,000, 15,000, 20,000 and 30,000 in years 1 to 4. Assuming cash arrives evenly through each year, what is the payback period?",
+      "context": "",
+      "options": [
+        "2.75 years",
+        "3.00 years",
+        "2.50 years",
+        "2.00 years"
+      ],
+      "correct": 0,
+      "explanation": "Cumulative inflows are 25,000, 40,000, 60,000. After 2 years 15,000 remains, and year 3 brings 20,000, so payback = 2 + 15,000/20,000 = 2.75 years.",
+      "skills": [
+        "payback",
+        "uneven-cash-flows"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-047",
+      "subcategory": "fin-capital-budgeting",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "The present value of a project's future inflows is 130,000 and its initial outlay is 100,000. What is the profitability index?",
+      "context": "",
+      "options": [
+        "0.77",
+        "1.30",
+        "0.30",
+        "1.00"
+      ],
+      "correct": 1,
+      "explanation": "Profitability index = PV of inflows / initial outlay = 130,000 / 100,000 = 1.30, so each unit invested creates 1.30 of value. The 0.77 inverts it and 0.30 is NPV per unit invested.",
+      "skills": [
+        "profitability-index",
+        "npv"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-048",
+      "subcategory": "fin-capital-budgeting",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "For two mutually exclusive projects, IRR ranks Project Y first but NPV ranks Project X first at the company's cost of capital. Which basis should normally guide the decision, and why?",
+      "context": "",
+      "options": [
+        "IRR, because percentages are easier to communicate",
+        "Payback, because it is simpler to calculate",
+        "NPV, because it measures the absolute amount of value added to owners",
+        "An average of the two rankings, because both are valid"
+      ],
+      "correct": 2,
+      "explanation": "IRR ignores project scale and can rank mutually exclusive projects differently from NPV. NPV states the money value created, which is what owners care about, so it is the preferred criterion.",
+      "skills": [
+        "npv-vs-irr",
+        "mutually-exclusive"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-049",
+      "subcategory": "fin-capital-budgeting",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A project costs 10,000 and has year-1 and year-2 cash inflows of 6,000 each. What is its discounted payback period, to two decimal places?",
+      "context": "Discount factors at 10%: year 1 = 0.9091; year 2 = 0.8264. Assume cash arrives evenly through each year.",
+      "options": [
+        "1.67 years",
+        "2.00 years",
+        "1.50 years",
+        "1.92 years"
+      ],
+      "correct": 3,
+      "explanation": "Discounted inflows: 5,454.60 in year 1 and 4,958.40 in year 2. After year 1, 4,545.40 is still needed, so payback = 1 + 4,545.40 / 4,958.40 = 1.92 years. Undiscounted payback is 1.67 years, always shorter.",
+      "skills": [
+        "discounted-payback",
+        "discount-factors"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-050",
+      "subcategory": "fin-capital-budgeting",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A project costs 10,000 today and pays a single amount of 12,100 at the end of year 2, with no other cash flows. What is its IRR?",
+      "context": "",
+      "options": [
+        "10.0%",
+        "21.0%",
+        "12.1%",
+        "5.0%"
+      ],
+      "correct": 0,
+      "explanation": "IRR solves 10,000 x (1 + r)^2 = 12,100, so (1 + r)^2 = 1.21 and r = 10%. The 21% is the total two-year return, not an annual rate.",
+      "skills": [
+        "irr",
+        "return-on-investment"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-051",
+      "subcategory": "fin-capital-budgeting",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A team's project has an NPV of +4,000 at the company's 10% cost of capital and conventional cash flows (one outflow, then inflows). A colleague asks how its IRR compares with 10%. What do you say?",
+      "context": "",
+      "options": [
+        "The IRR is below 10%",
+        "The IRR is above 10%",
+        "The IRR is exactly 10%",
+        "Nothing can be said without the payback period"
+      ],
+      "correct": 1,
+      "explanation": "The IRR is the discount rate that gives NPV = 0. For conventional cash flows NPV falls as the rate rises, so a positive NPV at 10% means the NPV only reaches zero at a higher rate.",
+      "skills": [
+        "irr",
+        "npv"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-052",
+      "subcategory": "fin-capital-budgeting",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Which combination should the company select, and why?",
+      "context": "Capital budget: 100,000, projects are indivisible and independent. A: outlay 70,000, NPV 14,000, PI 1.20. B: outlay 40,000, NPV 9,000, PI 1.225. C: outlay 30,000, NPV 7,500, PI 1.25.",
+      "options": [
+        "B and C, because they have the highest profitability indexes (NPV 16,500)",
+        "A alone, because it has the highest single NPV",
+        "A and C, for the highest total NPV of 21,500 within the budget",
+        "All three, because every NPV is positive"
+      ],
+      "correct": 2,
+      "explanation": "Feasible combinations within 100,000 are A+C (NPV 21,500), B+C (16,500) or single projects. A+C maximises total NPV. Ranking by PI picks B and C and leaves 30,000 unused; all three need 140,000.",
+      "skills": [
+        "capital-rationing",
+        "npv",
+        "profitability-index"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-053",
+      "subcategory": "fin-capital-budgeting",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A project costs 90,000 and is expected to produce 12,000 of cash every year forever (first receipt in one year). The required return is 10%. What is its NPV?",
+      "context": "",
+      "options": [
+        "120,000",
+        "-78,000",
+        "30,000",
+        "108,000"
+      ],
+      "correct": 2,
+      "explanation": "PV of the perpetuity = 12,000 / 0.10 = 120,000. NPV = 120,000 - 90,000 = 30,000. The 120,000 is the PV before subtracting the outlay.",
+      "skills": [
+        "npv",
+        "perpetuity"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-054",
+      "subcategory": "fin-working-capital",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "How is net working capital defined?",
+      "context": "",
+      "options": [
+        "Total assets minus total liabilities",
+        "Cash plus inventory only",
+        "Fixed assets minus long-term debt",
+        "Current assets minus current liabilities"
+      ],
+      "correct": 3,
+      "explanation": "Net working capital is current assets less current liabilities and represents funds tied up in day-to-day operations. Total assets minus liabilities is equity.",
+      "skills": [
+        "working-capital",
+        "definitions"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-055",
+      "subcategory": "fin-working-capital",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A firm holds 30,000 of inventory and has annual cost of goods sold of 365,000. Using a 365-day year, how many inventory days does it hold?",
+      "context": "",
+      "options": [
+        "30 days",
+        "12 days",
+        "365 days",
+        "36 days"
+      ],
+      "correct": 0,
+      "explanation": "Inventory days = inventory / COGS x 365 = 30,000 / 365,000 x 365 = 30 days. The 12 is inventory turnover (times per year).",
+      "skills": [
+        "inventory-days",
+        "efficiency"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "fin-056",
+      "subcategory": "fin-working-capital",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A firm has trade receivables of 50,000 and annual credit sales of 730,000. Using a 365-day year, what is its receivable days figure?",
+      "context": "",
+      "options": [
+        "14.6 days",
+        "25 days",
+        "73 days",
+        "36.5 days"
+      ],
+      "correct": 1,
+      "explanation": "Receivable days = 50,000 / 730,000 x 365 = 25 days. The 14.6 is the receivables turnover (730,000 / 50,000), which is a number of times, not days.",
+      "skills": [
+        "receivable-days",
+        "efficiency"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-057",
+      "subcategory": "fin-working-capital",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A company has inventory days of 45, receivable days of 30 and payable days of 35. What is its cash conversion cycle?",
+      "context": "",
+      "options": [
+        "110 days",
+        "40 days",
+        "50 days",
+        "20 days"
+      ],
+      "correct": 1,
+      "explanation": "CCC = inventory days + receivable days - payable days = 45 + 30 - 35 = 40 days. Adding payable days gives 110, which treats supplier credit as a cost.",
+      "skills": [
+        "cash-conversion-cycle",
+        "working-capital"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "fin-058",
+      "subcategory": "fin-working-capital",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "Annual figures (365-day year): all sales are on credit at 3,650,000; COGS 2,555,000; inventory 350,000; trade receivables 300,000; trade payables 175,000. What is the cash conversion cycle?",
+      "context": "Use year-end balances. Payable days are based on COGS.",
+      "options": [
+        "105 days",
+        "80 days",
+        "55 days",
+        "45 days"
+      ],
+      "correct": 2,
+      "explanation": "Inventory days = 350/2,555 x 365 = 50; receivable days = 300/3,650 x 365 = 30; payable days = 175/2,555 x 365 = 25. CCC = 50 + 30 - 25 = 55 days.",
+      "skills": [
+        "cash-conversion-cycle",
+        "working-capital-days"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-059",
+      "subcategory": "fin-working-capital",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A distributor wants to shorten its cash conversion cycle without harming customer service. Which action would help most directly?",
+      "context": "",
+      "options": [
+        "Order extra inventory to avoid any possibility of stockouts",
+        "Pay suppliers earlier than their agreed terms",
+        "Offer customers longer payment terms to win more sales",
+        "Tighten credit follow-up so customers pay invoices closer to their due dates"
+      ],
+      "correct": 3,
+      "explanation": "Collecting receivables sooner cuts receivable days and so shortens the cycle. Extra stock, earlier supplier payments and longer customer terms all lengthen it.",
+      "skills": [
+        "cash-conversion-cycle",
+        "credit-control"
+      ],
+      "roles": [
+        "operations-executive",
+        "finance-officer",
+        "accounts-assistant",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "fin-060",
+      "subcategory": "fin-working-capital",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A firm makes 10,000 of credit sales per day. It reduces its receivable days from 45 to 40. Approximately how much cash is released from receivables?",
+      "context": "",
+      "options": [
+        "50,000",
+        "5,000",
+        "2,000",
+        "500,000"
+      ],
+      "correct": 0,
+      "explanation": "Receivables fall by 5 days of sales: 5 x 10,000 = 50,000, a one-off release of cash. The 5,000 figure forgets to multiply by daily sales.",
+      "skills": [
+        "receivable-days",
+        "cash-release"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "fin-061",
+      "subcategory": "fin-working-capital",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Which diagnosis best explains the cash shortage?",
+      "context": "A profitable firm doubled sales from 1,000,000 to 2,000,000 in a year. Customers pay in 60 days, inventory is held for 50 days, and suppliers are paid in 20 days. Profit was positive, yet cash fell from 150,000 to 10,000 and the overdraft is at its limit.",
+      "options": [
+        "Overtrading: rapid growth tied up more cash in receivables and inventory than was funded",
+        "Falling margins: costs grew faster than sales, so the reported profit is overstated",
+        "Bad debts: customers defaulting on the extra sales have absorbed the available cash",
+        "Over-investment in fixed assets: new equipment for the extra sales consumed the cash"
+      ],
+      "correct": 0,
+      "explanation": "Doubling sales needs extra funding for receivables and inventory while suppliers provide only 20 days of credit. Profit is not cash, so rapid growth with a long cycle can exhaust liquidity even when profitable.",
+      "skills": [
+        "overtrading",
+        "working-capital-funding"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-062",
+      "subcategory": "fin-working-capital",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A firm makes a large credit sale in December and the customer pays in February. What is the effect of the sale in December?",
+      "context": "",
+      "options": [
+        "It increases both profit and cash",
+        "It increases profit but not cash",
+        "It increases cash but not profit",
+        "It reduces receivables"
+      ],
+      "correct": 1,
+      "explanation": "Under accrual accounting revenue is recognised when earned, raising profit, but cash arrives only when the customer pays. Meanwhile the amount sits in receivables, which increase.",
+      "skills": [
+        "profit-vs-cash",
+        "receivables"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "financial-analyst",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "fin-063",
+      "subcategory": "fin-statement-analysis",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is a common-size income statement?",
+      "context": "",
+      "options": [
+        "One that shows only the last three lines of profit",
+        "One in which every item is shown in a foreign currency",
+        "One in which every item is expressed as a percentage of revenue",
+        "One that compares budget with actual"
+      ],
+      "correct": 2,
+      "explanation": "Common-size statements scale items to a base (revenue for the income statement, total assets for the balance sheet), which allows firms of different size, or different years, to be compared.",
+      "skills": [
+        "common-size",
+        "statement-analysis"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-intelligence-analyst",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "fin-064",
+      "subcategory": "fin-statement-analysis",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What does trend (horizontal) analysis of financial statements compare?",
+      "context": "",
+      "options": [
+        "Different items within one period as a share of a base",
+        "The firm with a different firm in the same year only",
+        "Assets with liabilities in the final year",
+        "The same item across several periods"
+      ],
+      "correct": 3,
+      "explanation": "Trend analysis tracks the change in an item over time, in absolute or percentage terms. Comparing items within a period as percentages of a base is vertical or common-size analysis.",
+      "skills": [
+        "trend-analysis",
+        "horizontal-analysis"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-intelligence-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "fin-065",
+      "subcategory": "fin-statement-analysis",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Revenue rose from 400,000 last year to 460,000 this year. What is the percentage growth?",
+      "context": "",
+      "options": [
+        "15.0%",
+        "13.0%",
+        "60.0%",
+        "1.15%"
+      ],
+      "correct": 0,
+      "explanation": "Growth = (460,000 - 400,000) / 400,000 = 15.0%. Dividing by the new figure gives 13.0%.",
+      "skills": [
+        "percentage-change",
+        "trend-analysis"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-066",
+      "subcategory": "fin-statement-analysis",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "In a common-size income statement, sales are 300,000 and cost of goods sold is 180,000. What does cost of goods sold show as?",
+      "context": "",
+      "options": [
+        "40%",
+        "60%",
+        "167%",
+        "6%"
+      ],
+      "correct": 1,
+      "explanation": "Common-size value = 180,000 / 300,000 = 60% of sales. The 40% figure is the gross margin.",
+      "skills": [
+        "common-size",
+        "cost-of-sales"
+      ],
+      "roles": [
+        "financial-analyst",
+        "accounts-assistant",
+        "finance-officer",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-067",
+      "subcategory": "fin-statement-analysis",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A firm has an ROE of 20%, a net profit margin of 4% and an equity multiplier of 2.5. Using the DuPont identity, what is its asset turnover?",
+      "context": "",
+      "options": [
+        "5.0 times",
+        "0.5 times",
+        "2.0 times",
+        "8.0 times"
+      ],
+      "correct": 2,
+      "explanation": "ROE = margin x asset turnover x equity multiplier, so turnover = 20% / (4% x 2.5) = 2.0 times. The 5.0 is turnover and multiplier combined.",
+      "skills": [
+        "dupont",
+        "asset-turnover"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-068",
+      "subcategory": "fin-statement-analysis",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A firm has revenue of 900,000 and average total assets of 450,000. What is its total asset turnover?",
+      "context": "",
+      "options": [
+        "0.5 times",
+        "4.0 times",
+        "450,000",
+        "2.0 times"
+      ],
+      "correct": 3,
+      "explanation": "Asset turnover = revenue / average total assets = 900,000 / 450,000 = 2.0 times, meaning each unit of assets generates 2 of sales. Inverting gives 0.5.",
+      "skills": [
+        "asset-turnover",
+        "efficiency"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-intelligence-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-069",
+      "subcategory": "fin-statement-analysis",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Which statement best explains why the operating margin fell?",
+      "context": "Year 1: revenue 1,000; cost of sales 600; operating expenses 250; operating profit 150. Year 2: revenue 1,200; cost of sales 780; operating expenses 270; operating profit 150.",
+      "options": [
+        "Operating expenses grew faster than revenue",
+        "Revenue fell, which reduced profit",
+        "Operating profit grew, so the margin did not change",
+        "Gross margin fell from 40% to 35%, outweighing a better expense ratio"
+      ],
+      "correct": 3,
+      "explanation": "Operating margin fell from 15.0% to 12.5%. Operating expenses fell from 25% to 22.5% of revenue, so cost of sales rising faster than revenue (60% to 65% of revenue) caused the decline.",
+      "skills": [
+        "margin-analysis",
+        "common-size"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-intelligence-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-070",
+      "subcategory": "fin-statement-analysis",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Net income rose 40% this year. A note shows a gain from selling land equal to about 60% of net income, while operating profit was flat. What should the analyst do to judge underlying performance?",
+      "context": "",
+      "options": [
+        "Exclude the one-off gain and focus on operating profit and recurring earnings",
+        "Rely on net income growth because it is the final measure",
+        "Add the gain to revenue before computing margins",
+        "Ignore the operating profit and focus on the land sale"
+      ],
+      "correct": 0,
+      "explanation": "One-off gains are unlikely to repeat. Underlying performance is better seen in operating profit or earnings adjusted for non-recurring items, which here are flat.",
+      "skills": [
+        "quality-of-earnings",
+        "normalisation"
+      ],
+      "roles": [
+        "financial-analyst",
+        "audit-associate",
+        "business-intelligence-analyst",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "fin-071",
+      "subcategory": "fin-statement-analysis",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A firm has annual credit sales of 1,200,000 and average trade receivables of 150,000. What is its receivables turnover?",
+      "context": "",
+      "options": [
+        "0.13 times",
+        "8.0 times",
+        "45.6 times",
+        "6.0 times"
+      ],
+      "correct": 1,
+      "explanation": "Receivables turnover = credit sales / average receivables = 1,200,000 / 150,000 = 8.0 times per year, which corresponds to about 45.6 days. The 45.6 is a day count, not a turnover.",
+      "skills": [
+        "receivables-turnover",
+        "efficiency"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-072",
+      "subcategory": "fin-statement-analysis",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A firm has net income of 60,000, revenue of 1,200,000, total assets of 600,000 and equity of 240,000. If asset turnover falls to 1.6 while the net margin and equity multiplier stay unchanged, what is the new ROE?",
+      "context": "",
+      "options": [
+        "25.0%",
+        "8.0%",
+        "20.0%",
+        "16.0%"
+      ],
+      "correct": 2,
+      "explanation": "Net margin = 5% and equity multiplier = 600/240 = 2.5. ROE now = 5% x 1.6 x 2.5 = 20.0%. The original ROE was 5% x 2.0 x 2.5 = 25%; 8.0% is the new ROA.",
+      "skills": [
+        "dupont",
+        "roe"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-073",
+      "subcategory": "fin-budgeting-forecasting",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What distinguishes a flexible budget from a static budget?",
+      "context": "",
+      "options": [
+        "A flexible budget contains only fixed costs",
+        "A flexible budget is prepared once and never revised",
+        "A flexible budget is adjusted to the actual level of activity",
+        "A flexible budget covers only cash receipts"
+      ],
+      "correct": 2,
+      "explanation": "A flexible budget restates variable costs for the actual volume achieved, so actual results are compared with what costs should have been at that volume.",
+      "skills": [
+        "flexible-budget",
+        "budgeting"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-074",
+      "subcategory": "fin-budgeting-forecasting",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "Budgeted sales revenue for a month was 80,000 and actual revenue was 86,000. What is the sales revenue variance?",
+      "context": "",
+      "options": [
+        "6,000 adverse",
+        "86,000 favourable",
+        "7.0% adverse",
+        "6,000 favourable"
+      ],
+      "correct": 3,
+      "explanation": "Actual revenue exceeds budget by 6,000, which increases profit, so it is a favourable variance. Revenue variances are favourable when actual is higher than budget.",
+      "skills": [
+        "variance-analysis",
+        "revenue"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-075",
+      "subcategory": "fin-budgeting-forecasting",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A budget for 1,000 units has variable costs of 20 per unit and total fixed costs of 15,000. What is the flexed budget for 1,200 units?",
+      "context": "",
+      "options": [
+        "39,000",
+        "35,000",
+        "42,000",
+        "24,000"
+      ],
+      "correct": 0,
+      "explanation": "Flexed cost = 20 x 1,200 + 15,000 = 24,000 + 15,000 = 39,000. Fixed costs do not change; 35,000 is the original budget and 42,000 wrongly scales fixed costs too.",
+      "skills": [
+        "flexible-budget",
+        "cost-behaviour"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "fin-076",
+      "subcategory": "fin-budgeting-forecasting",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "Using the flexed budget as the benchmark, how should the cost variance be reported, and by how much?",
+      "context": "Static budget for 500 units: variable cost 40 per unit plus fixed cost 8,000 (total 28,000). Actual output was 600 units and actual cost was 33,000.",
+      "options": [
+        "5,000 adverse against the static budget",
+        "1,000 adverse against the flexed budget",
+        "1,000 favourable against the flexed budget",
+        "5,000 favourable against the static budget"
+      ],
+      "correct": 1,
+      "explanation": "The flexed budget for 600 units is 40 x 600 + 8,000 = 32,000. Actual 33,000 is 1,000 above it (adverse). Comparing with the static 28,000 shows 5,000 adverse, which mostly reflects higher volume.",
+      "skills": [
+        "variance-analysis",
+        "flexible-budget"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-077",
+      "subcategory": "fin-budgeting-forecasting",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Last year's sales were 2,000,000. Management forecasts 10% growth and expects cost of goods sold to remain 60% of sales. What is the forecast gross profit?",
+      "context": "",
+      "options": [
+        "800,000",
+        "880,000",
+        "1,320,000",
+        "1,200,000"
+      ],
+      "correct": 1,
+      "explanation": "Forecast sales = 2,200,000. COGS = 60% = 1,320,000, so gross profit = 880,000. The 800,000 applies the 40% margin to last year's sales.",
+      "skills": [
+        "sales-driven-forecast",
+        "gross-profit"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-078",
+      "subcategory": "fin-budgeting-forecasting",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is a rolling forecast?",
+      "context": "",
+      "options": [
+        "A forecast based on the average of the last three years",
+        "A budget that is set once and fixed for twelve months",
+        "A forecast that is regularly updated, with a new period added as each period ends",
+        "A forecast that includes only cash flows from loans"
+      ],
+      "correct": 2,
+      "explanation": "Rolling forecasts keep a constant horizon (for example, 12 months) by adding a new period each time one ends, so plans reflect the latest information.",
+      "skills": [
+        "rolling-forecast",
+        "planning"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-079",
+      "subcategory": "fin-budgeting-forecasting",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "Budgeted sales were 1,000 units at 50 each. Actual sales were 900 units at 55 each. What is the sales price variance?",
+      "context": "",
+      "options": [
+        "5,000 favourable",
+        "500 adverse",
+        "4,500 adverse",
+        "4,500 favourable"
+      ],
+      "correct": 3,
+      "explanation": "Price variance = (actual price - budget price) x actual units = (55 - 50) x 900 = 4,500 favourable. The volume variance is 100 x 50 = 5,000 adverse, so total revenue is 500 adverse (49,500 vs 50,000).",
+      "skills": [
+        "price-variance",
+        "variance-analysis"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-intelligence-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-080",
+      "subcategory": "fin-budgeting-forecasting",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Market conditions have changed sharply in the third month of the year and the annual budget set before then is no longer realistic. Which approach best supports decision-making now?",
+      "context": "",
+      "options": [
+        "Produce a revised rolling forecast and compare results with it and the budget",
+        "Keep the original budget unchanged and ignore the difference completely",
+        "Change the actual results so they match the budget figures",
+        "Cancel all management reporting until the end of the year"
+      ],
+      "correct": 0,
+      "explanation": "A rolling forecast updates expectations for new conditions while the original budget remains the accountability baseline. Ignoring changes or altering actuals harms decisions and integrity.",
+      "skills": [
+        "rolling-forecast",
+        "budgeting"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-081",
+      "subcategory": "fin-budgeting-forecasting",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "An interviewer says: 'Our department spent 12% over budget this quarter. What is your first step?' Which response is strongest?",
+      "context": "",
+      "options": [
+        "Cut next quarter's budgets across all teams by 12% to recover the overspend",
+        "Analyse the variance into volume, price and efficiency effects, then discuss it with budget holders",
+        "Reset the budgets to last quarter's actual spending so future variances are smaller",
+        "Wait for next quarter's results to see whether the overspend continues before reacting"
+      ],
+      "correct": 1,
+      "explanation": "Understanding why the variance arose is needed before acting: part may simply reflect higher activity. Across-the-board cuts or resetting the budget hide the causes.",
+      "skills": [
+        "variance-analysis",
+        "communication"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-082",
+      "subcategory": "fin-budgeting-forecasting",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A cash budget shows opening cash of 20,000, receipts of 90,000 and payments of 100,000 for the month. The firm wants a minimum cash balance of 15,000. How much must it borrow?",
+      "context": "",
+      "options": [
+        "10,000",
+        "15,000",
+        "5,000",
+        "0"
+      ],
+      "correct": 2,
+      "explanation": "Closing cash before borrowing = 20,000 + 90,000 - 100,000 = 10,000, which is 5,000 below the minimum of 15,000, so 5,000 must be financed.",
+      "skills": [
+        "cash-budget",
+        "financing-need"
+      ],
+      "roles": [
+        "finance-officer",
+        "financial-analyst",
+        "accounts-assistant",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "fin-083",
+      "subcategory": "fin-risk-return",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which type of risk can diversification across many unrelated investments largely remove?",
+      "context": "",
+      "options": [
+        "Market-wide (systematic) risk",
+        "Inflation risk affecting all assets",
+        "Risk that applies to the whole economy",
+        "Company-specific (unsystematic) risk"
+      ],
+      "correct": 3,
+      "explanation": "Company-specific events tend to offset one another across a portfolio. Market-wide risk affects all assets and remains, which is why it cannot be diversified away.",
+      "skills": [
+        "diversification",
+        "unsystematic-risk"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-084",
+      "subcategory": "fin-risk-return",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Investors can earn a risk-free return on short-term government bills. Why should they expect a higher return from a company's shares?",
+      "context": "",
+      "options": [
+        "Shares carry more risk, and investors require compensation for bearing it",
+        "Shares are guaranteed to outperform government bills",
+        "Government bills are riskier than shares in the short term",
+        "Higher returns are paid to compensate for taxes only"
+      ],
+      "correct": 0,
+      "explanation": "The extra return above the risk-free rate is the risk premium, which compensates investors for uncertain returns. Higher expected return does not mean guaranteed return.",
+      "skills": [
+        "risk-premium",
+        "risk-free-rate"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-085",
+      "subcategory": "fin-risk-return",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A shareholder's total return from owning shares consists of which two components?",
+      "context": "",
+      "options": [
+        "Dividends received plus any gain or loss in the share price",
+        "Interest and principal repayments",
+        "Fees and commissions",
+        "Revenue and cost of sales"
+      ],
+      "correct": 0,
+      "explanation": "Total return from a share equals dividends plus capital gain (or loss) over the period. Interest and principal relate to bonds.",
+      "skills": [
+        "stocks",
+        "dividends",
+        "total-return"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-086",
+      "subcategory": "fin-risk-return",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A share has a beta of 1.5. What does this tell an investor?",
+      "context": "",
+      "options": [
+        "The share will earn exactly 1.5% a year",
+        "The share tends to move about 1.5 times as much as the overall market",
+        "The share is risk-free",
+        "The share moves opposite to the market"
+      ],
+      "correct": 1,
+      "explanation": "Beta measures sensitivity to market movements. A beta above 1 means the share amplifies market moves, so it is more volatile than the market on average, in both directions.",
+      "skills": [
+        "beta",
+        "systematic-risk"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-087",
+      "subcategory": "fin-risk-return",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Two investments have the same average return, but Investment X has a standard deviation of 15% and Investment Y has 5%. What can be concluded?",
+      "context": "",
+      "options": [
+        "X is certain to outperform Y",
+        "Y's returns are more spread out, so Y is the riskier investment",
+        "X's returns are more spread out around the average, so X is the riskier investment",
+        "The standard deviation shows only the average return"
+      ],
+      "correct": 2,
+      "explanation": "Standard deviation measures how widely returns vary around their average. A larger figure indicates greater volatility and uncertainty, not a better or worse expected return.",
+      "skills": [
+        "standard-deviation",
+        "volatility"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-088",
+      "subcategory": "fin-risk-return",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A share has three possible outcomes: boom (probability 30%, return 20%), normal (50%, 10%) and recession (20%, -5%). What is its expected return?",
+      "context": "",
+      "options": [
+        "8.3%",
+        "15.0%",
+        "11.0%",
+        "10.0%"
+      ],
+      "correct": 3,
+      "explanation": "Expected return = 0.30 x 20% + 0.50 x 10% + 0.20 x (-5%) = 6% + 5% - 1% = 10.0%. The simple average of the three returns (8.3%) ignores the probabilities.",
+      "skills": [
+        "expected-return",
+        "probability"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-089",
+      "subcategory": "fin-risk-return",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A bond pays a fixed 50 a year forever (treat it as a perpetuity) and sells at 1,000 when the market yield is 5%. If market yields rise to 6.25%, what is the bond's price?",
+      "context": "",
+      "options": [
+        "1,250",
+        "950",
+        "1,000",
+        "800"
+      ],
+      "correct": 3,
+      "explanation": "Price = 50 / 0.0625 = 800. When yields rise, prices of existing fixed-income bonds fall. The 1,250 answer would apply if yields fell to 4%.",
+      "skills": [
+        "bond-pricing",
+        "yield"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-090",
+      "subcategory": "fin-risk-return",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A portfolio holds 60% in Asset A with an expected return of 8% and 40% in Asset B with an expected return of 12%. What is the portfolio's expected return?",
+      "context": "",
+      "options": [
+        "9.6%",
+        "10.0%",
+        "9.0%",
+        "4.8%"
+      ],
+      "correct": 0,
+      "explanation": "Expected return = 0.6 x 8% + 0.4 x 12% = 4.8% + 4.8% = 9.6%. The 10.0% is a simple average, which ignores the weights.",
+      "skills": [
+        "portfolio-return",
+        "weighted-average"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "fin-091",
+      "subcategory": "fin-risk-return",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "An investor holds ten airline shares and wants to reduce risk by adding one more holding. Which is most effective?",
+      "context": "",
+      "options": [
+        "Another airline with similar routes, costs and customers",
+        "Shares in an unrelated industry whose returns are weakly linked to airlines",
+        "More shares of the airline that is already held",
+        "A company that sells its products only to airlines"
+      ],
+      "correct": 1,
+      "explanation": "Diversification works best with assets whose returns are not closely correlated. Other airlines or airline suppliers move with the same events, so adding them leaves the risk concentrated.",
+      "skills": [
+        "diversification",
+        "correlation"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-092",
+      "subcategory": "fin-decision-making",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Why is a company's cost of debt usually lower than its cost of equity?",
+      "context": "",
+      "options": [
+        "Debt carries more risk for the investor than shares do",
+        "Shareholders are repaid before lenders if a firm fails",
+        "Lenders have a prior claim and interest is generally tax-deductible",
+        "Debt never has to be repaid by the borrowing company"
+      ],
+      "correct": 2,
+      "explanation": "Lenders face less risk because they are paid before shareholders and have contractual claims, so they accept lower returns. Tax deductibility lowers the effective cost further.",
+      "skills": [
+        "cost-of-debt",
+        "cost-of-equity"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-093",
+      "subcategory": "fin-decision-making",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A firm is financed 60% by equity costing 12% and 40% by debt with an after-tax cost of 5%. What is its WACC?",
+      "context": "",
+      "options": [
+        "8.5%",
+        "7.0%",
+        "9.2%",
+        "10.0%"
+      ],
+      "correct": 2,
+      "explanation": "WACC = 0.6 x 12% + 0.4 x 5% = 7.2% + 2.0% = 9.2%. The 8.5% is a simple average, which ignores the weights.",
+      "skills": [
+        "wacc",
+        "cost-of-capital"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-094",
+      "subcategory": "fin-decision-making",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A company borrows at 8% interest and pays tax at 25%, with interest tax-deductible. What is its after-tax cost of debt?",
+      "context": "",
+      "options": [
+        "8.0%",
+        "10.0%",
+        "2.0%",
+        "6.0%"
+      ],
+      "correct": 3,
+      "explanation": "After-tax cost = 8% x (1 - 0.25) = 6.0%. The deduction of interest from taxable profit saves 25% of the interest cost.",
+      "skills": [
+        "cost-of-debt",
+        "tax-shield"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "tax-associate",
+        "banking-officer"
+      ]
+    },
+    {
+      "key": "fin-095",
+      "subcategory": "fin-decision-making",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A product sells for 25 and has a variable cost of 15 per unit. Fixed costs are 30,000. What is the break-even point in units?",
+      "context": "",
+      "options": [
+        "3,000",
+        "1,200",
+        "2,000",
+        "1,800"
+      ],
+      "correct": 0,
+      "explanation": "Contribution per unit = 25 - 15 = 10. Break-even units = 30,000 / 10 = 3,000. The 1,200 divides fixed costs by the price instead of the contribution.",
+      "skills": [
+        "break-even",
+        "contribution"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-096",
+      "subcategory": "fin-decision-making",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A product has a unit contribution of 10 and fixed costs of 30,000. How many units must be sold to earn a profit of 12,000?",
+      "context": "",
+      "options": [
+        "3,000",
+        "4,200",
+        "1,200",
+        "4,000"
+      ],
+      "correct": 1,
+      "explanation": "Required units = (fixed costs + target profit) / contribution per unit = (30,000 + 12,000) / 10 = 4,200. The 3,000 is break-even and 1,200 only the profit target.",
+      "skills": [
+        "target-profit",
+        "break-even"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-097",
+      "subcategory": "fin-decision-making",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A product sells for 50 with a variable cost of 30 per unit, and fixed costs are 120,000. If fixed costs rise by 20% with no change in price or variable cost, by how many units does the break-even volume increase?",
+      "context": "",
+      "options": [
+        "6,000",
+        "7,200",
+        "1,200",
+        "2,400"
+      ],
+      "correct": 2,
+      "explanation": "Old break-even = 120,000 / 20 = 6,000; new = 144,000 / 20 = 7,200. The increase is 1,200 units. The 7,200 is the new total rather than the increase.",
+      "skills": [
+        "break-even",
+        "sensitivity"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-098",
+      "subcategory": "fin-decision-making",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A company with volatile earnings and already high debt needs funds for expansion and may issue either more debt or new shares. Which recommendation is most sensible?",
+      "context": "",
+      "options": [
+        "Issue debt, because it is cheaper than equity and expansion should raise earnings to cover interest",
+        "Issue debt, because existing shareholders keep control and their earnings per share rise",
+        "Delay the expansion, because any new financing would raise risk and could not be justified",
+        "Favour equity or a mix, since added fixed interest could threaten solvency if earnings fall"
+      ],
+      "correct": 3,
+      "explanation": "Debt has lower cost but creates fixed obligations. With volatile earnings and high leverage, extra debt raises distress risk, and the cost of equity and borrowing rise too, so more equity is prudent.",
+      "skills": [
+        "capital-structure",
+        "financing-decision"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-099",
+      "subcategory": "fin-decision-making",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Firm P has high fixed costs and low variable costs, while Firm Q has mostly variable costs. What is a likely consequence when sales rise by 10% in both?",
+      "context": "",
+      "options": [
+        "P's operating profit rises by a larger percentage than Q's",
+        "Q's operating profit rises by a larger percentage than P's",
+        "Both firms' profits rise by exactly 10%",
+        "Neither firm's profit changes"
+      ],
+      "correct": 0,
+      "explanation": "A cost structure with high fixed costs (high operating leverage) means each extra sale adds mostly contribution to profit. Profits are therefore more sensitive to sales, upward and downward.",
+      "skills": [
+        "operating-leverage",
+        "cost-structure"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "fin-100",
+      "subcategory": "fin-decision-making",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "The CFO asks: 'Debt costs 6% before tax but our shareholders require 12%. Why not fund the whole expansion with debt?' Which answer is strongest?",
+      "context": "",
+      "options": [
+        "Debt is already the cheapest source, so the only limit is what lenders are prepared to offer",
+        "More debt raises financial risk and required returns, so aim for a balanced structure",
+        "Debt is cheaper, but the interest it adds to the income statement cuts reported profit",
+        "Equity should be used, since the 12% requirement means it is the safer source of funds"
+      ],
+      "correct": 1,
+      "explanation": "The headline cost of debt understates its true cost once higher leverage raises distress risk and the cost of equity. A balanced structure supported by coverage ratios minimises overall cost of capital.",
+      "skills": [
+        "capital-structure",
+        "cost-of-capital",
+        "communication"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "banking-officer",
+        "business-analyst"
+      ]
+    }
+  ]
+}

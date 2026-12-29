@@ -1,0 +1,2446 @@
+{
+  "category": "marketing",
+  "questions": [
+    {
+      "key": "mkt-001",
+      "subcategory": "mkt-principles",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A company first researches what its target customers need and then designs its offerings and communications around those needs. Which business orientation does this describe?",
+      "context": "",
+      "options": [
+        "Production orientation",
+        "Product orientation",
+        "Marketing orientation (customer-focused)",
+        "Sales orientation"
+      ],
+      "correct": 2,
+      "explanation": "A marketing orientation starts from customer needs and builds the offer around them. Production orientation stresses efficiency and availability, product orientation stresses quality features, and sales orientation stresses pushing existing output through selling effort.",
+      "skills": [
+        "marketing-concept",
+        "orientation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-002",
+      "subcategory": "mkt-principles",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In the 4Ps marketing mix, what does \"Place\" cover?",
+      "context": "",
+      "options": [
+        "How and where the product is made available to customers, including distribution channels",
+        "The regional price list applied to each customer group",
+        "The geographic location of the company's head office and plants",
+        "The media and messages used to advertise the product"
+      ],
+      "correct": 0,
+      "explanation": "Place is about distribution: the channels, locations and logistics that put the product within reach of customers. Regional prices belong to Price, and advertising media belong to Promotion.",
+      "skills": [
+        "marketing-mix",
+        "4ps"
+      ],
+      "roles": [
+        "marketing-executive",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "mkt-003",
+      "subcategory": "mkt-principles",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "The extended 7Ps marketing mix adds three elements that are especially important for services. Which three?",
+      "context": "",
+      "options": [
+        "Planning, Profit, Performance",
+        "Packaging, Positioning, Partnerships",
+        "Purpose, Profit, Planet",
+        "People, Process, Physical evidence"
+      ],
+      "correct": 3,
+      "explanation": "The 7Ps add People (staff who deliver the service), Process (how the service is delivered) and Physical evidence (tangible cues such as premises, uniforms or receipts). Services are intangible, so these elements shape what customers experience.",
+      "skills": [
+        "marketing-mix",
+        "7ps",
+        "services-marketing"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-004",
+      "subcategory": "mkt-principles",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A product's sales growth is flattening, most rivals have launched similar versions, and profit margins are under pressure. Which product life cycle stage is it most likely in?",
+      "context": "",
+      "options": [
+        "Introduction",
+        "Maturity",
+        "Growth",
+        "Decline"
+      ],
+      "correct": 1,
+      "explanation": "Maturity is marked by slowing sales growth, many competitors and pressure on margins. Growth would still show rapidly rising sales, and decline would show falling sales. Firms in maturity often differentiate, improve the product and control costs.",
+      "skills": [
+        "product-life-cycle",
+        "strategy"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-005",
+      "subcategory": "mkt-principles",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A firm launches a new product at a deliberately low price to win a large customer base quickly and discourage rivals from entering. Which pricing strategy is this?",
+      "context": "",
+      "options": [
+        "Price skimming",
+        "Penetration pricing",
+        "Premium pricing",
+        "Cost-plus pricing"
+      ],
+      "correct": 1,
+      "explanation": "Penetration pricing sets a low initial price to gain share fast and deter entrants. Skimming does the opposite, starting high to capture value from buyers who will pay more. Cost-plus simply adds a margin to cost without reference to the aim of gaining share.",
+      "skills": [
+        "pricing-strategy",
+        "penetration-pricing"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-006",
+      "subcategory": "mkt-principles",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A company has developed a patented wearable device with strong early-adopter interest, high development costs and limited production capacity. No comparable rival product exists yet. Which launch pricing approach best fits?",
+      "context": "",
+      "options": [
+        "Penetration pricing to maximise early volume",
+        "Loss-leader pricing below cost",
+        "Going-rate pricing matched to competitors",
+        "Price skimming: start high and lower the price over time"
+      ],
+      "correct": 3,
+      "explanation": "With patent protection, eager early adopters, no rivals and limited capacity, a high initial price recovers development costs and avoids demand the firm cannot supply. Penetration would raise volume it cannot fulfil, and there is no going rate to match.",
+      "skills": [
+        "pricing-strategy",
+        "price-skimming"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-007",
+      "subcategory": "mkt-principles",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "Last year the market was worth 200 million and Company Z sold 30 million. This year the market grew to 250 million and Z sold 35 million. What happened to Z's market share?",
+      "context": "",
+      "options": [
+        "It fell from 15% to 14%, despite higher sales",
+        "It rose from 15% to 17.5%",
+        "It stayed at 15%",
+        "It fell from 15% to 12%"
+      ],
+      "correct": 0,
+      "explanation": "Last year 30/200 = 15%. This year 35/250 = 14%. Z's sales grew about 16.7%, but the market grew 25%, so share fell. Comparing this year's sales to last year's market (35/200) is a common mistake.",
+      "skills": [
+        "market-share",
+        "calculation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-008",
+      "subcategory": "mkt-principles",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A luxury skincare brand prices at a premium and uses upscale packaging in selective boutiques. A distributor proposes clearing excess stock through a deep-discount chain. What is the main marketing concern?",
+      "context": "",
+      "options": [
+        "Stock clearance requires a product redesign",
+        "Discount channels lack the capacity to stock skincare",
+        "Inconsistency across the marketing mix could erode the premium positioning",
+        "Selling in more outlets always dilutes brand awareness"
+      ],
+      "correct": 2,
+      "explanation": "The elements of the mix must reinforce one another. Deep-discount distribution and low prices conflict with a premium price, packaging and selective distribution, and can damage the brand's perceived value. The other options are not general truths.",
+      "skills": [
+        "marketing-mix",
+        "positioning",
+        "consistency"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-009",
+      "subcategory": "mkt-principles",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A shopper wants a specific branded smartphone and has the money to buy it. In marketing terms, this is best described as:",
+      "context": "",
+      "options": [
+        "A basic need only",
+        "A want without any purchasing power",
+        "Demand: a want backed by purchasing power",
+        "Brand loyalty"
+      ],
+      "correct": 2,
+      "explanation": "Needs are basic requirements, wants are specific desires shaped by culture and personality, and demand is a want backed by the ability and willingness to pay. Loyalty would require repeated purchase over time.",
+      "skills": [
+        "needs-wants-demand",
+        "marketing-concept"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-010",
+      "subcategory": "mkt-principles",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "What should a strong value proposition communicate?",
+      "context": "",
+      "options": [
+        "Why a target customer should choose the offer, in terms of benefits relative to cost and alternatives",
+        "The company's history, ownership structure and founding story",
+        "An exhaustive list of product features, whether or not customers value them",
+        "The lowest price the company can afford to charge in any market"
+      ],
+      "correct": 0,
+      "explanation": "A value proposition explains the benefits a defined customer gets compared with the price paid and with other options. Company history, exhaustive features and price alone do not explain why that customer should choose it.",
+      "skills": [
+        "value-proposition",
+        "customer-value"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-011",
+      "subcategory": "mkt-principles",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "A new founder tells you, \"Marketing is just advertising and social posts.\" In an interview, how would you best respond?",
+      "context": "",
+      "options": [
+        "Agree, since advertising and social posts are the only parts of marketing that customers ever see",
+        "Say that marketing only starts after the sales team has closed the deals with customers",
+        "Explain that marketing is mainly about cutting prices so as to attract more buyers",
+        "Advertising is one part of promotion; marketing also covers research, product, price and distribution"
+      ],
+      "correct": 3,
+      "explanation": "Marketing covers understanding customers and shaping the whole offer: product, price, place and promotion. Advertising is only one tool within promotion, so equating the two understates the discipline.",
+      "skills": [
+        "marketing-concept",
+        "communication"
+      ],
+      "roles": [
+        "marketing-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "mkt-012",
+      "subcategory": "mkt-principles",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "At the end of Year 5, which stage is Product X best described as being in, and what is a sensible priority?",
+      "context": "Product X annual figures. Year 1: sales 2m, loss. Year 2: sales 8m, small profit. Year 3: sales 20m, high profit. Year 4: sales 22m, steady profit. Year 5: sales 22.5m, profit margin falling as rivals discount.",
+      "options": [
+        "Growth; add production capacity to chase the rapidly rising sales",
+        "Maturity; defend share through differentiation or product improvements while controlling costs",
+        "Introduction; build awareness among a small group of early adopters",
+        "Decline; withdraw all marketing support and harvest what is left"
+      ],
+      "correct": 1,
+      "explanation": "Sales have levelled off (22m to 22.5m) while rivals discount and margins fall, which is typical of maturity. Priorities are defending share, differentiating and managing costs. Growth would show steeply rising sales, and decline would show falling sales.",
+      "skills": [
+        "product-life-cycle",
+        "strategy"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-013",
+      "subcategory": "mkt-stp",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A retailer divides its market into groups by age, income and gender. Which segmentation base is this?",
+      "context": "",
+      "options": [
+        "Psychographic",
+        "Demographic",
+        "Behavioural",
+        "Geographic"
+      ],
+      "correct": 1,
+      "explanation": "Age, income and gender are demographic variables. Psychographic bases use lifestyle and values, behavioural bases use usage or purchase patterns, and geographic bases use location.",
+      "skills": [
+        "segmentation",
+        "demographics"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-014",
+      "subcategory": "mkt-stp",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A small organic skincare brand chooses to serve just one tightly defined group of customers rather than the whole market. This approach is:",
+      "context": "",
+      "options": [
+        "Undifferentiated (mass) marketing",
+        "Differentiated marketing with separate offers per segment",
+        "Mass customisation across the whole market",
+        "Concentrated (niche) targeting"
+      ],
+      "correct": 3,
+      "explanation": "Concentrated targeting focuses resources on a single segment, which suits firms with limited resources. Undifferentiated and differentiated approaches serve the whole market or several segments.",
+      "skills": [
+        "targeting",
+        "niche-marketing"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-015",
+      "subcategory": "mkt-stp",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What does positioning aim to establish?",
+      "context": "",
+      "options": [
+        "A clear, distinctive place for the brand in target customers' minds relative to competitors",
+        "The physical position of products on retail store shelves and displays",
+        "The company's rank in published industry revenue tables",
+        "The job titles and reporting lines within the marketing team"
+      ],
+      "correct": 0,
+      "explanation": "Positioning is about the perceived place a brand holds in customers' minds compared with alternatives. Shelf placement is merchandising, which can support positioning but is not the same thing.",
+      "skills": [
+        "positioning",
+        "brand-strategy"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-016",
+      "subcategory": "mkt-stp",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "What is a perceptual map mainly used for in marketing?",
+      "context": "",
+      "options": [
+        "Plotting the delivery routes between warehouses, stores and customers in a network",
+        "Forecasting next year's sales volumes from the past trend in sales figures",
+        "Showing how customers perceive competing brands on key attributes, revealing crowded and open positions",
+        "Recording the geographic location and floor size of each store in a retail chain"
+      ],
+      "correct": 2,
+      "explanation": "A perceptual map plots brands on attributes customers care about, such as price and quality, so marketers can see competitors' positions and gaps. It is built from customer perception data, not logistics or forecasts.",
+      "skills": [
+        "perceptual-map",
+        "positioning"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-017",
+      "subcategory": "mkt-stp",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A software company groups its users into light, medium and heavy users based on weekly logins and designs different retention offers for each group. Which segmentation base is it using?",
+      "context": "",
+      "options": [
+        "Demographic",
+        "Psychographic",
+        "Behavioural",
+        "Geographic"
+      ],
+      "correct": 2,
+      "explanation": "Segmenting by how customers use a product, such as frequency or volume of use, is behavioural segmentation. The groups are defined by actions, not by who customers are, where they live or their values.",
+      "skills": [
+        "segmentation",
+        "behavioural-segmentation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "mkt-018",
+      "subcategory": "mkt-stp",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A segment is identified, but it is so small that the sales it could generate would never cover the cost of a tailored marketing programme. Which criterion for effective segments does it fail?",
+      "context": "",
+      "options": [
+        "Substantiality",
+        "Measurability",
+        "Accessibility",
+        "Differentiability"
+      ],
+      "correct": 0,
+      "explanation": "An effective segment must be large and profitable enough to justify a dedicated programme, which is substantiality. Measurability concerns being able to size it, accessibility concerns reaching it, and differentiability concerns responding differently from other segments.",
+      "skills": [
+        "segmentation",
+        "segment-criteria"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-019",
+      "subcategory": "mkt-stp",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A start-up with a small budget wants to enter a market dominated by large competitors that serve everyone. Which targeting approach is usually most sensible?",
+      "context": "",
+      "options": [
+        "Use undifferentiated marketing to the whole market to match rivals' reach",
+        "Target every segment at once with different campaigns",
+        "Delay targeting until it has the same budget as rivals",
+        "Focus on a niche segment where it can build a strong, defensible position"
+      ],
+      "correct": 3,
+      "explanation": "Limited resources are best concentrated on a segment where the firm can serve needs better than large generalists. Matching broad reach or serving every segment would spread a small budget too thin.",
+      "skills": [
+        "targeting",
+        "niche-marketing",
+        "strategy"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-020",
+      "subcategory": "mkt-stp",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "Which extreme corner of the map is currently unoccupied, and so worth testing for demand and feasibility?",
+      "context": "Perceptual map of four sports-drink brands on two axes, price (low to high) and perceived quality (low to high). Brand A: high price, high quality. Brand B: low price, low quality. Brand C: mid price, mid quality. Brand D: high price, low quality.",
+      "options": [
+        "High price, high perceived quality",
+        "Low price, high perceived quality",
+        "Low price, low perceived quality",
+        "High price, low perceived quality"
+      ],
+      "correct": 1,
+      "explanation": "A is in the high/high corner, B in low/low and D in high price/low quality. Only low price with high perceived quality is empty. A gap is only an opportunity if the firm can deliver that quality at that price profitably, so it needs testing.",
+      "skills": [
+        "perceptual-map",
+        "positioning",
+        "gap-analysis"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-021",
+      "subcategory": "mkt-stp",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "In an interview you are asked how you would choose which customer segments to target. Which answer is best?",
+      "context": "",
+      "options": [
+        "Pick the largest segment, since size alone is a guarantee of success in a market",
+        "Weigh each segment's size, growth, profitability, competition and fit with our capabilities, then prioritise",
+        "Choose whichever segment the most senior manager happens to prefer, to avoid conflict",
+        "Target all segments equally with the same budget so that no potential customer is missed"
+      ],
+      "correct": 1,
+      "explanation": "Segment attractiveness depends on several factors: market size and growth, profit potential, competitive intensity and fit with the firm's resources and goals. Size alone ignores competition and cost to serve, and equal coverage ignores priorities.",
+      "skills": [
+        "targeting",
+        "segment-evaluation",
+        "communication"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-022",
+      "subcategory": "mkt-stp",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A budget snack brand known as \"cheap and cheerful\" runs ads claiming \"artisan luxury\", but the recipe, packaging and price are unchanged. Sales fall. What is the most likely explanation?",
+      "context": "",
+      "options": [
+        "Customers prefer advertising that says nothing about quality",
+        "Luxury positioning always needs a bigger media budget than any other position",
+        "Repositioning never works for snack products",
+        "The claimed position is not credible because the rest of the mix does not support it"
+      ],
+      "correct": 3,
+      "explanation": "A position must be believable and backed by the product, price, packaging and distribution. Claiming luxury while everything else signals budget creates a credibility gap, which confuses and alienates existing customers.",
+      "skills": [
+        "repositioning",
+        "positioning",
+        "credibility"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-023",
+      "subcategory": "mkt-stp",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Using each customer's own purchase history to tailor offers to them individually is closest to which approach?",
+      "context": "",
+      "options": [
+        "Individual (one-to-one) marketing",
+        "Undifferentiated marketing",
+        "Geographic segmentation",
+        "Concentrated niche marketing"
+      ],
+      "correct": 0,
+      "explanation": "Tailoring offers to individual customers based on their own data is one-to-one marketing, the finest level of segmentation. Undifferentiated marketing treats everyone the same, and niche marketing targets one group, not individuals.",
+      "skills": [
+        "personalisation",
+        "targeting"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-024",
+      "subcategory": "mkt-consumer-behavior",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In the consumer decision process, which stage typically comes right after information search?",
+      "context": "",
+      "options": [
+        "Need recognition",
+        "Post-purchase evaluation",
+        "Evaluation of alternatives",
+        "Purchase decision"
+      ],
+      "correct": 2,
+      "explanation": "The usual sequence is need recognition, information search, evaluation of alternatives, purchase decision and post-purchase evaluation. After gathering information, buyers compare their options.",
+      "skills": [
+        "consumer-decision-process"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-025",
+      "subcategory": "mkt-consumer-behavior",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Family, friends and colleagues who influence what a person buys are examples of which type of influence?",
+      "context": "",
+      "options": [
+        "Situational influences",
+        "Technological influences",
+        "Social influences",
+        "Production influences"
+      ],
+      "correct": 2,
+      "explanation": "Reference groups such as family, friends and coworkers are social influences on buying behaviour. Situational influences are factors of the moment, such as time pressure or store environment.",
+      "skills": [
+        "consumer-behaviour",
+        "social-influence"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-026",
+      "subcategory": "mkt-consumer-behavior",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Customers who buy an expensive laptop often feel doubt afterwards. Which follow-up best reduces that doubt?",
+      "context": "",
+      "options": [
+        "A message confirming the benefits of their choice, with setup help and warranty details",
+        "An immediate promotion for unrelated accessories and add-ons",
+        "A bigger discount offered only to prospective new customers",
+        "No contact at all unless the customer decides to complain"
+      ],
+      "correct": 0,
+      "explanation": "Post-purchase doubt (cognitive dissonance) is reduced by reassurance, support and clear information that the choice was sound. Pushing more sales or staying silent ignores the doubt and can increase returns or negative word of mouth.",
+      "skills": [
+        "cognitive-dissonance",
+        "post-purchase"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-027",
+      "subcategory": "mkt-consumer-behavior",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "How do buyers typically behave when making a high-involvement purchase such as a car?",
+      "context": "",
+      "options": [
+        "They choose purely on impulse at the point of sale",
+        "They rely only on habit",
+        "They avoid reading reviews to save time",
+        "They search for information extensively and compare alternatives"
+      ],
+      "correct": 3,
+      "explanation": "High-involvement purchases are costly, risky or personally important, so buyers invest effort in searching and comparing. Habit and impulse are typical of low-involvement purchases.",
+      "skills": [
+        "involvement",
+        "consumer-behaviour"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-028",
+      "subcategory": "mkt-consumer-behavior",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A shopper walks past dozens of ads and consciously notices only a few. Which concept explains this?",
+      "context": "",
+      "options": [
+        "Cognitive dissonance",
+        "Selective attention",
+        "Reference group influence",
+        "Brand loyalty"
+      ],
+      "correct": 1,
+      "explanation": "People filter the large number of stimuli they meet and attend to those that are relevant or striking. Marketers therefore need messages that stand out and matter to the audience.",
+      "skills": [
+        "perception",
+        "selective-attention"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-029",
+      "subcategory": "mkt-consumer-behavior",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the most sensible implication of these findings for the marketing plan?",
+      "context": "Survey of 600 recent buyers at an online furniture retailer: 72% read reviews before buying, 68% compared at least three brands, and the median time from first visit to purchase was 12 days. Only 9% bought on their first visit.",
+      "options": [
+        "Cut everything except discount ads, since most customers buy quickly",
+        "Invest in comparison content, reviews and re-engagement during the evaluation stage",
+        "Remove reviews because they delay purchases",
+        "Target only first-visit buyers, who convert best"
+      ],
+      "correct": 1,
+      "explanation": "Most buyers research, compare and take almost two weeks to decide, so the evaluation stage is where influence is greatest. Content, reviews and reminders support that process, while the other options contradict the data.",
+      "skills": [
+        "consumer-journey",
+        "content-strategy",
+        "data-interpretation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer",
+        "data-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-030",
+      "subcategory": "mkt-consumer-behavior",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "Surveys show customers like an energy-efficient appliance, yet most still buy the standard model. What is the most sensible first step?",
+      "context": "",
+      "options": [
+        "Triple advertising of the existing message, since attitudes are already positive",
+        "Withdraw the product, because stated attitudes prove there is no demand",
+        "Remove the efficiency claims, because customers ignore them",
+        "Research the barriers between attitude and purchase, such as price, availability or perceived risk"
+      ],
+      "correct": 3,
+      "explanation": "A gap between stated attitude and behaviour is common, and the cause may be cost, availability, habit or doubt about savings. Identify the actual barrier before spending more or withdrawing the product.",
+      "skills": [
+        "attitude-behaviour-gap",
+        "research",
+        "consumer-behaviour"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-031",
+      "subcategory": "mkt-consumer-behavior",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which action is most likely to reduce the perceived risk of buying from an unfamiliar brand online?",
+      "context": "",
+      "options": [
+        "Offering a clear returns policy and a money-back guarantee",
+        "Removing customer reviews from product pages",
+        "Raising the price so the brand seems more exclusive",
+        "Hiding contact details to shorten the page"
+      ],
+      "correct": 0,
+      "explanation": "Perceived risk falls when buyers can undo a mistake and see evidence from others. Guarantees and easy returns do this, whereas removing reviews or contact details increases uncertainty.",
+      "skills": [
+        "perceived-risk",
+        "conversion"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-032",
+      "subcategory": "mkt-consumer-behavior",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "An interviewer asks how you would use consumer-behaviour insight to reduce online cart abandonment. Which answer is strongest?",
+      "context": "",
+      "options": [
+        "Offer a large discount to every visitor as soon as they reach the checkout page",
+        "Send as many reminder emails as possible until the shopper finally completes the purchase",
+        "Find where and why shoppers drop off using data and feedback, remove the friction, then test the changes",
+        "Assume that price is the only cause of abandonment and lower it across the whole range"
+      ],
+      "correct": 2,
+      "explanation": "A sound approach diagnoses the problem first, using data on drop-off points and customer feedback, then fixes the real friction and tests the result. Blanket discounts and heavy reminders assume a cause without evidence.",
+      "skills": [
+        "cart-abandonment",
+        "conversion",
+        "testing"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-033",
+      "subcategory": "mkt-consumer-behavior",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A customer buys the same brand of tea every week only because it sits next to her usual shelf, and would switch for a small discount. How is this behaviour best described?",
+      "context": "",
+      "options": [
+        "Strong attitudinal brand loyalty",
+        "Extended problem solving",
+        "Habitual, inertia-based buying rather than true brand loyalty",
+        "Cognitive dissonance"
+      ],
+      "correct": 2,
+      "explanation": "True loyalty combines repeat purchase with a favourable attitude. Repeat buying out of convenience that disappears when a better deal appears is habit or inertia, and it is more vulnerable to competitors.",
+      "skills": [
+        "brand-loyalty",
+        "habit",
+        "consumer-behaviour"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-034",
+      "subcategory": "mkt-consumer-behavior",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Age, occupation and lifestyle are examples of which type of influence on buying?",
+      "context": "",
+      "options": [
+        "Personal factors",
+        "Cultural factors",
+        "Social factors",
+        "Situational factors"
+      ],
+      "correct": 0,
+      "explanation": "Personal factors are characteristics of the individual, such as age, occupation, economic circumstances and lifestyle. Cultural factors are society-wide values, and social factors involve groups and family.",
+      "skills": [
+        "consumer-behaviour",
+        "personal-factors"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-035",
+      "subcategory": "mkt-branding",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What best distinguishes a brand from a product?",
+      "context": "",
+      "options": [
+        "A brand is the factory or workshop where a product is physically made and then packed",
+        "A brand is any product whose price is set above the market average in its category",
+        "A brand is the legal document that formally registers a product with the authorities",
+        "A brand is the set of perceptions, associations and promises customers hold, beyond the physical offering"
+      ],
+      "correct": 3,
+      "explanation": "A product is what is made and sold, while a brand lives in customers' minds as associations, expectations and trust. Two near-identical products can have very different brands.",
+      "skills": [
+        "branding",
+        "brand-concept"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-036",
+      "subcategory": "mkt-branding",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which set best describes elements of a brand's visual and verbal identity?",
+      "context": "",
+      "options": [
+        "Cost of goods, gross margin and stock turns",
+        "Logo, colour palette, typography and tone of voice",
+        "Customer churn, NPS and conversion rate",
+        "Sampling method, margin of error and response rate"
+      ],
+      "correct": 1,
+      "explanation": "Brand identity is how the company expresses itself: visual elements such as logo, colours and type, plus verbal elements such as name, tagline and tone. The other sets are financial, performance and research terms.",
+      "skills": [
+        "brand-identity"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-037",
+      "subcategory": "mkt-branding",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Shoppers pay more for a branded product than for an identical unbranded one. This is a sign of:",
+      "context": "",
+      "options": [
+        "High price elasticity",
+        "Positive brand equity",
+        "Market saturation",
+        "Low switching costs"
+      ],
+      "correct": 1,
+      "explanation": "Brand equity is the added value a brand name gives a product, shown here by a price premium for the same functional item. High elasticity or low switching costs would make shoppers more price-driven, not less.",
+      "skills": [
+        "brand-equity"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-038",
+      "subcategory": "mkt-branding",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main purpose of brand guidelines?",
+      "context": "",
+      "options": [
+        "To set the prices for each product line",
+        "To list the legal terms in customer contracts",
+        "To schedule social media posts each week",
+        "To keep how the brand looks and sounds consistent across teams and channels"
+      ],
+      "correct": 3,
+      "explanation": "Guidelines define logo use, colours, typography, tone and messaging so that anyone creating material keeps the brand consistent, which builds recognition and trust.",
+      "skills": [
+        "brand-consistency",
+        "brand-guidelines"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "mkt-039",
+      "subcategory": "mkt-branding",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A premium organic baby-food brand plans a low-cost, conventional-ingredient range under the same name to reach bargain shoppers. What is the biggest brand risk?",
+      "context": "",
+      "options": [
+        "Brand dilution: the budget range may weaken the premium and organic associations",
+        "The brand name cannot legally be used on more than one range",
+        "Customers cannot tell conventional food from organic food",
+        "Lower prices reduce the shelf life of the premium range"
+      ],
+      "correct": 0,
+      "explanation": "Stretching a brand to a lower tier with different attributes can confuse customers and blur what the name stands for. A separate brand name often protects the core positioning.",
+      "skills": [
+        "brand-extension",
+        "brand-dilution"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-040",
+      "subcategory": "mkt-branding",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Describing a brand as \"playful, youthful and bold\", as if it were a person, refers to its:",
+      "context": "",
+      "options": [
+        "Brand equity",
+        "Distribution intensity",
+        "Brand personality",
+        "Market share"
+      ],
+      "correct": 2,
+      "explanation": "Brand personality is the set of human characteristics associated with a brand, which helps shape tone of voice and creative style. Equity, distribution and share measure other things.",
+      "skills": [
+        "brand-personality"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-041",
+      "subcategory": "mkt-branding",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the main brand problem the data points to?",
+      "context": "Brand tracker for a bank's mobile app, targeting adults aged 18-34: aided awareness 78%, consideration 14%, preference 6%. Open comments describe the brand as \"trustworthy but old-fashioned\".",
+      "options": [
+        "Awareness is too low, so reach should be increased first",
+        "Trust is the problem, so the reliability message should be dropped",
+        "Awareness is strong but relevance is weak, so the target group is not considering the brand",
+        "The tracker is invalid, because awareness is higher than preference"
+      ],
+      "correct": 2,
+      "explanation": "Most of the target group know the brand, but few consider it, and they see it as old-fashioned: a relevance problem, not an awareness one. Awareness is normally higher than consideration and preference, so the figures are not suspect.",
+      "skills": [
+        "brand-tracking",
+        "funnel",
+        "brand-relevance"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-042",
+      "subcategory": "mkt-branding",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "A stakeholder wants to redesign the logo every quarter to \"stay fresh\". How would you best respond in an interview?",
+      "context": "",
+      "options": [
+        "Keep the core identity stable for recognition, and refresh campaign creative within the guidelines",
+        "Agree, since constant change is the best way to hold customers' attention",
+        "Agree, but let each regional team choose and use its own logo",
+        "Refuse any creative change to the brand under any circumstances"
+      ],
+      "correct": 0,
+      "explanation": "Recognition and trust build through repeated, consistent exposure to the core identity. Freshness can come from campaign content and executions without changing the identity itself, and rigid refusal ignores real evolution needs.",
+      "skills": [
+        "brand-consistency",
+        "stakeholder-management"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-043",
+      "subcategory": "mkt-branding",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A survey shows 62% of respondents say they know a brand when its name appears in a list. Which measure is this?",
+      "context": "",
+      "options": [
+        "Unaided (top-of-mind) awareness",
+        "Brand preference",
+        "Brand loyalty",
+        "Aided (prompted) awareness"
+      ],
+      "correct": 3,
+      "explanation": "Aided awareness is recognition when the brand is named or shown. Unaided awareness is recall without any prompt, which is a tougher test and usually lower.",
+      "skills": [
+        "brand-awareness",
+        "measurement"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-044",
+      "subcategory": "mkt-branding",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A brand's ads promise warm, personal service, but customers describe its support team as scripted and slow. What is the best way to fix the brand problem?",
+      "context": "",
+      "options": [
+        "Make the ads louder and more frequent so that the promise is heard by more people",
+        "Align service behaviour with the promise through training and process changes, rather than only changing the ads",
+        "Replace the logo and colour scheme to signal a fresh start to customers and staff",
+        "Stop surveying customers about their experience of the service so complaints decline"
+      ],
+      "correct": 1,
+      "explanation": "A brand is judged by what customers experience, not only what is advertised. Closing the gap between promise and delivery protects trust, whereas more advertising or a new logo leaves the cause untouched.",
+      "skills": [
+        "brand-promise",
+        "customer-experience"
+      ],
+      "roles": [
+        "marketing-executive",
+        "operations-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-045",
+      "subcategory": "mkt-branding",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main benefit of registering a trademark for a brand name or logo?",
+      "context": "",
+      "options": [
+        "Guaranteed customer loyalty",
+        "Legal protection against others using confusingly similar marks",
+        "Automatic top positions in search results",
+        "Exemption from advertising rules"
+      ],
+      "correct": 1,
+      "explanation": "A registered trademark gives legal grounds to stop others using a confusingly similar name or logo. It does not create loyalty, search rankings or exemptions from regulation.",
+      "skills": [
+        "trademark",
+        "brand-protection"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-046",
+      "subcategory": "mkt-digital-seo",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main goal of search engine optimisation (SEO)?",
+      "context": "",
+      "options": [
+        "To buy top positions in search results",
+        "To increase the number of paid ads shown",
+        "To send promotional emails to search users",
+        "To improve a website's visibility in unpaid search results"
+      ],
+      "correct": 3,
+      "explanation": "SEO works on content, structure and authority so that pages can earn visibility in unpaid (organic) search results. Paid placements are search advertising, a separate activity.",
+      "skills": [
+        "seo",
+        "organic-search"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-047",
+      "subcategory": "mkt-digital-seo",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which of these is an on-page SEO element?",
+      "context": "",
+      "options": [
+        "A descriptive page title and a clear heading structure that match the content",
+        "The number of reputable sites linking to the page",
+        "The advertising budget set for a paid campaign",
+        "The open rate of the latest newsletter"
+      ],
+      "correct": 0,
+      "explanation": "On-page SEO covers what is on the page itself, such as titles, headings, copy and internal links. Links from other sites are off-page, and paid budgets and email metrics are unrelated.",
+      "skills": [
+        "on-page-seo",
+        "titles-headings"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-048",
+      "subcategory": "mkt-digital-seo",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A person searches for \"buy size 9 trail running shoes free delivery\". Which search intent does this most likely show?",
+      "context": "",
+      "options": [
+        "Informational",
+        "Navigational",
+        "Transactional",
+        "Commercial investigation"
+      ],
+      "correct": 2,
+      "explanation": "Terms like \"buy\", a specific size and \"free delivery\" show a readiness to purchase, which is transactional intent. Informational searches seek answers, and navigational searches look for a specific site.",
+      "skills": [
+        "search-intent",
+        "keywords"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-049",
+      "subcategory": "mkt-digital-seo",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which link-building approach is most sustainable and consistent with search engine guidelines?",
+      "context": "",
+      "options": [
+        "Buying large numbers of links from unrelated sites",
+        "Posting identical comment links on many blogs",
+        "Publishing useful, original content that other sites choose to reference",
+        "Joining networks that swap links in bulk"
+      ],
+      "correct": 2,
+      "explanation": "Links earned because content is genuinely useful are relevant and lasting. Paid links, comment spam and bulk link swaps are manipulative schemes that guidelines warn against and that can lead to penalties.",
+      "skills": [
+        "backlinks",
+        "link-building"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-050",
+      "subcategory": "mkt-digital-seo",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Compared with broad \"head\" keywords, long-tail keywords typically have:",
+      "context": "",
+      "options": [
+        "Lower search volume but more specific intent",
+        "Higher search volume and broader intent",
+        "No competition at all",
+        "No value for content planning"
+      ],
+      "correct": 0,
+      "explanation": "Long-tail phrases are longer and more specific, so fewer people search for them, yet those searchers often know what they want. They are typically less competitive, though not free of competition.",
+      "skills": [
+        "keyword-research",
+        "long-tail"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-051",
+      "subcategory": "mkt-digital-seo",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "A prospective client asks you to guarantee a first-page ranking within one month. What is the best response?",
+      "context": "",
+      "options": [
+        "Give the guarantee, then buy a large number of links from other sites to be on the safe side",
+        "Agree to the guarantee, provided the client pays the whole annual fee upfront",
+        "Refuse to work with any client who mentions rankings at all during the first conversation",
+        "Explain that nobody can guarantee rankings, and offer a plan with measurable goals and regular reporting"
+      ],
+      "correct": 3,
+      "explanation": "Search engines control rankings and no outside party can promise a position. An honest answer sets realistic expectations and offers controllable activities and measurable progress, while refusing all discussion is unhelpful.",
+      "skills": [
+        "seo",
+        "expectation-setting",
+        "ethics"
+      ],
+      "roles": [
+        "marketing-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "mkt-052",
+      "subcategory": "mkt-digital-seo",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A newly published page never appears in search results, even when you search for its exact title. What should you check first?",
+      "context": "",
+      "options": [
+        "Whether the page has enough social media shares",
+        "Whether the page is blocked from crawling or marked noindex",
+        "Whether the page uses the brand's colour palette",
+        "Whether the page title contains more keywords"
+      ],
+      "correct": 1,
+      "explanation": "If a page is blocked from crawling or carries a noindex instruction, it cannot be indexed and shown at all. This is the first technical check when a page is entirely missing, before looking at content or promotion.",
+      "skills": [
+        "technical-seo",
+        "indexing"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-053",
+      "subcategory": "mkt-digital-seo",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In pay-per-click (PPC) advertising, when does the advertiser pay?",
+      "context": "",
+      "options": [
+        "When the ad is created",
+        "When a user clicks the ad",
+        "Every time the ad is shown, regardless of clicks",
+        "Only when a sale is completed"
+      ],
+      "correct": 1,
+      "explanation": "In PPC the cost is incurred per click. Paying per thousand impressions is CPM, and paying per sale or lead is a cost-per-acquisition model.",
+      "skills": [
+        "ppc",
+        "paid-search"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-054",
+      "subcategory": "mkt-digital-seo",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A paid search campaign cost 3,000 and generated 6,000 clicks and 120 purchases. What was the cost per acquisition (CPA) per purchase?",
+      "context": "",
+      "options": [
+        "0.50",
+        "0.04",
+        "2.00",
+        "25.00"
+      ],
+      "correct": 3,
+      "explanation": "CPA = cost / acquisitions = 3,000 / 120 = 25. The figure 0.50 is the cost per click (3,000 / 6,000), 2.00 is the conversion rate in percent (120 / 6,000), and 0.04 is purchases per currency unit.",
+      "skills": [
+        "cpa",
+        "ppc",
+        "calculation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "mkt-055",
+      "subcategory": "mkt-digital-seo",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Content marketing mainly aims to:",
+      "context": "",
+      "options": [
+        "Attract and retain a defined audience by providing valuable content",
+        "Interrupt audiences with repeated discount messages",
+        "Replace the sales team entirely",
+        "Lower the cost per click of search ads"
+      ],
+      "correct": 0,
+      "explanation": "Content marketing builds trust and interest by offering useful or entertaining material to a target audience, which later supports sales. It complements, rather than replaces, other channels.",
+      "skills": [
+        "content-marketing"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-056",
+      "subcategory": "mkt-digital-seo",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the most likely cause of the traffic drop, and what is the best fix?",
+      "context": "A retailer relaunched its website on a new platform. Page titles, copy and design are largely unchanged, but most product URLs changed and no redirects were set. Old URLs now show a \"page not found\" error. Organic search visits fell 60% within two weeks.",
+      "options": [
+        "Page titles are too long, so shorten every title across the whole site",
+        "Search users dislike the new design, so revert to the old design",
+        "Old URLs lost their search value; add permanent redirects from old URLs to the matching new pages",
+        "Paid ads are taking clicks from organic results, so pause all ads"
+      ],
+      "correct": 2,
+      "explanation": "Changing URLs without redirects breaks inbound links and indexed pages, so visitors and search engines hit error pages and lose the old pages' accumulated value. Permanent redirects mapping each old URL to its new equivalent restore this.",
+      "skills": [
+        "technical-seo",
+        "site-migration",
+        "redirects"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-057",
+      "subcategory": "mkt-digital-seo",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which practice is essential for permission-based email marketing?",
+      "context": "",
+      "options": [
+        "Buying a large list and mailing it all at once",
+        "Hiding the sender's identity to raise open rates",
+        "Sending to people who opted in, and making it easy to unsubscribe",
+        "Removing the unsubscribe link after the first send"
+      ],
+      "correct": 2,
+      "explanation": "Email marketing relies on consent and respect for recipients' choices. Opt-in lists and a simple unsubscribe protect deliverability, reputation and legal compliance.",
+      "skills": [
+        "email-marketing",
+        "consent"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-058",
+      "subcategory": "mkt-social",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Reach that a brand earns on social media without paying for promotion is called:",
+      "context": "",
+      "options": [
+        "Organic reach",
+        "Paid reach",
+        "Sponsored impressions",
+        "Retargeted frequency"
+      ],
+      "correct": 0,
+      "explanation": "Organic reach comes from followers, shares and discovery without paid promotion. Paid reach is bought through advertising or boosting.",
+      "skills": [
+        "organic-social",
+        "reach"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-059",
+      "subcategory": "mkt-social",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A post reached 2,000 people and received 40 likes, 10 comments and 10 shares. Using engagement rate = total interactions / reach, what is the engagement rate?",
+      "context": "",
+      "options": [
+        "2%",
+        "0.3%",
+        "30%",
+        "3%"
+      ],
+      "correct": 3,
+      "explanation": "Total interactions = 40 + 10 + 10 = 60. 60 / 2,000 = 0.03, or 3%. Counting only likes gives 2%, and 0.3% and 30% are decimal-place slips.",
+      "skills": [
+        "engagement-rate",
+        "calculation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-060",
+      "subcategory": "mkt-social",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "What should mainly guide which social platforms a brand uses?",
+      "context": "",
+      "options": [
+        "Which platform has the largest number of users worldwide",
+        "Where the target audience is active and which formats suit the campaign objective",
+        "Which platform competitors joined most recently, to imitate them",
+        "Which platform the marketing team personally enjoys using most"
+      ],
+      "correct": 1,
+      "explanation": "Channel choice should follow audience presence and fit with the goal and content format. Global size, imitation and personal taste do not show that the right people can be reached.",
+      "skills": [
+        "platform-fit",
+        "social-strategy"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-061",
+      "subcategory": "mkt-social",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A customer posts a public complaint that an order is a week late. What is the best community-management response?",
+      "context": "",
+      "options": [
+        "Delete the comment at once to protect the brand's public image and avoid copycat complaints",
+        "Reply promptly and politely, acknowledge the issue, and move the details to a private channel to resolve it",
+        "Reply publicly defending the delivery process and quoting the company policy in full",
+        "Leave it unanswered, because replying would only draw more attention to the complaint"
+      ],
+      "correct": 1,
+      "explanation": "A prompt, empathetic public reply shows other readers that the brand listens, and a private channel protects the customer's order details while the issue is fixed. Deleting or ignoring complaints usually makes things worse.",
+      "skills": [
+        "community-management",
+        "customer-service"
+      ],
+      "roles": [
+        "marketing-executive",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "mkt-062",
+      "subcategory": "mkt-social",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main purpose of a content calendar?",
+      "context": "",
+      "options": [
+        "To record how much revenue each individual post earned in sales",
+        "To list the times at which competitors publish their posts",
+        "To store customers' contact details and purchase histories",
+        "To plan and schedule content so it stays consistent and aligned with campaign goals"
+      ],
+      "correct": 3,
+      "explanation": "A content calendar sets what is published, when and where, so that activity is steady, coordinated and tied to objectives. Results tracking and contact storage are other tools.",
+      "skills": [
+        "content-calendar",
+        "planning"
+      ],
+      "roles": [
+        "marketing-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "mkt-063",
+      "subcategory": "mkt-social",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A new brand with no followers launches a product in three weeks and has a modest budget. Which approach is most sensible?",
+      "context": "",
+      "options": [
+        "Combine paid promotion to reach the target audience quickly with organic content that begins building a community",
+        "Rely only on organic posting, because paid promotion cannot build trust with a new audience",
+        "Spend the whole budget on paid promotion and post nothing organically on the account",
+        "Delay the launch until the account has built up a large following of its own"
+      ],
+      "correct": 0,
+      "explanation": "With no audience and a fixed launch date, paid promotion supplies initial reach while organic content gives new visitors something credible to see and starts community building. Relying on only one ignores the short timeline or the long-term need.",
+      "skills": [
+        "organic-vs-paid",
+        "launch-planning"
+      ],
+      "roles": [
+        "marketing-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "mkt-064",
+      "subcategory": "mkt-social",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "In an interview you are asked: \"A post went viral but sales did not move. What would you do?\" Which answer is best?",
+      "context": "",
+      "options": [
+        "Report it as a success, because reach is the key measure of social media performance",
+        "Repeat similar viral content for several weeks and hope that sales eventually follow",
+        "Check audience fit and whether the post offered a clear next step, then judge it on objective-based metrics",
+        "Stop posting on social media altogether, since it clearly does not produce any sales"
+      ],
+      "correct": 2,
+      "explanation": "Attention is not the same as results. Good practice links content to the target audience and a path to purchase, and evaluates it against the campaign objective rather than vanity metrics.",
+      "skills": [
+        "social-metrics",
+        "objectives",
+        "analysis"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-065",
+      "subcategory": "mkt-social",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "An influencer received free products to feature in a post. What should the brand ensure?",
+      "context": "",
+      "options": [
+        "That the post avoids naming the products",
+        "That the post looks like an unpaid personal discovery",
+        "That the relationship is clearly disclosed to the audience",
+        "That the audience is told only if the post goes viral"
+      ],
+      "correct": 2,
+      "explanation": "Material connections between brands and creators, including free products, should be clearly disclosed so audiences can judge endorsements fairly. Concealing them is misleading and can breach advertising rules.",
+      "skills": [
+        "influencer-marketing",
+        "ethics",
+        "disclosure"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-066",
+      "subcategory": "mkt-social",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Judged against the objective, which campaign performed better and why?",
+      "context": "Objective: online orders. Both campaigns cost the same. Campaign A: 500,000 impressions, 1.2% engagement rate, 300 site visits, 4 orders. Campaign B: 80,000 impressions, 4% engagement rate, 1,200 site visits, 60 orders.",
+      "options": [
+        "B, because it produced far more orders for the same cost",
+        "A, because it reached more people",
+        "A, because impressions are the best measure of sales",
+        "Neither, because engagement rate is the only valid comparison"
+      ],
+      "correct": 0,
+      "explanation": "The objective is orders, and B delivered 60 against 4 for the same spend. Impressions and engagement are supporting indicators, and here the lower reach campaign was far more effective.",
+      "skills": [
+        "campaign-evaluation",
+        "objectives",
+        "cost-efficiency"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-067",
+      "subcategory": "mkt-social",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Before reusing a customer's photo in a paid ad, what should a brand do?",
+      "context": "",
+      "options": [
+        "Nothing, since publicly posted content is free to use in ads",
+        "Wait to see whether the customer complains",
+        "Credit the customer in small print instead of asking",
+        "Obtain the customer's permission and rights to use it"
+      ],
+      "correct": 3,
+      "explanation": "User-generated content still belongs to its creator, so a brand needs consent and usage rights, especially for advertising. Public visibility does not grant commercial reuse, and a credit does not replace permission.",
+      "skills": [
+        "user-generated-content",
+        "ethics",
+        "permissions"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-068",
+      "subcategory": "mkt-social",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is social listening?",
+      "context": "",
+      "options": [
+        "Sending automated replies to every comment the brand receives",
+        "Monitoring online conversations about a brand, topic or competitors to gain insight",
+        "Buying followers in order to increase the size of the audience",
+        "Reading only the analytics of the brand's own page and posts"
+      ],
+      "correct": 1,
+      "explanation": "Social listening tracks what people say across channels, beyond the brand's own account, to understand sentiment, trends and emerging issues.",
+      "skills": [
+        "social-listening",
+        "insight"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-069",
+      "subcategory": "mkt-research",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A company commissions a new survey of its own customers to answer a specific question. What type of research is this?",
+      "context": "",
+      "options": [
+        "Secondary research",
+        "Primary research",
+        "Desk research",
+        "Syndicated data analysis"
+      ],
+      "correct": 1,
+      "explanation": "Primary research collects new data for a specific purpose. Secondary research and desk research use data that already exists, such as published reports.",
+      "skills": [
+        "primary-research",
+        "market-research"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-070",
+      "subcategory": "mkt-research",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A brand wants to explore, in depth, why customers feel emotionally attached to it. Which method fits best?",
+      "context": "",
+      "options": [
+        "A short multiple-choice poll",
+        "Analysing website bounce rates",
+        "Counting units sold per week",
+        "In-depth interviews"
+      ],
+      "correct": 3,
+      "explanation": "Exploring motives and feelings calls for qualitative methods that allow open discussion, such as in-depth interviews. Polls and counts show what people do or choose, not why.",
+      "skills": [
+        "qualitative-research",
+        "interviews"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-071",
+      "subcategory": "mkt-research",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Why do researchers prefer a probability (random) sample over a convenience sample when they want to generalise to a population?",
+      "context": "",
+      "options": [
+        "Every member has a known chance of selection, which reduces selection bias",
+        "It guarantees a perfect response rate from every selected person",
+        "It removes the need for a questionnaire or any other instrument",
+        "It is always cheaper and quicker to collect than other methods"
+      ],
+      "correct": 0,
+      "explanation": "Random selection gives each population member a known chance of inclusion, so results can be generalised with a measurable margin of error. It does not guarantee responses, replace the questionnaire or reduce cost.",
+      "skills": [
+        "sampling",
+        "probability-sampling"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-072",
+      "subcategory": "mkt-research",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which survey question is best worded for measuring satisfaction?",
+      "context": "",
+      "options": [
+        "How satisfied are you with our fast and reliable delivery? (Very dissatisfied to Very satisfied)",
+        "How satisfied are you with our delivery speed and packaging? (Very dissatisfied to Very satisfied)",
+        "How satisfied are you with our delivery speed? (Very dissatisfied to Very satisfied)",
+        "Don't you agree our delivery is excellent? (Strongly disagree to Strongly agree)"
+      ],
+      "correct": 2,
+      "explanation": "The best question is neutral and covers one topic with a balanced scale. The others contain leading wording, mix two topics in one question, or push respondents toward agreement.",
+      "skills": [
+        "survey-design",
+        "question-wording"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-073",
+      "subcategory": "mkt-research",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A retailer surveys only shoppers who visit its flagship store on Saturday mornings to estimate demand among all its customers. What is the main weakness?",
+      "context": "",
+      "options": [
+        "The sample is too accurate to be useful",
+        "Surveys cannot be run in stores",
+        "Sampling bias: the sample is unlikely to represent all customers",
+        "The questionnaire will be too long"
+      ],
+      "correct": 2,
+      "explanation": "Customers who shop at one place and time may differ from online, weekday or other-store customers, so results cannot be generalised. Representativeness matters more than convenience.",
+      "skills": [
+        "sampling-bias",
+        "survey-design"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-074",
+      "subcategory": "mkt-research",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A survey was emailed to 1,250 customers and 300 completed it. What was the response rate?",
+      "context": "",
+      "options": [
+        "24%",
+        "30%",
+        "4.2%",
+        "76%"
+      ],
+      "correct": 0,
+      "explanation": "Response rate = completed / invited = 300 / 1,250 = 0.24, or 24%. The figure 76% is the share who did not respond, and 4.2 comes from dividing the wrong way round.",
+      "skills": [
+        "response-rate",
+        "calculation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-075",
+      "subcategory": "mkt-research",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "Which research step best fills the gap first?",
+      "context": "A cafe chain's lunch sales fell 15% over six months. It has sales data by branch and 40,000 loyalty-card transactions showing fewer visits from many regular customers. It has no information on why those customers visit less.",
+      "options": [
+        "More analysis of the same loyalty data, since it will reveal motives",
+        "A price cut across all branches without further research",
+        "A large survey with fixed answer choices written from assumptions",
+        "Exploratory qualitative research, such as interviews with lapsed regulars, to uncover reasons"
+      ],
+      "correct": 3,
+      "explanation": "Transaction data shows what changed but not why. Exploratory interviews reveal the reasons in customers' own words, and the findings can then be tested quantitatively. A fixed-choice survey built on guesses may miss the real causes.",
+      "skills": [
+        "research-design",
+        "qualitative-research",
+        "loyalty-data"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-076",
+      "subcategory": "mkt-research",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "A questionnaire gives almost identical scores each time it is used, but it measures something other than what the researcher intended. Which statement is correct?",
+      "context": "",
+      "options": [
+        "It is valid but not reliable",
+        "It is reliable but not valid",
+        "It is both reliable and valid, because consistent scores prove it measures the right thing",
+        "It is neither reliable nor valid"
+      ],
+      "correct": 1,
+      "explanation": "Reliability means consistent results, and validity means measuring what is intended. A measure can be consistently wrong, so reliability does not guarantee validity.",
+      "skills": [
+        "reliability",
+        "validity",
+        "research-quality"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-077",
+      "subcategory": "mkt-research",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "In a focus group, one participant keeps dominating while others stay silent. What should the moderator do?",
+      "context": "",
+      "options": [
+        "Let the dominant person continue, since they know the most",
+        "Politely thank the dominant participant, then invite quieter members to share by name",
+        "End the session immediately",
+        "Ask the dominant participant to answer on behalf of the group"
+      ],
+      "correct": 1,
+      "explanation": "A moderator is responsible for balanced participation. Acknowledging the vocal person and directly inviting others protects the range of views. Letting one voice stand in for the group undermines the method.",
+      "skills": [
+        "focus-groups",
+        "moderation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-078",
+      "subcategory": "mkt-research",
+      "difficulty": 2,
+      "kind": "interview",
+      "question": "A manager wants to launch a major product based only on eight customer interviews. How would you best respond?",
+      "context": "",
+      "options": [
+        "Agree, since eight interviews are plenty to prove that real market demand exists",
+        "Reject the interviews entirely, since qualitative findings are worthless to decision making",
+        "Replace them with interviews of eight different customers, then decide on the launch",
+        "Treat the interviews as exploratory insight and validate them with a larger quantitative sample before a major commitment"
+      ],
+      "correct": 3,
+      "explanation": "Small qualitative studies give rich ideas but cannot show how common an opinion is. Validating with a representative quantitative sample reduces the risk of a large launch decision, without discarding useful insight.",
+      "skills": [
+        "research-validation",
+        "qualitative-vs-quantitative"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-079",
+      "subcategory": "mkt-research",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is a typical limitation of secondary data?",
+      "context": "",
+      "options": [
+        "It may be out of date or not fit the specific research question",
+        "It always requires fieldwork in every case",
+        "It cannot be obtained without a sampling frame",
+        "It is always more expensive than primary data"
+      ],
+      "correct": 0,
+      "explanation": "Secondary data is already collected, so it is quick and cheap, but it may be old, defined differently or not designed for the current question.",
+      "skills": [
+        "secondary-research",
+        "data-quality"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-080",
+      "subcategory": "mkt-advertising",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A brand-new product category launches with ads that mainly explain what the product is and how it works. Which advertising objective is this?",
+      "context": "",
+      "options": [
+        "Persuade",
+        "Remind",
+        "Inform",
+        "Defend"
+      ],
+      "correct": 2,
+      "explanation": "Informative advertising builds awareness and explains a new offering, which is typical at launch. Persuasive ads build preference in competitive markets, and reminder ads keep an established brand in mind.",
+      "skills": [
+        "advertising-objectives"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-081",
+      "subcategory": "mkt-advertising",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which of these belongs to the promotion mix?",
+      "context": "",
+      "options": [
+        "Distribution channel selection",
+        "Product packaging design",
+        "Public relations",
+        "Setting list prices"
+      ],
+      "correct": 2,
+      "explanation": "The promotion mix includes advertising, sales promotion, public relations, personal selling and direct marketing. Distribution, packaging and pricing belong to Place, Product and Price.",
+      "skills": [
+        "promotion-mix",
+        "marketing-mix"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-082",
+      "subcategory": "mkt-advertising",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "An ad was shown 250,000 times and clicked 2,000 times. What is the click-through rate (CTR)?",
+      "context": "",
+      "options": [
+        "0.8%",
+        "8%",
+        "0.08%",
+        "12.5%"
+      ],
+      "correct": 0,
+      "explanation": "CTR = clicks / impressions = 2,000 / 250,000 = 0.008, or 0.8%. The figures 8% and 0.08% are decimal-place slips, and 12.5% comes from comparing clicks with a wrongly chosen base such as 16,000 impressions.",
+      "skills": [
+        "ctr",
+        "calculation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-083",
+      "subcategory": "mkt-advertising",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In media planning, what does \"reach\" measure?",
+      "context": "",
+      "options": [
+        "How many times the average person sees the message",
+        "The cost of showing the message 1,000 times",
+        "The share of viewers who then buy",
+        "The number or share of different people exposed to a message at least once"
+      ],
+      "correct": 3,
+      "explanation": "Reach counts distinct people exposed at least once, while frequency is how often they are exposed on average. Cost per thousand and purchase rates are separate measures.",
+      "skills": [
+        "reach-frequency",
+        "media-planning"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-084",
+      "subcategory": "mkt-advertising",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A neighbourhood bakery with a small budget wants more customers from within two kilometres. Which media choice is most efficient?",
+      "context": "",
+      "options": [
+        "National television advertising across all regions",
+        "Local channels such as local search listings, community boards and nearby leaflets",
+        "A front-page advertisement in a national newspaper",
+        "A global online display network reaching many countries"
+      ],
+      "correct": 1,
+      "explanation": "The audience is small and local, so channels that reach nearby people avoid paying for wasted reach elsewhere. National and global media cost far more per relevant person.",
+      "skills": [
+        "media-selection",
+        "local-marketing"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-085",
+      "subcategory": "mkt-advertising",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A campaign cost 20,000 in ad spend and generated 70,000 in revenue. The gross margin is 40% of revenue. What is the ROI on ad spend, calculated as (gross profit minus ad spend) / ad spend?",
+      "context": "",
+      "options": [
+        "250%",
+        "40%",
+        "350%",
+        "140%"
+      ],
+      "correct": 1,
+      "explanation": "Gross profit = 70,000 x 40% = 28,000. Profit after ad spend = 28,000 - 20,000 = 8,000. ROI = 8,000 / 20,000 = 40%. The figure 350% is ROAS (3.5) written as a percentage, 250% ignores margin, and 140% omits subtracting spend.",
+      "skills": [
+        "roi",
+        "roas",
+        "calculation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "mkt-086",
+      "subcategory": "mkt-advertising",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What should the marketer do with this claim?",
+      "context": "Draft ad copy for a supplement: \"Clinically proven to cure fatigue in 7 days!\" The only evidence is an internal survey of 30 customers who rated their own energy levels afterwards. There was no comparison group.",
+      "options": [
+        "Run it, since customers' survey answers prove the claim",
+        "Run it, with the word \"cure\" in smaller type",
+        "Run it, as ads may contain any claim that sounds persuasive",
+        "Not run the claim; rewrite it using only statements the evidence can substantiate"
+      ],
+      "correct": 3,
+      "explanation": "Advertisers must be able to substantiate factual and health claims. A small self-reported survey without a comparison cannot prove a cure or clinical proof. Truthful advertising means reducing the claim to what the evidence supports.",
+      "skills": [
+        "truthful-advertising",
+        "ethics",
+        "claims-substantiation"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-087",
+      "subcategory": "mkt-advertising",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which statement is a factual claim that an advertiser should be able to substantiate?",
+      "context": "",
+      "options": [
+        "Uses 30% less water than our previous model",
+        "The tastiest burger around",
+        "You'll love the feeling",
+        "A smarter way to live"
+      ],
+      "correct": 0,
+      "explanation": "A measurable comparison like \"30% less water\" is a factual claim and needs evidence. Subjective boasts and slogans (puffery) express opinion or image and are not read as verifiable facts.",
+      "skills": [
+        "truthful-advertising",
+        "puffery",
+        "ethics"
+      ],
+      "roles": [
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "mkt-088",
+      "subcategory": "mkt-advertising",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A company sells specialised software to procurement managers, a small and well-defined audience. Which media approach best fits?",
+      "context": "",
+      "options": [
+        "Broad prime-time television advertising to reach as many people as possible in the country",
+        "Mass billboard campaigns placed across the whole country on major roads",
+        "Targeted channels that reach those professionals, such as specialist publications and professional networks",
+        "Random leaflet drops in residential areas near the company's head office"
+      ],
+      "correct": 2,
+      "explanation": "When the audience is narrow, targeted media cut waste by reaching the right people. Mass media would pay to reach many people who will never buy.",
+      "skills": [
+        "media-selection",
+        "b2b-marketing"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-089",
+      "subcategory": "mkt-advertising",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "Your marketing budget is cut by 30%. In an interview, how would you decide what to cut?",
+      "context": "",
+      "options": [
+        "Cut every channel by exactly 30%, regardless of how each one has actually performed",
+        "Cut whatever is newest, to protect the older and more established campaigns",
+        "Rank activities by contribution to objectives using performance data, then protect the strongest",
+        "Cut research and measurement first, since they are not visible to customers"
+      ],
+      "correct": 2,
+      "explanation": "Budget cuts should be driven by evidence of which activities contribute most to goals. Across-the-board cuts or cutting measurement ignore performance, and the newest activity is not necessarily the weakest.",
+      "skills": [
+        "budgeting",
+        "prioritisation",
+        "roi"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "mkt-090",
+      "subcategory": "mkt-crm-analytics",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main aim of customer relationship management (CRM)?",
+      "context": "",
+      "options": [
+        "To manage and use customer interactions and data to build lasting, profitable relationships",
+        "To reduce production costs through bulk buying of raw materials",
+        "To replace all human customer contact with automated systems",
+        "To record and measure the working hours of customer-facing staff"
+      ],
+      "correct": 0,
+      "explanation": "CRM brings together customer data and interactions across the relationship so a firm can serve customers better and keep them longer. It is not a production, replacement-of-people or timekeeping tool.",
+      "skills": [
+        "crm",
+        "customer-retention"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "mkt-091",
+      "subcategory": "mkt-crm-analytics",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A website had 4,800 visits and 192 orders. What was the conversion rate?",
+      "context": "",
+      "options": [
+        "0.4%",
+        "25%",
+        "40%",
+        "4%"
+      ],
+      "correct": 3,
+      "explanation": "Conversion rate = orders / visits = 192 / 4,800 = 0.04, or 4%. The figure 25 is visits per order, and 0.4% and 40% are decimal slips.",
+      "skills": [
+        "conversion-rate",
+        "calculation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-092",
+      "subcategory": "mkt-crm-analytics",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Why do many firms invest in retention as well as acquisition?",
+      "context": "",
+      "options": [
+        "Existing customers never need any further marketing contact once they have made a purchase",
+        "Keeping existing customers typically costs less than winning new ones, and loyal customers tend to buy more over time",
+        "Existing customers always pay higher prices than newly acquired customers do",
+        "Retention figures are easier to inflate in management reports than acquisition figures"
+      ],
+      "correct": 1,
+      "explanation": "Customers already familiar with the firm usually need less persuasion and can generate repeat revenue and referrals, so retention often has a strong return. They still need relevant communication, and price premiums are not guaranteed.",
+      "skills": [
+        "retention",
+        "crm"
+      ],
+      "roles": [
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-093",
+      "subcategory": "mkt-crm-analytics",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A customer places 4 orders a year at an average of 50 each and stays for 3 years. Gross margin is 30%. What is the simple customer lifetime value in gross profit, ignoring discounting?",
+      "context": "",
+      "options": [
+        "600",
+        "180",
+        "60",
+        "45"
+      ],
+      "correct": 1,
+      "explanation": "Lifetime revenue = 4 x 50 x 3 = 600. Gross profit = 600 x 30% = 180. The figure 600 is revenue not profit, 60 is one year of gross profit, and 45 omits order frequency.",
+      "skills": [
+        "customer-lifetime-value",
+        "calculation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "mkt-094",
+      "subcategory": "mkt-crm-analytics",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A shop's analytics show high traffic and many items added to baskets, but few completed checkouts. Where should the team investigate first?",
+      "context": "",
+      "options": [
+        "The design of the brand's logo and the colour palette used across the whole website",
+        "The top-of-funnel ad targeting, since the website traffic is clearly too poor",
+        "The quality of product photography on the category pages of the shop",
+        "The checkout process, for friction such as unexpected costs, forced sign-up or payment problems"
+      ],
+      "correct": 3,
+      "explanation": "Traffic and add-to-basket rates are healthy, so the drop-off is between basket and purchase. The checkout is where friction such as hidden fees or complicated forms typically causes abandonment.",
+      "skills": [
+        "funnel-analysis",
+        "conversion"
+      ],
+      "roles": [
+        "marketing-executive",
+        "ui-ux-designer",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "mkt-095",
+      "subcategory": "mkt-crm-analytics",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which setup is a valid A/B test of two email subject lines?",
+      "context": "",
+      "options": [
+        "Randomly split a similar audience, send both at the same time, and change only the subject line",
+        "Send version A to existing customers and version B to new subscribers",
+        "Send A on Monday and B on Friday to the whole list",
+        "Change the subject line and the offer in version B"
+      ],
+      "correct": 0,
+      "explanation": "A valid test randomises the audience, keeps timing and everything else identical, and varies one element so any difference can be attributed to it. The other designs mix audience, timing or several changes.",
+      "skills": [
+        "ab-testing",
+        "email-marketing"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "key": "mkt-096",
+      "subcategory": "mkt-crm-analytics",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "After two days of an A/B test, variant B has 43 conversions and variant A has 40, from 2,000 visitors each. A colleague wants to stop and declare B the winner. What is the best response?",
+      "context": "",
+      "options": [
+        "Declare B the winner immediately, because its number is higher",
+        "Declare A the winner, because it ran for the first day",
+        "Keep running until the planned sample size is reached, since the gap may be chance",
+        "Discard the test and decide never to run tests again"
+      ],
+      "correct": 2,
+      "explanation": "A difference of three conversions is small, and early results fluctuate by chance. Deciding a test length in advance and not stopping at the first lead avoids false conclusions.",
+      "skills": [
+        "ab-testing",
+        "statistical-thinking"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "mkt-097",
+      "subcategory": "mkt-crm-analytics",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Under a last-click attribution model, which touchpoint receives the credit for a sale?",
+      "context": "",
+      "options": [
+        "The first interaction the customer ever had",
+        "All interactions equally",
+        "The final interaction before the purchase",
+        "The most expensive interaction"
+      ],
+      "correct": 2,
+      "explanation": "Last-click gives 100% of the credit to the final touchpoint, ignoring earlier ones. First-click and linear models distribute credit differently.",
+      "skills": [
+        "attribution",
+        "analytics"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "mkt-098",
+      "subcategory": "mkt-crm-analytics",
+      "difficulty": 3,
+      "kind": "case",
+      "question": "What is the best response to the manager's proposal?",
+      "context": "Typical customer journey: social ad, then blog article, then email click, then purchase. A last-click report credits email with all sales and shows zero conversions for social ads. A manager proposes cutting the social ad budget immediately.",
+      "options": [
+        "Recognise that last-click hides earlier touchpoints; check assisted conversions before cutting social ads",
+        "Cut social ads immediately, because they show no conversions at all in the report",
+        "Move the whole budget to email, since it receives all of the credit in the report",
+        "Stop reporting on attribution altogether to avoid further confusion in meetings"
+      ],
+      "correct": 0,
+      "explanation": "Last-click credits only the final step, so channels that start journeys look worthless. Looking at assisted conversions or running a holdout test shows their real contribution before a costly decision.",
+      "skills": [
+        "attribution",
+        "channel-analysis",
+        "testing"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "mkt-099",
+      "subcategory": "mkt-crm-analytics",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In RFM analysis of customers, what does the \"R\" stand for?",
+      "context": "",
+      "options": [
+        "Revenue: the total income earned from a customer",
+        "Retention: how long a customer has stayed subscribed",
+        "Reach: how many people have seen the brand's messages",
+        "Recency: how recently a customer purchased"
+      ],
+      "correct": 3,
+      "explanation": "RFM scores customers on Recency, Frequency and Monetary value of purchases. It helps identify best customers and those at risk of lapsing.",
+      "skills": [
+        "rfm",
+        "customer-segmentation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "mkt-100",
+      "subcategory": "mkt-crm-analytics",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A subscription service began the month with 2,000 customers and lost 100 during the month. What was the monthly churn rate?",
+      "context": "",
+      "options": [
+        "0.5%",
+        "5%",
+        "20%",
+        "95%"
+      ],
+      "correct": 1,
+      "explanation": "Churn rate = customers lost / customers at the start = 100 / 2,000 = 5%. The figure 95% is the retention rate, and 0.5% and 20% are decimal slips or inversions.",
+      "skills": [
+        "churn-rate",
+        "calculation"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-intelligence-analyst"
+      ]
+    }
+  ]
+}

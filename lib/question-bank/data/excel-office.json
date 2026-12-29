@@ -1,0 +1,2874 @@
+{
+  "category": "excel-office",
+  "questions": [
+    {
+      "key": "exc-001",
+      "subcategory": "excel-basics",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "How does Excel recognise that a cell entry should be calculated as a formula?",
+      "context": "",
+      "options": [
+        "It is enclosed in quotation marks",
+        "It is entered only through the Formulas tab",
+        "It starts with an equals sign (=)",
+        "It contains at least one number"
+      ],
+      "correct": 2,
+      "explanation": "Typing = at the start tells Excel to evaluate what follows. Text in quotation marks is just a text string, and a number on its own is a constant, not a formula.",
+      "skills": [
+        "formulas",
+        "excel-basics"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-002",
+      "subcategory": "excel-basics",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which address refers to the cell where column C meets row 7?",
+      "context": "",
+      "options": [
+        "7C",
+        "C:7",
+        "R7",
+        "C7"
+      ],
+      "correct": 3,
+      "explanation": "Excel cell addresses give the column letter first and then the row number, so column C and row 7 is C7.",
+      "skills": [
+        "cell-references",
+        "excel-basics"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-003",
+      "subcategory": "excel-basics",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the difference between a workbook and a worksheet in Excel?",
+      "context": "",
+      "options": [
+        "A worksheet is the whole file; a workbook is one tab inside it",
+        "A workbook is the whole file; a worksheet is one tab inside it",
+        "A workbook holds only formulas; a worksheet holds only text",
+        "They are two names for exactly the same thing"
+      ],
+      "correct": 1,
+      "explanation": "A workbook is the Excel file (for example Budget.xlsx). It contains one or more worksheets, which are the individual tabs shown at the bottom of the window.",
+      "skills": [
+        "workbook",
+        "worksheet",
+        "excel-basics"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-004",
+      "subcategory": "excel-basics",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "You type Jan in a cell and drag the fill handle across the next five cells. What typically happens?",
+      "context": "",
+      "options": [
+        "Excel continues the series: Feb, Mar, Apr, May, Jun",
+        "Jan is copied unchanged into all five cells",
+        "Excel fills the numbers 1 to 5",
+        "Excel shows a #REF! error"
+      ],
+      "correct": 0,
+      "explanation": "AutoFill recognises built-in lists such as month names and continues them. To copy the same value instead, hold Ctrl while dragging or choose Copy Cells from the AutoFill Options button.",
+      "skills": [
+        "autofill",
+        "fill-handle"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-005",
+      "subcategory": "excel-basics",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "A cell holding the number 4582300 shows ##### after the column was made narrower. What is the simplest fix?",
+      "context": "",
+      "options": [
+        "Retype the number as text",
+        "Delete the cell and enter the number again",
+        "Widen the column, for example by double-clicking its right border",
+        "Convert the number into a formula"
+      ],
+      "correct": 2,
+      "explanation": "##### means the column is too narrow to display the formatted number. The value itself is intact; widening the column (or auto-fitting it) shows it again.",
+      "skills": [
+        "column-width",
+        "excel-basics"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-006",
+      "subcategory": "excel-basics",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "A long sales list has its headings in row 1. Which feature keeps the headings visible while you scroll down the list?",
+      "context": "",
+      "options": [
+        "Page Break Preview",
+        "Protect Sheet",
+        "Group Rows",
+        "Freeze Panes (Freeze Top Row)"
+      ],
+      "correct": 3,
+      "explanation": "Freeze Panes locks the chosen rows or columns in place so headings stay on screen as you scroll. Protect Sheet restricts editing and Group Rows collapses rows.",
+      "skills": [
+        "freeze-panes",
+        "navigation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-007",
+      "subcategory": "excel-basics",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which keyboard shortcut jumps from the active cell to the last cell of the continuous block of data below it?",
+      "context": "",
+      "options": [
+        "Shift+Down Arrow",
+        "Alt+Down Arrow",
+        "Ctrl+Down Arrow",
+        "Page Down"
+      ],
+      "correct": 2,
+      "explanation": "Ctrl+Arrow moves to the edge of the current data region. Shift+Down extends the selection one row, Alt+Down opens a drop-down list, and Page Down scrolls by one screen.",
+      "skills": [
+        "keyboard-shortcuts",
+        "navigation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "data-analyst",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-008",
+      "subcategory": "excel-basics",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Cell B10 on Sheet1 holds =SUM(B2:B9). You must put its current value on a Report sheet, and Sheet1 will be deleted next week. Which method keeps the figure?",
+      "context": "",
+      "options": [
+        "Copy and paste normally with Ctrl+V",
+        "Use Paste Link so it points to Sheet1",
+        "Copy, then Paste Special > Values on the Report sheet",
+        "Copy the cell and use Format Painter"
+      ],
+      "correct": 2,
+      "explanation": "Paste Values stores the number only. A normal paste copies the formula, which would add up different cells on the Report sheet, and a linked cell would show #REF! once Sheet1 is deleted.",
+      "skills": [
+        "paste-special",
+        "values"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "financial-analyst",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-009",
+      "subcategory": "excel-basics",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Cell A1 contains 12 and B1 contains 3. What does =A1/B1+2*3 return?",
+      "context": "A1: 12 | B1: 3",
+      "options": [
+        "10",
+        "18",
+        "7.2",
+        "1.33"
+      ],
+      "correct": 0,
+      "explanation": "Excel applies multiplication and division before addition: 12/3 = 4 and 2*3 = 6, so 4 + 6 = 10. The result 18 comes from wrongly working left to right.",
+      "skills": [
+        "order-of-operations",
+        "formulas"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "business-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "exc-010",
+      "subcategory": "excel-basics",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "A colleague changes an input cell, but every total in the workbook stays the same until she presses F9. What setting is the most likely cause?",
+      "context": "",
+      "options": [
+        "Calculation is set to Manual",
+        "The worksheet is protected",
+        "Freeze Panes is switched on",
+        "The file was saved in read-only mode"
+      ],
+      "correct": 0,
+      "explanation": "With Calculation Options set to Manual, formulas recalculate only when requested (F9). Setting it back to Automatic on the Formulas tab fixes the behaviour.",
+      "skills": [
+        "calculation-options",
+        "troubleshooting"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-011",
+      "subcategory": "excel-basics",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A cell shows the text =SUM(B2:B6) instead of a total, because the cell is formatted as Text. Which action fixes it?",
+      "context": "",
+      "options": [
+        "Press F9 to force Excel to recalculate the sheet",
+        "Wrap the formula in the VALUE function and press Enter",
+        "Change the format to General, then re-enter the formula (F2, then Enter)",
+        "Widen the column so the full result can appear"
+      ],
+      "correct": 2,
+      "explanation": "A cell formatted as Text stores what you type as text, including formulas. Changing the format alone does not convert existing text, so the entry must be re-entered after the format is changed.",
+      "skills": [
+        "text-format",
+        "troubleshooting"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "data-analyst",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-012",
+      "subcategory": "excel-formulas",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "Cells A1:A4 contain 8, 12, 20 and 40. What does =AVERAGE(A1:A4) return?",
+      "context": "A1: 8 | A2: 12 | A3: 20 | A4: 40",
+      "options": [
+        "20",
+        "80",
+        "16",
+        "10"
+      ],
+      "correct": 0,
+      "explanation": "The sum is 8 + 12 + 20 + 40 = 80, and 80 divided by 4 values is 20. The figure 16 is the median, and 80 is just the total.",
+      "skills": [
+        "average",
+        "sum"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "business-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "exc-013",
+      "subcategory": "excel-formulas",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "Cell B2 contains 50. What does =IF(B2>=50,\"Pass\",\"Fail\") return?",
+      "context": "B2: 50",
+      "options": [
+        "Pass",
+        "Fail",
+        "TRUE",
+        "#NAME?"
+      ],
+      "correct": 0,
+      "explanation": "The test B2>=50 is TRUE because 50 equals the threshold, so the IF returns its second argument, the text Pass.",
+      "skills": [
+        "if-function",
+        "logical-test"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "business-analyst",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "exc-014",
+      "subcategory": "excel-formulas",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A1 contains 60. What does =IF(A1>=80,\"A\",IF(A1>=60,\"B\",\"C\")) return?",
+      "context": "A1: 60",
+      "options": [
+        "A",
+        "C",
+        "#VALUE!",
+        "B"
+      ],
+      "correct": 3,
+      "explanation": "The first test (60>=80) is FALSE, so Excel evaluates the nested IF. There 60>=60 is TRUE, giving B.",
+      "skills": [
+        "nested-if",
+        "if-function"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "business-analyst",
+        "finance-officer",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "exc-015",
+      "subcategory": "excel-formulas",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Cell C2 contains =B2*E1, where E1 holds a tax rate. C2 is copied down to C3. What does C3 contain, and what is the problem?",
+      "context": "",
+      "options": [
+        "=B3*E2; the rate reference moved down to an empty cell",
+        "=B3*E1; nothing is wrong",
+        "=B2*E1; the formula did not copy",
+        "=B3*$E$1; Excel locked the rate automatically"
+      ],
+      "correct": 0,
+      "explanation": "Relative references shift when copied. To keep pointing at the rate cell the formula should use an absolute reference, =B2*$E$1.",
+      "skills": [
+        "absolute-reference",
+        "relative-reference"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "tax-associate",
+        "financial-analyst",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-016",
+      "subcategory": "excel-formulas",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A1 contains INV-2045-A. What does =MID(A1,5,4) return?",
+      "context": "A1: INV-2045-A",
+      "options": [
+        "-204",
+        "2045",
+        "045-",
+        "45-A"
+      ],
+      "correct": 1,
+      "explanation": "MID(text, start, length) starts at character 5, which is the 2 after the hyphen, and takes 4 characters: 2045. Character 4 is the hyphen, which gives -204.",
+      "skills": [
+        "mid",
+        "text-functions"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate",
+        "data-analyst",
+        "operations-executive",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-017",
+      "subcategory": "excel-formulas",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Cell A1 holds the date 31 January 2025. What date does =A1+30 return?",
+      "context": "A1: 31-Jan-2025",
+      "options": [
+        "1 March 2025",
+        "28 February 2025",
+        "3 March 2025",
+        "2 March 2025"
+      ],
+      "correct": 3,
+      "explanation": "Dates are serial numbers, so adding 30 adds 30 days. 31 January plus 28 days is 28 February 2025 (not a leap year), plus 1 is 1 March, plus 2 is 2 March.",
+      "skills": [
+        "dates",
+        "date-arithmetic"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "hr-officer",
+        "project-coordinator",
+        "operations-executive",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-018",
+      "subcategory": "excel-formulas",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "What does =ROUND(1234.567,-2) return?",
+      "context": "",
+      "options": [
+        "1234.57",
+        "1230",
+        "1300",
+        "1200"
+      ],
+      "correct": 3,
+      "explanation": "A negative digits argument rounds to the left of the decimal point. -2 rounds to the nearest hundred, and 1234.567 is closest to 1200.",
+      "skills": [
+        "round",
+        "rounding"
+      ],
+      "roles": [
+        "financial-analyst",
+        "accounts-assistant",
+        "finance-officer",
+        "bookkeeper",
+        "tax-associate",
+        "data-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-019",
+      "subcategory": "excel-formulas",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "B2 holds a first name and C2 holds a last name. Which formula returns the full name with a space between the two?",
+      "context": "",
+      "options": [
+        "=B2+C2 (adds the two cells)",
+        "=B2&C2 (joins them with no space)",
+        "=SUM(B2:C2) (totals the two cells)",
+        "=B2&\" \"&C2 (joins the names with a space)"
+      ],
+      "correct": 3,
+      "explanation": "The ampersand joins text, and \" \" adds the space. The + operator tries arithmetic and returns #VALUE! on names, =B2&C2 gives no space, and SUM ignores text.",
+      "skills": [
+        "concatenate",
+        "text-functions"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "project-coordinator",
+        "business-analyst",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "exc-020",
+      "subcategory": "excel-formulas",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "A1 holds 10, A2 holds the text 5 (entered as text and left-aligned) and A3 holds 7. What do =SUM(A1:A3) and =A1+A2+A3 return?",
+      "context": "A1: 10 | A2: 5 (text) | A3: 7",
+      "options": [
+        "22 and 22",
+        "17 and 22",
+        "17 and #VALUE!",
+        "22 and 17"
+      ],
+      "correct": 1,
+      "explanation": "SUM ignores text stored in cells of a range, so it returns 17. The + operator converts the text 5 to a number, so the second formula returns 22. This difference hides text-number problems.",
+      "skills": [
+        "sum",
+        "text-numbers",
+        "troubleshooting"
+      ],
+      "roles": [
+        "financial-analyst",
+        "accounts-assistant",
+        "finance-officer",
+        "data-analyst",
+        "audit-associate",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-021",
+      "subcategory": "excel-formulas",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A colleague wraps every formula in a model in IFERROR(...,0). What is the main risk?",
+      "context": "",
+      "options": [
+        "IFERROR makes every formula calculate twice as slowly",
+        "IFERROR only works when the result is text",
+        "Real errors such as broken references become silent zeros that look genuine",
+        "IFERROR converts formulas into fixed values"
+      ],
+      "correct": 2,
+      "explanation": "IFERROR hides every error, including ones that signal real problems like a wrong lookup or deleted cell. Use it on specific formulas where an error is expected and handle it deliberately.",
+      "skills": [
+        "iferror",
+        "error-handling"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "finance-officer",
+        "audit-associate",
+        "business-analyst",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "exc-022",
+      "subcategory": "excel-formulas",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "B2 holds 250 and C2 holds the text yes in lowercase. What does =IF(AND(B2>100,C2=\"Yes\"),B2*0.1,0) return?",
+      "context": "B2: 250 | C2: yes",
+      "options": [
+        "0",
+        "250",
+        "25",
+        "#VALUE!"
+      ],
+      "correct": 2,
+      "explanation": "The = comparison in Excel is not case-sensitive, so yes equals Yes and both conditions are TRUE. The result is 250 x 0.1 = 25. Believing the test is case-sensitive leads to 0.",
+      "skills": [
+        "and",
+        "if-function",
+        "case-sensitivity"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-023",
+      "subcategory": "excel-formulas",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "Cell C3 contains =$A3*B$1. It is copied to D5, one column right and two rows down. What formula does D5 contain?",
+      "context": "",
+      "options": [
+        "=$A3*C$1",
+        "=$A5*C$3",
+        "=$A5*C$1",
+        "=B5*C1"
+      ],
+      "correct": 2,
+      "explanation": "In the mixed reference $A3 the column is locked and the row moves, giving $A5. In B$1 the row is locked and the column moves, giving C$1.",
+      "skills": [
+        "mixed-reference",
+        "relative-reference"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "finance-officer",
+        "business-analyst",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "exc-024",
+      "subcategory": "excel-lookup",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In =VLOOKUP(A2,F2:H20,3,FALSE), what does the number 3 specify?",
+      "context": "",
+      "options": [
+        "The third row of the table range",
+        "The number of matches to return",
+        "The column of A2 that is searched",
+        "The column of the table range that holds the value to return"
+      ],
+      "correct": 3,
+      "explanation": "The column index counts from the left of the table range: 3 means the third column, here column H. The search itself always uses the first column of the range.",
+      "skills": [
+        "vlookup",
+        "column-index"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "supply-chain-assistant",
+        "business-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "exc-025",
+      "subcategory": "excel-lookup",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What does the final argument FALSE (or 0) do in a VLOOKUP formula?",
+      "context": "",
+      "options": [
+        "Requires an exact match and returns #N/A if none is found",
+        "Hides any error the formula produces",
+        "Sorts the lookup table first",
+        "Allows the nearest smaller value to be used"
+      ],
+      "correct": 0,
+      "explanation": "The range_lookup argument controls match type. FALSE means exact match. TRUE (or omitted) means approximate match, which needs a table sorted ascending.",
+      "skills": [
+        "vlookup",
+        "exact-match"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "supply-chain-assistant",
+        "business-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "exc-026",
+      "subcategory": "excel-lookup",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Month names run across B1:M1 with totals in B2:M2. Which function is designed to look up a month in a horizontal layout like this?",
+      "context": "B1:M1 months | B2:M2 totals",
+      "options": [
+        "HLOOKUP",
+        "VLOOKUP",
+        "COUNTIF",
+        "CONCAT"
+      ],
+      "correct": 0,
+      "explanation": "HLOOKUP searches the top row of a table and returns a value from a row below it, while VLOOKUP searches the first column of a vertical table.",
+      "skills": [
+        "hlookup",
+        "lookup"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "operations-executive",
+        "business-analyst",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "exc-027",
+      "subcategory": "excel-lookup",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Employee IDs are in column C and names in column B. Using a classic formula (no Excel 365 functions), which finds the name for the ID typed in H1?",
+      "context": "",
+      "options": [
+        "=VLOOKUP(H1,B:C,2,FALSE)",
+        "=INDEX(B:B,MATCH(H1,C:C,0))",
+        "=HLOOKUP(H1,B:C,2,FALSE)",
+        "=MATCH(B:B,H1,0)"
+      ],
+      "correct": 1,
+      "explanation": "VLOOKUP cannot return a column to the left of the search column. INDEX-MATCH finds the ID position in column C and returns the name from the same row in column B.",
+      "skills": [
+        "index-match",
+        "vlookup-limits"
+      ],
+      "roles": [
+        "hr-officer",
+        "accounts-assistant",
+        "finance-officer",
+        "business-analyst",
+        "data-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-028",
+      "subcategory": "excel-lookup",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "Commission rates are stored in an ascending table. What does the formula below return?",
+      "context": "Table A2:B5 (A1 Sales from | B1 Rate): 0 | 2% ; 10000 | 4% ; 25000 | 6% ; 50000 | 8%\nFormula: =VLOOKUP(30000,A2:B5,2,TRUE)",
+      "options": [
+        "4%",
+        "6%",
+        "8%",
+        "#N/A"
+      ],
+      "correct": 1,
+      "explanation": "With approximate match, VLOOKUP returns the row for the largest value that is less than or equal to the lookup value. The largest threshold not above 30000 is 25000, so the rate is 6%.",
+      "skills": [
+        "vlookup",
+        "approximate-match"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "business-analyst",
+        "data-analyst",
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "exc-029",
+      "subcategory": "excel-lookup",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Product code P-204 exists in the price list, yet =VLOOKUP(A2,Prices!A:B,2,FALSE) returns #N/A. A2 was pasted from an email. What is the most likely cause and fix?",
+      "context": "",
+      "options": [
+        "A2 has a hidden trailing space; clean it with TRIM",
+        "VLOOKUP cannot look up values on another sheet",
+        "The last argument should be TRUE for text codes",
+        "The column index must be 0 for a full-column range"
+      ],
+      "correct": 0,
+      "explanation": "Text pasted from emails or web pages often carries extra spaces, so the value does not equal the list entry. TRIM(A2) removes them. VLOOKUP works across sheets, and TRUE would allow wrong approximate matches.",
+      "skills": [
+        "vlookup",
+        "n-a-error",
+        "trim"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "supply-chain-assistant",
+        "operations-executive",
+        "data-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-030",
+      "subcategory": "excel-lookup",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A2:A6 hold the codes P10, P11, P12, P13 and P14, and B2:B6 hold 5, 8, 21, 3 and 9. What does =INDEX(B2:B6,MATCH(\"P12\",A2:A6,0)) return?",
+      "context": "A2:A6: P10, P11, P12, P13, P14 | B2:B6: 5, 8, 21, 3, 9",
+      "options": [
+        "3",
+        "8",
+        "21",
+        "#N/A"
+      ],
+      "correct": 2,
+      "explanation": "MATCH finds P12 in the third position of A2:A6, returning 3. INDEX then returns the third value of B2:B6, which is 21. The value 3 is only the MATCH position.",
+      "skills": [
+        "index-match",
+        "match"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "financial-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-031",
+      "subcategory": "excel-lookup",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "In a workbook where columns are sometimes inserted into the price table, why is INDEX-MATCH usually safer than VLOOKUP?",
+      "context": "",
+      "options": [
+        "It is the only lookup that can find exact matches",
+        "It can be copied down but VLOOKUP cannot",
+        "It ignores blank rows in the table",
+        "It refers to the return column directly, so insertions do not shift the result"
+      ],
+      "correct": 3,
+      "explanation": "VLOOKUP's column index is a typed number that does not adjust when columns are inserted, so it can silently return the wrong column. INDEX uses a real range reference that moves with the sheet.",
+      "skills": [
+        "index-match",
+        "vlookup",
+        "column-index"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "exc-032",
+      "subcategory": "excel-lookup",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "In Excel 365, which XLOOKUP argument lets you display Not found in place of #N/A when there is no match?",
+      "context": "",
+      "options": [
+        "The third argument, return_array",
+        "The fourth argument, if_not_found",
+        "The fifth argument, match_mode",
+        "The second argument, lookup_array"
+      ],
+      "correct": 1,
+      "explanation": "XLOOKUP's syntax is XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode]). The optional fourth argument supplies the text or value to show when nothing matches.",
+      "skills": [
+        "xlookup",
+        "if-not-found",
+        "excel-365"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "finance-officer",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "exc-033",
+      "subcategory": "excel-lookup",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "What does the VLOOKUP below return, and why?",
+      "context": "A1 OrderID | B1 Amount\nA2 101 | B2 50\nA3 102 | B3 70\nA4 103 | B4 20\nA5 101 | B5 80\nFormula: =VLOOKUP(101,A2:B5,2,FALSE)",
+      "options": [
+        "130, because it adds all matches",
+        "80, because it returns the last match",
+        "#N/A, because duplicates cause an error",
+        "50, because it returns the first match it finds"
+      ],
+      "correct": 3,
+      "explanation": "VLOOKUP stops at the first row that matches, so 101 returns 50 from row 2 and ignores the later duplicate. To total all matches, use SUMIF instead.",
+      "skills": [
+        "vlookup",
+        "duplicates"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate",
+        "data-analyst",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-034",
+      "subcategory": "excel-lookup",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "In Excel 365 you need the price for the Region in F1 and the Product in F2, from Region A2:A9, Product B2:B9 and Price C2:C9 (each Region-Product pair is unique). Which formula works?",
+      "context": "",
+      "options": [
+        "=XLOOKUP(F1,A2:B9,C2:C9)",
+        "=VLOOKUP(F1,F2,A2:C9,3,FALSE)",
+        "=XLOOKUP(F1&F2,A2:A9&B2:B9,C2:C9)",
+        "=INDEX(C2:C9,MATCH(F1,A2:A9,0))"
+      ],
+      "correct": 2,
+      "explanation": "Joining the two criteria and the two columns creates a single combined key to search. A two-column lookup array is invalid, VLOOKUP takes one lookup value, and the last formula matches only the first row for the region.",
+      "skills": [
+        "xlookup",
+        "multiple-criteria",
+        "excel-365"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-intelligence-analyst",
+        "financial-analyst",
+        "business-analyst",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "exc-035",
+      "subcategory": "excel-conditional-counting",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A range holds 5 numbers, 3 text entries and 2 empty cells. What do COUNTA and COUNT return for the whole range?",
+      "context": "",
+      "options": [
+        "COUNTA returns 10 and COUNT returns 5",
+        "COUNTA returns 8 and COUNT returns 5",
+        "COUNTA returns 5 and COUNT returns 8",
+        "COUNTA returns 8 and COUNT returns 3"
+      ],
+      "correct": 1,
+      "explanation": "COUNTA counts every non-empty cell (5 + 3 = 8). COUNT counts only cells containing numbers (5). Neither counts empty cells.",
+      "skills": [
+        "counta",
+        "count"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "business-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "exc-036",
+      "subcategory": "excel-conditional-counting",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "How many invoices does =COUNTIF(B2:B9,\"Paid\") count?",
+      "context": "B2:B9: Paid, Open, Paid, Paid, Open, Void, Paid, Open",
+      "options": [
+        "3",
+        "8",
+        "5",
+        "4"
+      ],
+      "correct": 3,
+      "explanation": "COUNTIF counts the cells equal to Paid. Paid appears in positions 1, 3, 4 and 7, so the result is 4.",
+      "skills": [
+        "countif"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate",
+        "finance-officer",
+        "operations-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "exc-037",
+      "subcategory": "excel-conditional-counting",
+      "difficulty": 1,
+      "kind": "case",
+      "question": "What does the SUMIF formula below return for this sales list?",
+      "context": "A1 Region | B1 Sales\nA2 East | 120\nA3 West | 80\nA4 East | 200\nA5 North | 50\nA6 West | 90\nA7 East | 30\nFormula: =SUMIF(A2:A7,\"East\",B2:B7)",
+      "options": [
+        "570",
+        "120",
+        "350",
+        "3"
+      ],
+      "correct": 2,
+      "explanation": "SUMIF adds the Sales values in the rows where Region is East: 120 + 200 + 30 = 350. The figure 570 is the sum of all rows, and 3 is how many East rows exist.",
+      "skills": [
+        "sumif",
+        "conditional-sum"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "financial-analyst",
+        "operations-executive",
+        "business-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "exc-038",
+      "subcategory": "excel-conditional-counting",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Using the table below, what does =COUNTIFS(A2:A7,\"East\",B2:B7,\">50\") return?",
+      "context": "A2:A7 Region: East, West, East, North, West, East\nB2:B7 Sales: 120, 80, 200, 50, 90, 30",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "correct": 1,
+      "explanation": "COUNTIFS needs both conditions to be true on the same row. East rows with sales above 50 are 120 and 200; the 30 fails. So the answer is 2.",
+      "skills": [
+        "countifs"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "data-analyst",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-039",
+      "subcategory": "excel-conditional-counting",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which formula correctly counts the values in B2:B7 that are greater than the number held in cell E1?",
+      "context": "",
+      "options": [
+        "=COUNTIF(B2:B7,\">\"&E1)",
+        "=SUMIF(B2:B7,\">\"&E1)",
+        "=COUNT(B2:B7>E1)",
+        "=COUNTIF(\">\"&E1,B2:B7)"
+      ],
+      "correct": 0,
+      "explanation": "To use a cell value in a criterion, join the operator text and the reference with &. SUMIF with the same criterion adds the matching values instead of counting them, and the argument order is range first, then criteria.",
+      "skills": [
+        "countif",
+        "criteria"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "data-analyst",
+        "business-analyst",
+        "operations-executive",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "exc-040",
+      "subcategory": "excel-conditional-counting",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "What does =COUNTIF(A2:A6,\"Smith*\") return?",
+      "context": "A2:A6: Smith Ltd, Smithson, Jones, SMITH & Co, Blacksmith",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 1,
+      "explanation": "The asterisk matches any characters after Smith, and COUNTIF is not case-sensitive. Smith Ltd, Smithson and SMITH & Co start with Smith. Blacksmith does not start with it.",
+      "skills": [
+        "countif",
+        "wildcards"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "data-analyst",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-041",
+      "subcategory": "excel-conditional-counting",
+      "difficulty": 3,
+      "kind": "calculation",
+      "question": "What does the date-based SUMIFS formula below return for January 2025?",
+      "context": "A1 Date | B1 Amount\nA2 05-Jan-2025 | 100\nA3 20-Jan-2025 | 150\nA4 31-Jan-2025 | 40\nA5 01-Feb-2025 | 80\nA6 15-Feb-2025 | 60\nFormula: =SUMIFS(B2:B6,A2:A6,\">=\"&DATE(2025,1,1),A2:A6,\"<\"&DATE(2025,2,1))",
+      "options": [
+        "290",
+        "370",
+        "250",
+        "430"
+      ],
+      "correct": 0,
+      "explanation": "The criteria select dates from 1 January up to but not including 1 February: 100 + 150 + 40 = 290. Using <= would add 1 February (370), and stopping at 30 January would drop the 31 January row (250).",
+      "skills": [
+        "sumifs",
+        "dates",
+        "date-criteria"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "bookkeeper",
+        "data-analyst",
+        "business-analyst",
+        "business-intelligence-analyst"
+      ]
+    },
+    {
+      "key": "exc-042",
+      "subcategory": "excel-conditional-counting",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "What does =AVERAGEIF(A2:A6,\"Red\",B2:B6) return?",
+      "context": "A2:A6 Team: Red, Blue, Red, Blue, Red\nB2:B6 Score: 70, 90, 80, 60, 90",
+      "options": [
+        "78",
+        "240",
+        "48",
+        "80"
+      ],
+      "correct": 3,
+      "explanation": "The Red rows have scores 70, 80 and 90, which average 240/3 = 80. The overall average of all five scores is 78, and 240 is just the Red total.",
+      "skills": [
+        "averageif",
+        "conditional-average"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "data-analyst",
+        "business-analyst",
+        "project-coordinator",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "exc-043",
+      "subcategory": "excel-conditional-counting",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A tracker lists each task's status in D2:D200. You need the number of tasks that are Open or Overdue. Which formula is correct?",
+      "context": "",
+      "options": [
+        "=COUNTIF(D2:D200,\"Open\")+COUNTIF(D2:D200,\"Overdue\")",
+        "=COUNTIFS(D2:D200,\"Open\",D2:D200,\"Overdue\")",
+        "=COUNTIF(D2:D200,\"Open or Overdue\")",
+        "=SUMIF(D2:D200,\"Open\",D2:D200)"
+      ],
+      "correct": 0,
+      "explanation": "Each cell holds one status, so counting each status separately and adding gives OR logic. COUNTIFS requires all criteria to be true at once, so one cell cannot be both and it returns 0.",
+      "skills": [
+        "countif",
+        "or-logic"
+      ],
+      "roles": [
+        "project-coordinator",
+        "operations-executive",
+        "business-analyst",
+        "data-analyst",
+        "qa-analyst",
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "exc-044",
+      "subcategory": "excel-conditional-counting",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "A team stores 16-digit payment reference numbers in column A. COUNTIF reports duplicates, yet the references differ in their last digit. What explains this?",
+      "context": "",
+      "options": [
+        "Excel compares numeric-looking values using only 15 significant digits",
+        "COUNTIF treats a final digit as a wildcard",
+        "The references have a thousands separator",
+        "COUNTIF compares at most 10 characters"
+      ],
+      "correct": 0,
+      "explanation": "Excel keeps only 15 significant digits of precision for numbers, and COUNTIF treats number-like text the same way, so references that differ only after digit 15 match. Use SUMPRODUCT(--(A:A=A2)) style checks, or compare as text.",
+      "skills": [
+        "countif",
+        "precision",
+        "duplicates"
+      ],
+      "roles": [
+        "audit-associate",
+        "finance-officer",
+        "accounts-assistant",
+        "banking-officer",
+        "data-analyst",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "exc-045",
+      "subcategory": "excel-formatting-validation",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What does conditional formatting do in Excel?",
+      "context": "",
+      "options": [
+        "Stops users typing values that break a rule",
+        "Converts formulas to fixed values",
+        "Changes how cells look automatically when their values meet a rule",
+        "Sorts rows into colour order"
+      ],
+      "correct": 2,
+      "explanation": "Conditional formatting applies fonts, fills, icons or data bars when a condition is met, so patterns stand out without changing the data. Preventing entries is the job of data validation.",
+      "skills": [
+        "conditional-formatting"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "operations-executive",
+        "project-coordinator",
+        "business-analyst",
+        "data-analyst",
+        "marketing-executive",
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "exc-046",
+      "subcategory": "excel-formatting-validation",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the main purpose of data validation in Excel?",
+      "context": "",
+      "options": [
+        "To control what can be entered in a cell",
+        "To check spelling in a worksheet",
+        "To encrypt the workbook with a password",
+        "To remove duplicate rows"
+      ],
+      "correct": 0,
+      "explanation": "Data validation sets rules such as lists, whole-number ranges or date limits, which cut input errors at the point of entry.",
+      "skills": [
+        "data-validation"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "business-analyst",
+        "qa-analyst"
+      ]
+    },
+    {
+      "key": "exc-047",
+      "subcategory": "excel-formatting-validation",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Staff should choose a Status of Open, In progress or Closed from a drop-down instead of typing it. What should you set up?",
+      "context": "",
+      "options": [
+        "Data Validation with Allow set to List",
+        "A conditional formatting icon set",
+        "A PivotTable slicer",
+        "Text to Columns on the Status column"
+      ],
+      "correct": 0,
+      "explanation": "Data Validation with Allow: List creates a drop-down in the cell using typed items or a range as the source, which keeps entries consistent for later counting and filtering.",
+      "skills": [
+        "data-validation",
+        "drop-down-list"
+      ],
+      "roles": [
+        "project-coordinator",
+        "operations-executive",
+        "hr-officer",
+        "accounts-assistant",
+        "business-analyst",
+        "qa-analyst"
+      ]
+    },
+    {
+      "key": "exc-048",
+      "subcategory": "excel-formatting-validation",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Rows A2:F50 should turn red whenever column D contains Overdue. Which conditional formatting formula, applied to A2:F50, does this?",
+      "context": "",
+      "options": [
+        "=D2=\"Overdue\" (fully relative)",
+        "=$D2=\"Overdue\" (column locked, row relative)",
+        "=$D$2=\"Overdue\" (fully absolute)",
+        "=D:D=\"Overdue\" (whole column)"
+      ],
+      "correct": 1,
+      "explanation": "The column is locked with $D so each cell in the row checks column D, while the row stays relative so each row checks its own status. =$D$2 would test only one cell and =D2 drifts to other columns.",
+      "skills": [
+        "conditional-formatting",
+        "formula-rules"
+      ],
+      "roles": [
+        "project-coordinator",
+        "operations-executive",
+        "accounts-assistant",
+        "business-analyst",
+        "data-analyst",
+        "hr-officer"
+      ]
+    },
+    {
+      "key": "exc-049",
+      "subcategory": "excel-formatting-validation",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "A cell has data validation allowing whole numbers from 1 to 100. A user pastes the value 500 into it from another cell. What typically happens?",
+      "context": "",
+      "options": [
+        "The paste is accepted, because pasting bypasses validation",
+        "The paste is rejected with the Stop alert",
+        "Excel reduces the value to 100",
+        "Excel keeps the old value and turns the cell red"
+      ],
+      "correct": 0,
+      "explanation": "Validation checks typed entries only. Pasted values can overwrite a cell without being tested, so Circle Invalid Data or protecting the sheet is needed to catch such entries.",
+      "skills": [
+        "data-validation",
+        "limitations"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "audit-associate",
+        "business-analyst",
+        "data-analyst",
+        "qa-analyst"
+      ]
+    },
+    {
+      "key": "exc-050",
+      "subcategory": "excel-formatting-validation",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A cell uses data validation: Whole number, between 1 and 12 inclusive, with the Stop alert. Which entry will be accepted?",
+      "context": "",
+      "options": [
+        "0",
+        "13",
+        "12",
+        "6.5"
+      ],
+      "correct": 2,
+      "explanation": "12 is a whole number within the inclusive limits. 0 and 13 are outside the range and 6.5 is not a whole number, so all three would be rejected.",
+      "skills": [
+        "data-validation",
+        "whole-number"
+      ],
+      "roles": [
+        "hr-officer",
+        "accounts-assistant",
+        "operations-executive",
+        "project-coordinator",
+        "finance-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-051",
+      "subcategory": "excel-formatting-validation",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "A form needs a City drop-down whose choices depend on the Country picked in the cell above. Which technique is commonly used for this?",
+      "context": "",
+      "options": [
+        "A list validation whose source uses INDIRECT with named ranges",
+        "Merging the two cells",
+        "A conditional formatting colour scale",
+        "Protecting the sheet with a password"
+      ],
+      "correct": 0,
+      "explanation": "Name each country's city list after the country and set the City list source to =INDIRECT(country cell). The drop-down then changes with the country selected.",
+      "skills": [
+        "dependent-dropdown",
+        "indirect",
+        "data-validation"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-analyst",
+        "operations-executive",
+        "hr-officer",
+        "business-intelligence-analyst",
+        "qa-analyst"
+      ]
+    },
+    {
+      "key": "exc-052",
+      "subcategory": "excel-formatting-validation",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "A customer list has accidental repeats. Which built-in conditional formatting rule quickly highlights them?",
+      "context": "",
+      "options": [
+        "Data Bars",
+        "Color Scales",
+        "Icon Sets",
+        "Highlight Cells Rules > Duplicate Values"
+      ],
+      "correct": 3,
+      "explanation": "The Duplicate Values rule marks cells whose value appears more than once in the selected range. Data bars, colour scales and icon sets show relative size, not repetition.",
+      "skills": [
+        "conditional-formatting",
+        "duplicates"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "business-analyst",
+        "data-analyst"
+      ]
+    },
+    {
+      "key": "exc-053",
+      "subcategory": "excel-formatting-validation",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "Column C holds due dates and column D holds status. To highlight A2:D100 where payment is over 30 days late and not yet Paid, which formula rule is correct?",
+      "context": "",
+      "options": [
+        "=AND(C2<TODAY()-30,D2<>\"Paid\") (no locks at all)",
+        "=AND($C2<TODAY()-30,$D2<>\"Paid\") (columns locked, both tests)",
+        "=OR($C2<TODAY()-30,$D2<>\"Paid\") (either test)",
+        "=AND($C$2<TODAY()-30,$D$2<>\"Paid\") (fully absolute)"
+      ],
+      "correct": 1,
+      "explanation": "AND requires both conditions, and $C and $D lock the columns so every cell in a row follows that row's data. The relative version drifts across columns, OR flags too much, and absolute rows test row 2 only.",
+      "skills": [
+        "conditional-formatting",
+        "today",
+        "and-function"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "audit-associate",
+        "bookkeeper",
+        "financial-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-054",
+      "subcategory": "excel-formatting-validation",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which data validation error alert style blocks an invalid entry completely?",
+      "context": "",
+      "options": [
+        "Warning",
+        "Information",
+        "Stop",
+        "None"
+      ],
+      "correct": 2,
+      "explanation": "Stop refuses the entry and forces the user to retry or cancel. Warning and Information let the user keep the invalid value if they choose.",
+      "skills": [
+        "data-validation",
+        "error-alert"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "qa-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-055",
+      "subcategory": "excel-pivot-charts",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is a PivotTable mainly used for?",
+      "context": "",
+      "options": [
+        "Drawing flowcharts and organisation charts",
+        "Summarising and analysing large data sets by grouping and aggregating",
+        "Protecting data from accidental edits",
+        "Merging several workbooks into one file"
+      ],
+      "correct": 1,
+      "explanation": "A PivotTable lets you drag fields into rows, columns and values to total, count or average data quickly, without writing a formula for each combination.",
+      "skills": [
+        "pivot-table",
+        "summarising"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-056",
+      "subcategory": "excel-pivot-charts",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "In the PivotTable Fields pane, which area do you drag Sales Amount into to see its total for each region?",
+      "context": "",
+      "options": [
+        "Filters",
+        "Rows",
+        "Values",
+        "Columns"
+      ],
+      "correct": 2,
+      "explanation": "Fields to be calculated (summed, counted, averaged) go in Values. Region would go in Rows or Columns, and Filters limits the whole report.",
+      "skills": [
+        "pivot-table",
+        "fields"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-057",
+      "subcategory": "excel-pivot-charts",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "A PivotTable is built from an Excel Table. After new rows are added to the table, the PivotTable still shows the old totals. What should you do first?",
+      "context": "",
+      "options": [
+        "Delete the PivotTable and rebuild it",
+        "Clear all report filters",
+        "Sort the source data",
+        "Refresh the PivotTable"
+      ],
+      "correct": 3,
+      "explanation": "PivotTables do not update themselves when the source changes. Refresh (Data > Refresh All) reads the table again, and because the source is a Table the new rows are included.",
+      "skills": [
+        "pivot-refresh"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-058",
+      "subcategory": "excel-pivot-charts",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "After you drag Amount into Values, the PivotTable shows Count of Amount instead of Sum of Amount. What is the likely cause?",
+      "context": "",
+      "options": [
+        "The data has more than 1,000 rows",
+        "Amount was first added to the Rows area",
+        "The workbook is set to manual calculation",
+        "Some Amount cells are text or blank"
+      ],
+      "correct": 3,
+      "explanation": "Excel defaults to Count when a field contains non-numeric entries such as text numbers or blanks. Cleaning the column, then changing the summary to Sum, fixes it.",
+      "skills": [
+        "pivot-values",
+        "data-cleaning"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "finance-officer",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "exc-059",
+      "subcategory": "excel-pivot-charts",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A PivotTable lists 600 individual transaction dates. How can you show totals per month instead?",
+      "context": "",
+      "options": [
+        "Sort the dates oldest to newest",
+        "Move Date into the Values area",
+        "Apply a Top 10 filter to Date",
+        "Right-click a date and Group by Months (and Years)"
+      ],
+      "correct": 3,
+      "explanation": "Grouping date fields rolls days up into months, quarters or years. Including Years stops January of different years being combined.",
+      "skills": [
+        "pivot-grouping",
+        "dates"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "finance-officer",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "exc-060",
+      "subcategory": "excel-pivot-charts",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "A PivotTable has fields Units and Unit Price. A calculated field =Units*'Unit Price' gives a revenue figure that does not match the sum of row-by-row revenue. Why?",
+      "context": "",
+      "options": [
+        "Calculated fields round all results to whole numbers",
+        "Calculated fields work only with the Average summary",
+        "It multiplies the summed totals of the fields, not each row's values",
+        "It is calculated before the data is filtered"
+      ],
+      "correct": 2,
+      "explanation": "Calculated fields operate on the totals of the fields (sum of Units times sum of Unit Price), so products of individual rows are not reproduced. Add a Revenue helper column to the source data instead.",
+      "skills": [
+        "pivot-calculated-field"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "exc-061",
+      "subcategory": "excel-pivot-charts",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Which chart type is best for showing how monthly website visits changed over 12 months?",
+      "context": "",
+      "options": [
+        "Pie chart",
+        "Line chart",
+        "Doughnut chart",
+        "Funnel chart"
+      ],
+      "correct": 1,
+      "explanation": "A line chart shows trends over time. Pie and doughnut charts show parts of a whole at one point in time.",
+      "skills": [
+        "chart-types",
+        "line-chart"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "project-coordinator",
+        "operations-executive",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "exc-062",
+      "subcategory": "excel-pivot-charts",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Readers must compare and rank sales for 14 regions in a single month. Which chart communicates this best?",
+      "context": "",
+      "options": [
+        "A pie chart with 14 slices",
+        "A 3-D area chart",
+        "A sorted bar chart",
+        "A line chart joining the regions"
+      ],
+      "correct": 2,
+      "explanation": "A sorted bar chart makes ranking easy by aligning lengths on a common scale. Pie slices become unreadable with many categories, and a line implies a trend between unrelated regions.",
+      "skills": [
+        "chart-types",
+        "bar-chart"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "financial-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-063",
+      "subcategory": "excel-pivot-charts",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "A column chart's vertical axis starts at 95, so a rise from 96 to 98 looks enormous. What is the problem?",
+      "context": "",
+      "options": [
+        "Column charts must always use a secondary axis",
+        "A truncated axis exaggerates differences; column charts should start at zero",
+        "The chart has too many gridlines",
+        "The data labels should be removed"
+      ],
+      "correct": 1,
+      "explanation": "Column length encodes value, so cutting off the axis distorts the comparison and can mislead readers. Start at zero or choose a line chart if you need to show small changes.",
+      "skills": [
+        "chart-axes",
+        "data-visualisation"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-intelligence-analyst",
+        "financial-analyst",
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-064",
+      "subcategory": "excel-pivot-charts",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Readers cannot tell whether a chart's figures are in thousands or millions. Which element should you add?",
+      "context": "",
+      "options": [
+        "A 3-D effect",
+        "More gridlines",
+        "An axis title that states the units",
+        "A different colour theme"
+      ],
+      "correct": 2,
+      "explanation": "Axis titles explain what is measured and in what unit. Without them readers can misread scale, which is a common labelling mistake.",
+      "skills": [
+        "chart-labels",
+        "axis-title"
+      ],
+      "roles": [
+        "marketing-executive",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "financial-analyst",
+        "project-coordinator",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "exc-065",
+      "subcategory": "excel-pivot-charts",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A PivotTable shows total sales by region: East 300, West 100, North 200, South 400 (Grand Total 1,000). If you use Show Values As > % of Grand Total, what does North display?",
+      "context": "",
+      "options": [
+        "20%",
+        "50%",
+        "33.3%",
+        "25%"
+      ],
+      "correct": 0,
+      "explanation": "North is 200 out of the 1,000 grand total, which is 20%. The figure 50% would compare North to South (200/400), and 33.3% compares it with only East and North.",
+      "skills": [
+        "pivot-show-values",
+        "percentages"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "finance-officer",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "exc-066",
+      "subcategory": "excel-pivot-charts",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "A chart plots monthly revenue (around 2,000,000) and profit margin (around 0.12) as columns. The margin series is invisible. What is the best fix?",
+      "context": "",
+      "options": [
+        "Show margin as a line on a secondary axis",
+        "Turn both series into a pie chart",
+        "Multiply every margin value by 1,000,000",
+        "Switch on a 3-D view"
+      ],
+      "correct": 0,
+      "explanation": "The two measures have very different scales and units, so a combination chart with the margin on a secondary axis shows both. Changing the data to fit the axis would distort it.",
+      "skills": [
+        "combo-chart",
+        "secondary-axis"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "finance-officer"
+      ]
+    },
+    {
+      "key": "exc-067",
+      "subcategory": "excel-data-cleaning",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What does the TRIM function remove from text?",
+      "context": "",
+      "options": [
+        "Only the spaces at the end of the text",
+        "All spaces, including single ones between words",
+        "Leading and trailing spaces, and extra spaces between words",
+        "Line breaks and other non-printing characters"
+      ],
+      "correct": 2,
+      "explanation": "TRIM removes spaces at the start and end and reduces repeated spaces between words to a single space. Line breaks are removed with CLEAN, not TRIM.",
+      "skills": [
+        "trim",
+        "data-cleaning"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "data-analyst",
+        "business-analyst",
+        "qa-analyst"
+      ]
+    },
+    {
+      "key": "exc-068",
+      "subcategory": "excel-data-cleaning",
+      "difficulty": 1,
+      "kind": "scenario",
+      "question": "A mailing list contains several rows that are exact repeats. Which command removes the repeats and keeps one copy of each?",
+      "context": "",
+      "options": [
+        "Data > Consolidate",
+        "Home > Clear Formats",
+        "Data > Remove Duplicates",
+        "Data > Subtotal"
+      ],
+      "correct": 2,
+      "explanation": "Remove Duplicates deletes repeated rows based on the columns you select and keeps the first occurrence. Check the selected columns before confirming and keep a backup of the original data.",
+      "skills": [
+        "remove-duplicates",
+        "data-cleaning"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "data-analyst",
+        "business-analyst",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "exc-069",
+      "subcategory": "excel-data-cleaning",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Cell A1 contains two spaces, the word Red, two spaces, the word fox and one trailing space. What does =LEN(TRIM(A1)) return?",
+      "context": "A1: (2 spaces)Red(2 spaces)fox(1 space)",
+      "options": [
+        "11",
+        "8",
+        "9",
+        "7"
+      ],
+      "correct": 3,
+      "explanation": "TRIM leaves the text Red fox, which is 3 + 1 + 3 = 7 characters. The original length is 2+3+2+3+1 = 11, and 8 would keep both spaces between the words.",
+      "skills": [
+        "len",
+        "trim"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "data-analyst",
+        "business-analyst",
+        "qa-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-070",
+      "subcategory": "excel-data-cleaning",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Column A has entries such as Okoye, Chidi. Which tool splits them into separate surname and first-name columns?",
+      "context": "",
+      "options": [
+        "Merge & Center",
+        "Text to Columns with a comma delimiter",
+        "Freeze Panes",
+        "Data Consolidate"
+      ],
+      "correct": 1,
+      "explanation": "Text to Columns splits cell contents at a delimiter such as a comma, space or tab. Trim the first names afterwards because a space follows the comma.",
+      "skills": [
+        "text-to-columns",
+        "data-cleaning"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "data-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-071",
+      "subcategory": "excel-data-cleaning",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Amounts imported from an accounting export are left-aligned with green corner triangles, and =SUM of them returns 0. What is the best fix?",
+      "context": "",
+      "options": [
+        "Change the cell format to Currency without re-entering",
+        "Convert the cells to numbers (for example Convert to Number)",
+        "Increase the column width",
+        "Sort the column in descending order"
+      ],
+      "correct": 1,
+      "explanation": "The values are text, so SUM skips them. Convert to Number (or multiply by 1 with Paste Special) turns them into real numbers. Changing only the format does not convert existing text.",
+      "skills": [
+        "numbers-stored-as-text",
+        "data-cleaning"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate",
+        "data-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-072",
+      "subcategory": "excel-data-cleaning",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Column A has full names like Mei Tan. You type Mei in B2 and Excel suggests filling the rest of column B with first names. Which feature is this?",
+      "context": "",
+      "options": [
+        "Flash Fill",
+        "AutoSum",
+        "Goal Seek",
+        "Remove Duplicates"
+      ],
+      "correct": 0,
+      "explanation": "Flash Fill (Ctrl+E) detects the pattern from your example and fills the rest. Check the results, because it guesses a pattern and can be wrong on unusual entries.",
+      "skills": [
+        "flash-fill",
+        "data-cleaning"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "data-analyst",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-073",
+      "subcategory": "excel-data-cleaning",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "Data copied from a web page still fails to match after TRIM, because the gaps are non-breaking spaces. Which formula cleans A2?",
+      "context": "",
+      "options": [
+        "=TRIM(CLEAN(A2))",
+        "=SUBSTITUTE(A2,\" \",\"\")",
+        "=TRIM(SUBSTITUTE(A2,CHAR(160),\" \"))",
+        "=CLEAN(A2)"
+      ],
+      "correct": 2,
+      "explanation": "Non-breaking spaces are character 160, which TRIM and CLEAN leave alone. SUBSTITUTE converts them into ordinary spaces first, then TRIM tidies the spacing.",
+      "skills": [
+        "substitute",
+        "char-160",
+        "data-cleaning"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "accounts-assistant",
+        "qa-analyst",
+        "marketing-executive"
+      ]
+    },
+    {
+      "key": "exc-074",
+      "subcategory": "excel-data-cleaning",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "After column C is deleted, a formula that summed it now shows #REF!. What does this error indicate?",
+      "context": "",
+      "options": [
+        "The formula divides by zero",
+        "A value has the wrong data type",
+        "Excel does not recognise a function name",
+        "The formula refers to cells that no longer exist"
+      ],
+      "correct": 3,
+      "explanation": "#REF! means an invalid reference, often after deleting rows, columns or sheets used by a formula. #DIV/0! is division by zero, #VALUE! is a wrong type, and #NAME? is an unknown name.",
+      "skills": [
+        "ref-error",
+        "troubleshooting"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate",
+        "data-analyst",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-075",
+      "subcategory": "excel-data-cleaning",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What does =PROPER(\"aNNa lEE\") return?",
+      "context": "",
+      "options": [
+        "ANNA LEE (all uppercase)",
+        "anna lee (all lowercase)",
+        "Anna lee (only the first letter capitalised)",
+        "Anna Lee (each word capitalised)"
+      ],
+      "correct": 3,
+      "explanation": "PROPER capitalises the first letter of each word and makes the rest lowercase, so aNNa lEE becomes Anna Lee. UPPER and LOWER give the second and third options.",
+      "skills": [
+        "proper",
+        "text-functions"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "hr-officer",
+        "marketing-executive",
+        "operations-executive",
+        "data-analyst",
+        "bookkeeper"
+      ]
+    },
+    {
+      "key": "exc-076",
+      "subcategory": "excel-data-cleaning",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "To flag only the second and later occurrences of each ID in A2:A500, leaving the first one unflagged, which formula in B2 filled down works?",
+      "context": "",
+      "options": [
+        "=COUNTIF(A:A,A2)>1 (whole column, flags every copy)",
+        "=COUNTIF($A$2:A2,A2)>1 (expanding range, repeats only)",
+        "=COUNTIF($A$2:A2,A2)=1 (flags first occurrences)",
+        "=COUNTA(A2)>1 (counts the cell itself)"
+      ],
+      "correct": 1,
+      "explanation": "The range expands as the formula is filled down, so each row counts how many times its ID has appeared so far. A count above 1 marks a repeat. COUNTIF over the whole column flags every copy, including the first.",
+      "skills": [
+        "countif",
+        "duplicates",
+        "expanding-range"
+      ],
+      "roles": [
+        "data-analyst",
+        "audit-associate",
+        "accounts-assistant",
+        "bookkeeper",
+        "business-analyst",
+        "qa-analyst"
+      ]
+    },
+    {
+      "key": "exc-077",
+      "subcategory": "excel-data-cleaning",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A2 holds tara.n@acme.org. What does =MID(A2,FIND(\"@\",A2)+1,LEN(A2)) return?",
+      "context": "A2: tara.n@acme.org",
+      "options": [
+        "acme.org",
+        "n@acme.org",
+        "tara.n",
+        "cme.org"
+      ],
+      "correct": 0,
+      "explanation": "FIND returns 7, the position of the @ sign. MID starts at 8, the first character after it, and takes enough characters to reach the end, giving acme.org.",
+      "skills": [
+        "find",
+        "mid",
+        "email-parsing"
+      ],
+      "roles": [
+        "data-analyst",
+        "business-analyst",
+        "marketing-executive",
+        "accounts-assistant",
+        "hr-officer",
+        "qa-analyst"
+      ]
+    },
+    {
+      "key": "exc-078",
+      "subcategory": "excel-data-cleaning",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "A column holds 10, 20, 30 and 999, where 999 is a placeholder meaning not recorded. What is the correct average of the recorded values, and what does AVERAGE return if the placeholder is left in?",
+      "context": "",
+      "options": [
+        "264.75, and 20 with the placeholder",
+        "20, and 264.75 with the placeholder",
+        "25, and 264.75 with the placeholder",
+        "20, and 60 with the placeholder"
+      ],
+      "correct": 1,
+      "explanation": "Excluding 999, the average is (10+20+30)/3 = 20. Including it gives 1059/4 = 264.75, which badly misstates the data. Replace placeholders with blanks before averaging.",
+      "skills": [
+        "average",
+        "placeholders",
+        "data-quality"
+      ],
+      "roles": [
+        "data-analyst",
+        "financial-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "qa-analyst",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "exc-079",
+      "subcategory": "excel-scenarios",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "You are checking a household budget tracker. By how much is total actual spending over or under total budget?",
+      "context": "A1 Category | B1 Budget | C1 Actual\nA2 Rent | 1200 | 1200\nA3 Food | 400 | 470\nA4 Transport | 150 | 120\nA5 Utilities | 180 | 205",
+      "options": [
+        "Over by 95",
+        "Over by 65",
+        "Under by 65",
+        "Over by 25"
+      ],
+      "correct": 1,
+      "explanation": "Total budget is 1200 + 400 + 150 + 180 = 1930 and total actual is 1200 + 470 + 120 + 205 = 1995, so spending is over by 65. The figure 95 counts only the overspent categories and ignores the saving on Transport.",
+      "skills": [
+        "budget-tracker",
+        "variance"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "financial-analyst",
+        "project-coordinator",
+        "business-analyst",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-080",
+      "subcategory": "excel-scenarios",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "What does the formula below return for this order sheet?",
+      "context": "A1 Item | B1 Qty | C1 Price\nA2 Pen | 10 | 2.50\nA3 Book | 4 | 12.00\nA4 Bag | 2 | 30.00\nFormula: =SUMPRODUCT(B2:B4,C2:C4)",
+      "options": [
+        "133",
+        "712",
+        "44.5",
+        "16"
+      ],
+      "correct": 0,
+      "explanation": "SUMPRODUCT multiplies matching rows and adds them: 10x2.50 + 4x12 + 2x30 = 25 + 48 + 60 = 133. Multiplying the column totals (16 x 44.5 = 712) would be wrong.",
+      "skills": [
+        "sumproduct",
+        "sales-summary"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "financial-analyst",
+        "operations-executive",
+        "business-analyst",
+        "data-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-081",
+      "subcategory": "excel-scenarios",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "A staff member was present on 18 of 22 working days. A cell contains =18/22 formatted as a percentage with one decimal place. What does it display?",
+      "context": "",
+      "options": [
+        "81.8%",
+        "122.2%",
+        "18.2%",
+        "77.3%"
+      ],
+      "correct": 0,
+      "explanation": "18 divided by 22 is 0.81818, which displays as 81.8%. Dividing the other way gives 122.2%, and 18.2% is the absence rate.",
+      "skills": [
+        "attendance",
+        "percentages"
+      ],
+      "roles": [
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "accounts-assistant",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-082",
+      "subcategory": "excel-scenarios",
+      "difficulty": 2,
+      "kind": "case",
+      "question": "You are checking supplier invoices against quantities and unit prices. Which invoice does not agree, and by how much?",
+      "context": "A1 Invoice | B1 Qty | C1 Unit price | D1 Invoiced total\nA2 INV-01 | 5 | 20 | 100\nA3 INV-02 | 3 | 15 | 50\nA4 INV-03 | 10 | 8 | 80",
+      "options": [
+        "INV-02, understated by 5",
+        "INV-03, overstated by 8",
+        "INV-01, understated by 20",
+        "INV-02, overstated by 5"
+      ],
+      "correct": 3,
+      "explanation": "Qty x Unit price gives 100, 45 and 80. INV-02 was invoiced at 50 instead of 45, so it is overstated by 5. The other two invoices agree.",
+      "skills": [
+        "invoice-check",
+        "reconciliation"
+      ],
+      "roles": [
+        "audit-associate",
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-083",
+      "subcategory": "excel-scenarios",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "Column B holds daily expenses from B2 downwards. Which formula in C2, copied down, shows the running total?",
+      "context": "",
+      "options": [
+        "=SUM(B2)",
+        "=SUM(B:B)",
+        "=SUM($B$2:$B$2)",
+        "=SUM($B$2:B2)"
+      ],
+      "correct": 3,
+      "explanation": "Locking the start of the range with $B$2 while leaving the end relative makes the range grow by one row for each row filled down. The other formulas return a single value or the grand total.",
+      "skills": [
+        "running-total",
+        "absolute-reference"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "project-coordinator",
+        "operations-executive",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "exc-084",
+      "subcategory": "excel-scenarios",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "You compare a bank list (transaction IDs in A2:A300) with a ledger list (D2:D280). Which formula in B2, filled down, flags bank items missing from the ledger?",
+      "context": "",
+      "options": [
+        "=COUNTIF(A2:A300,D2)=0 (checks the opposite direction)",
+        "=COUNTIF($D$2:$D$280,A2)=0 (bank ID not found in ledger)",
+        "=COUNTIF($D$2:$D$280,A2)>0 (flags items that are found)",
+        "=A2=D2 (compares only the same row)"
+      ],
+      "correct": 1,
+      "explanation": "COUNTIF with a locked ledger range counts how often each bank ID appears there. A count of zero means the item is missing. The other formulas compare the wrong ranges or flag items that do exist.",
+      "skills": [
+        "reconciliation",
+        "countif"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "audit-associate",
+        "finance-officer",
+        "banking-officer",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-085",
+      "subcategory": "excel-scenarios",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "You share a budget model with colleagues who should type only in the yellow input cells. What is the proper approach?",
+      "context": "",
+      "options": [
+        "Protect the sheet without changing any cell locks",
+        "Hide every column that is not an input",
+        "Rename the file to read-only",
+        "Unlock the input cells, then protect the sheet"
+      ],
+      "correct": 3,
+      "explanation": "All cells are locked by default but the lock only takes effect once the sheet is protected. Unlock the inputs first, then protect, so formulas are safe while inputs stay editable.",
+      "skills": [
+        "protect-sheet",
+        "model-controls"
+      ],
+      "roles": [
+        "financial-analyst",
+        "finance-officer",
+        "accounts-assistant",
+        "project-coordinator",
+        "business-analyst",
+        "audit-associate"
+      ]
+    },
+    {
+      "key": "exc-086",
+      "subcategory": "excel-scenarios",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "In an interview you are asked: each month you rebuild a report by hand from a new data export, taking three hours. What would you do?",
+      "context": "",
+      "options": [
+        "Document each manual step so that a colleague can repeat the same three-hour process",
+        "Build a template: paste the export, and a Table, formulas and PivotTable refresh",
+        "Ask for a cleaner export layout, then tidy it by hand with Find and Replace each month",
+        "Save last month's file as the base and overwrite the figures, checking totals by eye"
+      ],
+      "correct": 1,
+      "explanation": "A reusable template turns the monthly job into paste-and-refresh, reduces manual errors and can be handed over. Overwriting last month's numbers risks stale figures.",
+      "skills": [
+        "automation",
+        "templates",
+        "process-improvement"
+      ],
+      "roles": [
+        "financial-analyst",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "business-analyst",
+        "finance-officer",
+        "operations-executive"
+      ]
+    },
+    {
+      "key": "exc-087",
+      "subcategory": "excel-scenarios",
+      "difficulty": 1,
+      "kind": "calculation",
+      "question": "Monthly sales rose from 80 units in March to 92 units in April. What is the percentage increase?",
+      "context": "",
+      "options": [
+        "13%",
+        "15%",
+        "12%",
+        "115%"
+      ],
+      "correct": 1,
+      "explanation": "Percentage change is (new - old) / old = (92 - 80) / 80 = 12/80 = 15%. Dividing by the new value gives about 13%, and 12 is the absolute change.",
+      "skills": [
+        "percentage-change"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "finance-officer",
+        "operations-executive",
+        "marketing-executive",
+        "financial-analyst",
+        "business-analyst",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "exc-088",
+      "subcategory": "excel-scenarios",
+      "difficulty": 2,
+      "kind": "calculation",
+      "question": "Three cells each contain 2.004 but are formatted to show two decimal places. A cell with =SUM of them, also formatted to two decimals, shows what?",
+      "context": "",
+      "options": [
+        "6.00",
+        "6.01",
+        "6.02",
+        "6.04"
+      ],
+      "correct": 1,
+      "explanation": "Each cell displays 2.00 but stores 2.004, so the total is 6.012 and displays as 6.01. Formatting changes what is shown, not the stored value; use ROUND if figures must add up on paper.",
+      "skills": [
+        "rounding",
+        "display-vs-stored"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "audit-associate",
+        "tax-associate",
+        "financial-analyst"
+      ]
+    },
+    {
+      "key": "exc-089",
+      "subcategory": "excel-scenarios",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "In an interview you are asked: you inherit a workbook from a colleague who left, and your manager wants to use its totals tomorrow. What do you do first?",
+      "context": "",
+      "options": [
+        "Use the totals tomorrow and review the formulas after the meeting, once the pressure is off",
+        "Message the colleague's former team to confirm the workbook is reliable, then use it as it is",
+        "Trace key formulas, reconcile totals to source and note assumptions before using them",
+        "Rebuild the main totals in a fresh sheet and use whichever version looks more sensible"
+      ],
+      "correct": 2,
+      "explanation": "Inherited models often contain hidden errors or assumptions. Tracing precedents, checking totals against source records and documenting findings gives confidence without wasting effort rebuilding.",
+      "skills": [
+        "model-review",
+        "auditing"
+      ],
+      "roles": [
+        "financial-analyst",
+        "audit-associate",
+        "data-analyst",
+        "finance-officer",
+        "business-analyst",
+        "accounts-assistant"
+      ]
+    },
+    {
+      "key": "exc-090",
+      "subcategory": "word-powerpoint",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Why apply Heading 1 and Heading 2 styles to section titles in a long Word report instead of manually enlarging the font?",
+      "context": "",
+      "options": [
+        "Styles lock the formatting, so nobody can change the look of the headings later",
+        "Heading styles are needed for Word to count pages and print the report correctly",
+        "Styles keep headings consistent, drive the navigation pane and TOC, and update in one place",
+        "Manual enlarging is limited to a few font sizes, but styles allow far more sizes"
+      ],
+      "correct": 2,
+      "explanation": "Styles centralise formatting and give the document structure that Word can use. Changing a style updates every heading, which is far safer than editing each title by hand.",
+      "skills": [
+        "word-styles",
+        "headings"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-091",
+      "subcategory": "word-powerpoint",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What is the best way to create a table of contents in Word whose page numbers can update?",
+      "context": "",
+      "options": [
+        "Type the titles and page numbers by hand, using dot leaders to line them up",
+        "Place the titles in a text box on page one and number them",
+        "Insert a table and type the page numbers into its second column",
+        "Apply heading styles, then insert an automatic Table of Contents (References tab)"
+      ],
+      "correct": 3,
+      "explanation": "Automatic tables of contents are built from heading styles and can be refreshed when pages change. Hand-typed lists go out of date as soon as content moves.",
+      "skills": [
+        "table-of-contents",
+        "word-styles"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-092",
+      "subcategory": "word-powerpoint",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "What does Track Changes do in Word?",
+      "context": "",
+      "options": [
+        "Saves automatic backups of the document to the cloud as you type",
+        "Locks the document so that nobody else is able to edit it",
+        "Checks only grammar and spelling, underlining problems in the text",
+        "Records insertions, deletions and formatting edits for later accept or reject"
+      ],
+      "correct": 3,
+      "explanation": "Track Changes shows who changed what, and each change can be accepted or rejected. It supports review and collaboration on contracts, reports and policies.",
+      "skills": [
+        "track-changes",
+        "review"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-093",
+      "subcategory": "word-powerpoint",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "HR must send 200 offer letters with the same text but different candidate names, roles and start dates held in an Excel list. Which Word feature fits?",
+      "context": "",
+      "options": [
+        "Find and Replace",
+        "Compare Documents",
+        "Mail Merge",
+        "Master Document"
+      ],
+      "correct": 2,
+      "explanation": "Mail Merge links a Word letter to a data source and inserts each record's fields into personalised copies. Find and Replace would need repeating 200 times.",
+      "skills": [
+        "mail-merge"
+      ],
+      "roles": [
+        "hr-officer",
+        "accounts-assistant",
+        "operations-executive",
+        "marketing-executive",
+        "project-coordinator"
+      ]
+    },
+    {
+      "key": "exc-094",
+      "subcategory": "word-powerpoint",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "You want the company logo and a standard footer on every slide in a PowerPoint deck. Where is the most efficient place to add them?",
+      "context": "",
+      "options": [
+        "Slide Master view",
+        "Notes page",
+        "Each slide individually",
+        "Handout Master"
+      ],
+      "correct": 0,
+      "explanation": "Items placed on the Slide Master or its layouts appear on every slide that uses them, which keeps the deck consistent and lets you update everything at once.",
+      "skills": [
+        "slide-master",
+        "powerpoint"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-095",
+      "subcategory": "word-powerpoint",
+      "difficulty": 2,
+      "kind": "concept",
+      "question": "Which slide design best supports readability for a room audience?",
+      "context": "",
+      "options": [
+        "Full paragraphs at 12 point so nothing is left out",
+        "Light grey text on a white background",
+        "Different animations on every bullet",
+        "Few short bullets, a large font and strong contrast"
+      ],
+      "correct": 3,
+      "explanation": "Slides support the speaker rather than replace a document. Short points, large text and strong contrast make them readable from the back of a room.",
+      "skills": [
+        "slide-design",
+        "readability"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-096",
+      "subcategory": "word-powerpoint",
+      "difficulty": 1,
+      "kind": "concept",
+      "question": "Where should detailed talking points that the audience does not need to see be placed in PowerPoint?",
+      "context": "",
+      "options": [
+        "In the slide footer",
+        "In the slide's alt text",
+        "In small text at the bottom of the slide",
+        "In the speaker notes"
+      ],
+      "correct": 3,
+      "explanation": "Speaker notes appear in Presenter view for the speaker only, so detail stays off the slide. Alt text is meant for accessibility descriptions of visuals.",
+      "skills": [
+        "speaker-notes",
+        "powerpoint"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "bookkeeper",
+        "finance-officer",
+        "operations-executive",
+        "hr-officer",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst",
+        "supply-chain-assistant"
+      ]
+    },
+    {
+      "key": "exc-097",
+      "subcategory": "word-powerpoint",
+      "difficulty": 2,
+      "kind": "scenario",
+      "question": "After editing a Word report, the table of contents still shows the old page numbers. What should you do?",
+      "context": "",
+      "options": [
+        "Update the table (right-click > Update Field > Update entire table)",
+        "Retype the page numbers",
+        "Delete the headings and apply them again",
+        "Switch to Draft view"
+      ],
+      "correct": 0,
+      "explanation": "An automatic table of contents is a field that does not refresh with every edit. Updating the entire table picks up changed headings and page numbers.",
+      "skills": [
+        "table-of-contents",
+        "fields"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-098",
+      "subcategory": "word-powerpoint",
+      "difficulty": 3,
+      "kind": "concept",
+      "question": "A portrait Word report needs one wide table on a landscape page, with the rest left unchanged. What do you need?",
+      "context": "",
+      "options": [
+        "A column break and a wider margin",
+        "Section breaks around the table, with landscape set for that section only",
+        "A page break, then change the orientation for the whole document",
+        "Text wrapping set around the table"
+      ],
+      "correct": 1,
+      "explanation": "Orientation is a section property. Next Page section breaks before and after the table allow that section alone to be landscape.",
+      "skills": [
+        "section-breaks",
+        "page-layout"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "marketing-executive",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-099",
+      "subcategory": "word-powerpoint",
+      "difficulty": 3,
+      "kind": "scenario",
+      "question": "Before emailing a contract draft externally, you want to be sure no comments, tracked changes or personal metadata remain. Which tool checks and removes them?",
+      "context": "",
+      "options": [
+        "Spelling and Grammar",
+        "Thesaurus",
+        "Document Inspector",
+        "Word Count"
+      ],
+      "correct": 2,
+      "explanation": "Document Inspector scans for comments, revisions, hidden text and personal information and can remove them. Check a copy first, since removal cannot always be undone.",
+      "skills": [
+        "document-inspector",
+        "confidentiality"
+      ],
+      "roles": [
+        "accounts-assistant",
+        "hr-officer",
+        "operations-executive",
+        "project-coordinator",
+        "finance-officer",
+        "audit-associate",
+        "business-analyst"
+      ]
+    },
+    {
+      "key": "exc-100",
+      "subcategory": "word-powerpoint",
+      "difficulty": 3,
+      "kind": "interview",
+      "question": "In an interview you are asked: a director wants you to present a 20-page analysis to executives in 10 minutes. How do you structure the deck?",
+      "context": "",
+      "options": [
+        "Open with the background and method, then walk through each analysis section in report order",
+        "Lead with the conclusion, add a few supporting charts, and move detail to an appendix",
+        "Condense every report page into one dense slide so that nothing from the analysis is lost",
+        "Show the key findings only as a table of figures and let executives draw their own conclusions"
+      ],
+      "correct": 1,
+      "explanation": "Executives need the answer and what to decide, with evidence on demand. A short answer-first deck with an appendix respects their time.",
+      "skills": [
+        "presentation-structure",
+        "communication"
+      ],
+      "roles": [
+        "financial-analyst",
+        "business-analyst",
+        "data-analyst",
+        "business-intelligence-analyst",
+        "project-coordinator",
+        "marketing-executive",
+        "operations-executive"
+      ]
+    }
+  ]
+}
